@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "case_id": "2008-goldman-capital",
+  "title": "一份危机中的融资邀约",
+  "subtitle": "2008 · Goldman Sachs：高股息、长期占用与未知风险",
+  "summary": "一家仍在盈利的金融机构提出融资需求。合同条件值得考虑，但你还要决定：哪些风险已得到补偿，哪些信息仍然不够。",
+  "years": [2008, 2011, 2013],
+  "primary_year": 2008,
+  "tags": ["交易条款", "流动性", "政策不确定性"],
+  "reading_minutes": 15,
+  "status": "reviewed",
+  "review": {"date": "2026-10-07", "method": "原始公告、条款与相关信件交叉核对；自动检查不替代内容复核", "reviewer": "Codex", "independent_human_review": false, "scope": "本案例所列主张与引用，非公司全面尽调", "content_sha256": "927d316a025d7724e4ee3ceafe52fb5e15f0eba1efc4c9318f3e106c03b2f147"},
+  "decision_cutoff": "2008-09-22",
+  "cutoff_label": "2008 年 9 月 22 日日终 · 美国东部时间",
+  "role": "拥有长期资金、需要审批融资交易的资本配置者",
+  "decision_actor": "Berkshire Hathaway Inc. 及相关主体；Buffett 在股东信中说明配置取舍",
+  "scene": "政策每天都可能改变，最近一份季报反映的却是数周前的经营状况。假设你收到一项向 Goldman Sachs 提供资本的邀约，需要决定是否进入这笔交易。你既要判断发行方能否履约，也要判断自己的资金能等多久。",
+  "reconstruction_notice": "这是教学重建。公开信息停在 9 月 22 日日终；下面的拟议条款依据 9 月 23 日公告及后来合同重建。我们没有声称公众提前知道这些条款，也没有复原 Buffett 的全部私人尽调。",
+  "constraints": [
+    "教学假设：你有资格参与此类私募，但必须说明付款后如何覆盖自身近期支出；案例不替你假定资金无限。",
+    "任何请求修改条款、推迟或分批投入的方案，都需要对方同意。不能自行假设按原价保留机会。",
+    "尚不能确定资产最终损失、融资市场何时恢复、救助提案最终形式，以及对方何时选择赎回。"
+  ],
+  "information": [
+    {"id": "I1", "kind": "public", "title": "盈利记录有时间边界", "text": "9 月 16 日发布的季报称，截至 8 月 29 日季度净利润为 8.45 亿美元。它描述的是过去一个季度，不能直接回答今天的融资状况。", "evidence_ids": ["E01"]},
+    {"id": "I2", "kind": "public", "title": "流动性指标也不是实时余额", "text": "该季度平均全球核心超额流动性为 1,023.3 亿美元。公司提示部分相关指标为初步估计；平均数不能代替当前可用资金，也不是全体资产的变现保证。", "evidence_ids": ["E02"]},
+    {"id": "I3", "kind": "public", "title": "监管支持正在变化", "text": "美联储已批准 Goldman Sachs 与 Morgan Stanley 转为银行控股公司并提供过渡期流动性支持安排；9 月 22 日取消了五日等待期。这不等于对股权价值作担保。", "evidence_ids": ["E03", "E04"]},
+    {"id": "I4", "kind": "public", "title": "救助仍是一项提案", "text": "财政部 9 月 20 日提出购买问题资产的立法方案。此时能看到的是政策方向与提案，不能把其最终授权和效果作为确定条件。", "evidence_ids": ["E05"]},
+    {"id": "I5", "kind": "reconstruction", "title": "拟议交易：收益来自哪些权利？", "text": "提供 50 亿美元，取得永续优先股及认股权证。优先股按每股 10 万美元基数计 10% 年股息；附带可在五年期内按每股 115 美元认购普通股的权利。", "evidence_ids": ["E06"]},
+    {"id": "I6", "kind": "reconstruction", "title": "你什么时候能收回本金？", "text": "优先股没有持有人强制赎回权。发行方可在监管批准下以每股 11 万美元加应计未付股息赎回；清算顺序优先于普通股，但排在债权人之后。累计股息也不等于每期现金支付无条件保证。", "evidence_ids": ["E07", "E08"]}
+  ],
+  "question": "你会如何处理这项邀约？请同时写下依据、最大风险和改变决定的条件。",
+  "options": [
+    {"id": "commit", "label": "按拟议条款推进", "reason": "如果尽调足以支持履约判断，自身流动性充足，可以用这组证券权利承担相应风险。", "cost": "接受长期资金占用和可能的本金损失，也会放弃其他用途。", "reflection": "检查你的理由是否说明付款后仍能履行自身义务，以及为何认为潜在损失值得承担。10% 股息本身不能回答这两个问题。"},
+    {"id": "investigate", "label": "先补充信息，再决定", "reason": "要求更及时的融资、资产质量和支出压力资料；如无法判断，就暂缓承诺。", "cost": "对方可能不等，原有条款也可能消失；需要明确缺哪项信息和等待多久。", "reflection": "这是有条件的等待。写出真正影响结论的信息，以及信息仍不足时的行动；不要事后把等待说成可以保留原条件的免费选择。"},
+    {"id": "decline", "label": "放弃邀约，保留流动性", "reason": "若无法承受长期占用，或不能估计尾部损失，保留资金可以符合你的约束。", "cost": "可能错过有吸引力的交易；之后不一定能以相同条件重新进入。", "reflection": "后来交易盈利并不能推翻你当时真实的资金约束。反过来，也要说明拒绝的边界，避免把任何不确定性都当成永远不行动的理由。"}
+  ],
+  "actual_action": {"text": "Berkshire 参与了这笔优先股与认股权证交易。公告、协议和发行分属不同日期：9 月 23 日公布，协议日期为 9 月 29 日，原始发行日为 10 月 1 日。", "evidence_ids": ["E06", "E09", "E10"]},
+  "outcomes": [
+    {"date": "2009-02-27", "title": "事后解释：投资也需要腾挪", "text": "在 2008 年信件中，Buffett 说为当年的几笔大额投资出售了部分原本希望保留的持仓，同时维持充足现金。这不是 Goldman 单项交易的资金流拆账。", "evidence_ids": ["E11"]},
+    {"date": "2011-04-18", "title": "优先股被赎回", "text": "2011 年年报确认，Berkshire 收到 55 亿美元赎回款，认股权证仍然存在。赎回款不是整笔交易的净利润。", "evidence_ids": ["E12"]},
+    {"date": "2013-03-26", "title": "认股权证安排发生修改", "text": "双方将认股权证改为净股结算。这是后续协商，不能当成 2008 年已确定的结果。", "evidence_ids": ["E13"]},
+    {"date": "2013-10", "title": "收到普通股", "text": "2013 年年报记录，行权后收到 13,062,594 股 Goldman Sachs 普通股。收到股份还不等于将全部价值变现。", "evidence_ids": ["E14"]}
+  ],
+  "lessons": [
+    {"method": "按权利拆解一项投资", "conditions": "能识别支付、清算、赎回和转换条款，并判断自己实际能否取得它们。", "evidence_ids": ["E06", "E07", "E08"], "misuse": "听到同一家公司的名字，就把普通股和私募优先股视为同一交易。", "invalidation": "证券权利、价格或发行方履约能力改变，必须重新分析。"},
+    {"method": "为不确定的占用期限安排资金", "conditions": "要覆盖自身近期义务，并承受无法按原值退出的情景。", "evidence_ids": ["E07", "E11"], "misuse": "把高股息当作随时可收回本金，或假设 Buffett 无须牺牲其他机会。", "invalidation": "现金需求提前、融资渠道收缩，或损失超出承受范围。"},
+    {"method": "区分政策措施与投资担保", "conditions": "能分别研究融资渠道、资产损失、证券顺位与政策实施。", "evidence_ids": ["E03", "E05", "E08"], "misuse": "因为监管提供支持就推断股东不会亏钱。", "invalidation": "支持范围、资本要求或资产质量出现重要变化。"}
+  ],
+  "transfer": {
+    "prompt": "保持对 Goldman Sachs 的看法不变。现在假设你只能买到公开市场普通股，而且两年后有一笔不能推迟的大额支出。原来的决定还成立吗？写出至少两项改变和一项不变的判断。",
+    "rubric": ["证券权利改变：不能把优先股股息、清算顺位或认股权证收益移植给普通股。", "资金约束改变：两年后的确定支出，需要单独安排可用资金；公司长期前景不能保证届时卖价。", "仍可保留的分析：核对经营与融资风险、估计价格是否合理，并设置更新判断的证据。", "可以有不同选择；关键是条件与理由一致，不根据已知结局给自己打分。"]
+  },
+  "limitations": ["没有公开的完整私人尽调档案，不能重现 Buffett 当日所知全部信息。", "未建立逐笔含税现金流和认股权证最终退出模型，因此不发布整笔交易 IRR 或可复制年化收益。", "案例中未成交的选择只有取舍讨论，没有假造收益轨迹。", "本案例经过原文与时序核对，尚未经过独立人工审阅和目标读者试读。"],
+  "evidence": [
+    {"evidence_id": "E01", "source_id": "gs-2008-q3", "locator": "公告首段", "event_date": "2008-08-29", "availability": "public", "statement": "截至 2008-08-29 季度净利润为 845 million USD。", "nature": "reported", "confidence": "high", "unit": "USD million", "value": 845, "scope": "Goldman Sachs 合并季度业绩", "boundary": "不是 9 月 22 日实时利润或可用现金。"},
+    {"evidence_id": "E02", "source_id": "gs-2008-q3", "locator": "Other Balance Sheet and Liquidity Metrics；Cautionary Note", "event_date": "2008-08-29", "availability": "public", "statement": "当季 average global core excess liquidity 为 102.33 billion USD。", "nature": "reported_estimate", "confidence": "high", "unit": "USD billion", "value": 102.33, "scope": "截至 8 月 29 日季度平均指标", "boundary": "保留公司的定义与估计性质；不能当作截点当日现金余额。"},
+    {"evidence_id": "E03", "source_id": "fed-20080921", "locator": "公告正文第 1—2 段，21:30 EDT 发布", "event_date": "2008-09-21", "availability": "public", "statement": "美联储批准两家公司转为银行控股公司，并宣布过渡期流动性支持。", "nature": "documented", "confidence": "high", "boundary": "初始包含五日等待期；不构成股权担保。"},
+    {"evidence_id": "E04", "source_id": "fed-20080922", "locator": "公告正文", "event_date": "2008-09-22", "availability": "public", "statement": "与司法部协商后，美联储宣布可立即完成转换，无须适用五日等待期。", "nature": "documented", "confidence": "high", "boundary": "案例截点为当日日终，不主张日内提前可知。"},
+    {"evidence_id": "E05", "source_id": "treasury-20080920", "locator": "首段及 Scale and Timing of Asset Purchases", "event_date": "2008-09-20", "availability": "public", "statement": "财政部向国会提交购买问题资产的授权提案。", "nature": "documented", "confidence": "high", "boundary": "是提案，不能把后来的授权及结果倒灌。"},
+    {"evidence_id": "E06", "source_id": "gs-20080923", "locator": "公告第 1—2 段", "event_date": "2008-09-23", "availability": "reconstructed", "statement": "公告的初始投入为 5 billion USD；永续优先股股息率 10%；另附五年期、执行价 115 USD 的普通股认股权证。", "nature": "documented", "confidence": "high", "boundary": "拟议条件的教学重建；10% 是优先股年股息率，不是组合收益率。"},
+    {"evidence_id": "E07", "source_id": "gs-series-g", "locator": "Section 6(a), 6(b)", "event_date": "2008-09-29", "availability": "reconstructed", "statement": "发行方可经监管批准按每股 110,000 USD 加应计未付股息赎回；持有人没有要求赎回的权利。", "nature": "documented", "confidence": "high", "boundary": "发行方可赎回不等于投资者可随时退出。"},
+    {"evidence_id": "E08", "source_id": "gs-series-g", "locator": "Sections 4(a), 5(a), 5(b)", "event_date": "2008-09-29", "availability": "reconstructed", "statement": "累计股息支付依赖合法可用资金与宣派；清算先满足债权人，再按优先顺位向股东分配，资产不足时可能不能全额支付。", "nature": "documented", "confidence": "high", "boundary": "优于普通股的权利不是无风险承诺。"},
+    {"evidence_id": "E09", "source_id": "gs-purchase-agreement", "locator": "协议封面及正文首句", "event_date": "2008-09-29", "availability": "retrospective", "statement": "证券购买协议日期为 2008-09-29。", "nature": "documented", "confidence": "high", "boundary": "尚未确认本附件首次提交的精确时间，不用于截点前信息。"},
+    {"evidence_id": "E10", "source_id": "gs-series-g", "locator": "Section 3(g): Original Issue Date", "event_date": "2008-10-01", "availability": "retrospective", "statement": "原始发行日为 2008-10-01；2011 年赎回公告也回顾此日同时购买优先股与权证。", "nature": "documented", "confidence": "high", "boundary": "与 9 月 23 日公告日区分。"},
+    {"evidence_id": "E11", "source_id": "brk-letter-2008", "locator": "PDF 第 15 页／印刷页 16，Investments 末段；落款见 PDF 第 22 页", "event_date": "2008", "availability": "retrospective", "statement": "Buffett 写道，为 Wrigley、Goldman Sachs、GE 等大额投资出售了部分原本希望保留的持仓，并强调维持充足现金。", "nature": "participant_explanation", "confidence": "high", "boundary": "证明其事后解释；不能据此拆分 Goldman 交易具体资金来源。"},
+    {"evidence_id": "E12", "source_id": "brk-ar-2011", "locator": "PDF 第 42 页／印刷页 40，附注 5 Other investments", "event_date": "2011-04-18", "availability": "retrospective", "statement": "Berkshire 确认收到 Goldman Sachs 优先股赎回款 5.5 billion USD，权证仍存续。", "nature": "reported", "confidence": "high", "unit": "USD billion", "value": 5.5, "scope": "赎回款", "boundary": "不是纯利润，也不是包含所有股息与权证的最终回报。"},
+    {"evidence_id": "E13", "source_id": "gs-warrant-2013", "locator": "公告首段及条款修订说明", "event_date": "2013-03-26", "availability": "retrospective", "statement": "双方修订权证安排为净股结算。", "nature": "documented", "confidence": "high", "boundary": "这是后续修改，不能提前归入原定收益。"},
+    {"evidence_id": "E14", "source_id": "brk-ar-2013", "locator": "PDF 第 44 页／印刷页 42，附注 4 Investments in equity securities", "event_date": "2013-10", "availability": "retrospective", "statement": "2013 年 10 月行权后，Berkshire 收到 13,062,594 股 Goldman Sachs 普通股。", "nature": "reported", "confidence": "high", "unit": "shares", "value": 13062594, "scope": "行权获得股份", "boundary": "不是出售股份收到现金的金额。"},
+    {"evidence_id": "E15", "source_id": "guardian-20080924", "locator": "评论正文前半部分", "event_date": "2008-09-24", "availability": "retrospective", "statement": "同期评论质疑投资者支持救助时的利益关联。", "nature": "contemporary_interpretation", "confidence": "medium", "boundary": "评论性判断；不证明救助必然发生或投资决定的唯一动机。"},
+    {"evidence_id": "E16", "source_id": "brk-letter-2008", "locator": "PDF 第 15 页／印刷页 16，Irish banks 段", "event_date": "2008-12-31", "availability": "retrospective", "statement": "同一封信披露：两家爱尔兰银行股票耗资 244 million USD，年末减记至 27 million USD，并将其称为错误。", "nature": "participant_explanation", "confidence": "high", "boundary": "另一组投资，不能与 Goldman 证券合并计算；仅反驳当年所有金融投资都成功的叙事。"}
+  ],
+  "claims": [
+    {"claim_id": "C1", "text": "不同证券权利形成不同的风险与收益结构。", "type": "inference", "evidence_ids": ["E06", "E07", "E08"], "confidence": "high", "limitation": "不因此保证安全或好价格。"},
+    {"claim_id": "C2", "text": "截点前政策条件在变化，救助的最终效果并不确定。", "type": "inference", "evidence_ids": ["E03", "E04", "E05"], "confidence": "high", "limitation": "不能从后来结果倒推当时概率。"},
+    {"claim_id": "C3", "text": "历史利润及季度平均流动性不能单独确认实时偿付能力。", "type": "inference", "evidence_ids": ["E01", "E02"], "confidence": "high", "limitation": "本案没有完整实时资产负债信息。"},
+    {"claim_id": "C4", "text": "资金配置有机会成本，事后信件承认卖出其他持仓的取舍。", "type": "participant_explanation", "evidence_ids": ["E11"], "confidence": "high", "limitation": "不是单笔资金流的完整拆账。"},
+    {"claim_id": "C5", "text": "公告、发行、赎回和权证行权是不同阶段。", "type": "fact", "evidence_ids": ["E06", "E09", "E10", "E12", "E13", "E14"], "confidence": "high", "limitation": "没有计算完整税后回报。"},
+    {"claim_id": "C6", "text": "等待或拒绝可以符合另一资本提供者的约束。", "type": "teaching_assumption", "evidence_ids": ["E07", "E08", "E11"], "confidence": "medium", "limitation": "未执行方案的真实收益不可知。"},
+    {"claim_id": "C7", "text": "可借鉴的是条款、风险与自身条件的核对，不能归纳为危机买金融股必胜。", "type": "inference", "evidence_ids": ["E07", "E08", "E11", "E15", "E16"], "confidence": "high", "limitation": "历史个案不提供收益保证。"}
+  ]
+}

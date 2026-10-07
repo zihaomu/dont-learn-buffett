@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "case_id": "1985-textile-exit",
+  "title": "一门生意，还值得继续吗？",
+  "subtitle": "1985 · 纺织业务：经营前提、员工责任与退出成本",
+  "summary": "经理和员工都在努力，上一年还有微薄账面利润。你需要决定的不是谁够不够勤奋，而是继续投入究竟还能改变什么。",
+  "years": [1978, 1984, 1985, 1986], "primary_year": 1985,
+  "tags": ["经营假设", "资本开支", "利益冲突"], "reading_minutes": 16,
+  "status": "reviewed",
+  "review": {"date": "2026-10-07", "reviewer": "Codex", "method": "对照先前承诺、财务表、事后解释、BLS 同期统计及地方评论；选项为明确标注的教学重建", "independent_human_review": false, "scope": "所列事实与推断，不声称重建完整内部经营档案", "content_sha256": "dc882dd80982ed1e39514fb39a7f6b2938ba96278b7931952d11ac752f418c71"},
+  "decision_cutoff": "1985-06-30", "cutoff_label": "1985 年 6 月底 · 在 7 月决策之前的教学截点",
+  "role": "能够决定是否继续支持纺织业务的控股公司资本配置者",
+  "decision_actor": "Berkshire Hathaway；Buffett 在次年信件中解释关停决定与自己的误判",
+  "scene": "你要重新审视一项长期支持的业务。它是社区的重要雇主，管理层与工人曾共同改善经营；但行业就业正在缩减，设备投入也未必能带来持久的利润。现在需要决定下一阶段的资金和经营安排。",
+  "reconstruction_notice": "这是教学重建，不是董事会会议实录。截点设在 1985 年 6 月 30 日，实际决策仅能核实到 7 月。BLS 材料核到出版月份；其余卡片重组此前经营记录和后来回顾，不声称这些内容均已在截点前公开，也不包含最终关停和清算结果。",
+  "constraints": [
+    "你是经营控制方，不能像卖出一只股票那样结束对员工、合同与资产处置的责任。具体安置义务、费用与现金预算仍需核实。",
+    "没有完整内部现金流、订单和资本开支方案。本题不要求算出最优关停日；应说明行动前必须补齐哪些数据。",
+    "寻找愿意继续经营的买家是一项行动，不是已经存在的成交机会；买价、期限和接续就业安排均不确定。",
+    "教学假设：可以提出有期限、有预算上限的继续经营方案，但不能默认供货、客户和员工安排无需协商。"
+  ],
+  "information": [
+    {"id": "I1", "kind": "reconstruction", "title": "你此前支持的是一组条件", "text": "1978 年信件把继续支持业务的理由写成四项：社区就业重要、管理层诚实且努力、劳工合作，以及相对投入能取得适度现金回报。它不是单纯的利润最大化承诺，也不是无条件永续经营承诺。", "evidence_ids": ["E01"]},
+    {"id": "I2", "kind": "reconstruction", "title": "上一年的账面利润并非零", "text": "1984 年纺织业务税前经营利润为 41.8 万美元，1983 年为亏损 10 万美元。表中有改善，但没有回答维持竞争力需要再投入多少现金。", "evidence_ids": ["E02"]},
+    {"id": "I3", "kind": "public", "title": "行业就业并未随总体一起增长", "text": "BLS 的 1985 年 6 月刊报告：截至 5 月，服装与纺织品行业合计就业较上年 12 月减少 5.5 万个岗位。这是两个行业的合计，不是本公司的裁员人数。", "evidence_ids": ["E03"]},
+    {"id": "I4", "kind": "reconstruction", "title": "改善工厂，与改善行业位置不同", "text": "先前信件已讨论产品差异不足、资金周转慢和同行同时改进的问题；后来回顾记录了调整产品、机器与销售安排的尝试。管理层的努力不能单独证明下一轮投入可以保住利润。", "evidence_ids": ["E04", "E05"]}
+  ],
+  "question": "你会先采取哪种行动？请写明经营条件、必须补齐的证据，以及愿意承担的责任与代价。",
+  "options": [
+    {"id": "bounded-support", "label": "给业务一段有条件的继续经营期", "reason": "若能找到可核验的订单、产品或成本改善机会，可在约定预算和复核日内继续支持，减少突然退出造成的冲击。", "cost": "承担新增现金消耗；等待也可能减少将来的安置资金，不能不断推迟复核。", "reflection": "请检查是否明确了观察期限、现金上限和终止条件。经理努力或去年有账面利润，都不能替代未来现金流证据；但后来关停也不能自动证明任何短期支持都不合理。"},
+    {"id": "seek-buyer", "label": "限期寻找接续经营者", "reason": "如果对方有不同的产品、渠道或成本条件，出售可能兼顾资本退出与部分就业；需要核实这种差异。", "cost": "买家可能不存在；低价出售也不能保证就业持续，寻找期间仍有经营和尽调成本。", "reflection": "说明买家凭什么能经营得比你更好，以及找不到时怎么办。把出售写成行动方向可以；把它当作已到手的无痛退出方案不可以。"},
+    {"id": "orderly-exit", "label": "准备有序退出，并落实过渡安排", "reason": "如果找不到可持续回报的可信路径，可停止新增长期承诺，将资金和管理精力转向订单收尾、员工过渡与资产处置。", "cost": "承担关停和就业损失的现实后果，也可能放弃尚未充分验证的改善机会。", "reflection": "你需要证明经营前提为何失效，也要列出退出预算和受影响的人。与 Buffett 后来采取相同方向，并不免除对时机、程序和员工安排的论证。"}
+  ],
+  "actual_action": {"text": "按 1985 年信件的回顾，Berkshire 在 7 月决定关闭纺织业务，到年底关停工作大体完成。信件没有给出具体决策日，也不能替代全部关停执行档案。", "evidence_ids": ["E06"]},
+  "outcomes": [
+    {"date": "1985-07", "title": "公司决定关停", "text": "这是次年信件所述的决策月份，不与公开宣布日期混同。", "evidence_ids": ["E06"]},
+    {"date": "1985-09-04", "title": "地方意见进入国会记录", "text": "Studds 收录 Clark 的地方报纸评论，强调就业代价、贸易政策与企业责任。此时关停已经宣布，不能将这些发言提前给决策前的读者。", "evidence_ids": ["E10"]},
+    {"date": "1985-12", "title": "关停工作大体完成", "text": "这是公司回顾的进度，不等于每位员工的安置已获独立核实。", "evidence_ids": ["E06"]},
+    {"date": "1986 年初", "title": "设备变现远低于账面金额", "text": "设备拍卖及此前数月处置的总收入为 163,122 美元；Buffett 称扣除必要售前售后费用后，净额为负。这个数字不是整个业务连同土地、存货和全部负债的清算结果。", "evidence_ids": ["E11"]}
+  ],
+  "lessons": [
+    {"method": "把继续投入的理由写成可被推翻的条件", "conditions": "明确希望保留的社会价值，同时给经营假设设置证据、预算和复核时点。", "evidence_ids": ["E01", "E07", "E08"], "misuse": "把长期承诺变成永不退出，或只要回报不够高就宣布原承诺失效。", "invalidation": "持续现金需求、订单质量或竞争条件不再支持原假设。"},
+    {"method": "把竞争对手的反应放进资本开支分析", "conditions": "判断成本节省由企业保留还是被价格竞争让给客户；区分维持经营和提高价值。", "evidence_ids": ["E04", "E09"], "misuse": "设备更先进就一定更赚钱，或反过来把所有资本开支都视为无用。", "invalidation": "出现真实产品差异、供给约束或合同保护，原有竞争机制可能改变。"},
+    {"method": "分别核算资本退出与人的过渡", "conditions": "列出经营控制方对员工、客户和其他利益方的责任，并核实执行方案。", "evidence_ids": ["E01", "E10", "E11", "E12"], "misuse": "用财务退出正确替代对安置的解释，或假设账面设备价值可以支付全部过渡成本。", "invalidation": "处置报价、接续买方、过渡费用或就业安排出现新证据。"}
+  ],
+  "transfer": {
+    "prompt": "换成一家有现金支付能力的工厂：客户愿意签订覆盖新增设备成本的长期采购合同，但合同可以取消且客户履约能力尚未核实。你还会照搬原来的退出判断吗？哪些前提变了，哪些检查仍不能省？",
+    "rubric": ["条件改变：可执行的采购承诺可能让成本节省不立即被降价竞争吞掉，需要重新分析，不能只因同属纺织业就退出。", "先验证合同：期限、价格调整、取消权、客户信用和替代买家决定所谓订单保障有多可靠。", "没有改变的检查：真实现金流、资本占用、退出与员工过渡成本仍要分别核算。", "继续、暂缓或退出都需要条件；本题不是考你是否记住 Buffett 最后关了工厂。"]
+  },
+  "limitations": ["缺少完整逐年经营现金流、内部资本预算、全部买家接洽和员工安置档案，不给出最优退出日或节省金额。", "股东信中的归因属于 Buffett 的解释，不能证明低工资进口是唯一原因；同期评论提供另一种政策与责任视角，不构成因果定论。", "1978、1984 年信件的首次公开日期未确认，所以相关卡片明示为教学重建资料。", "本地 1984、1985 年 PDF 不完整，已保留原件并登记；本案相关章节对照官方 HTML 使用。", "原文核对不等于独立人工审阅，本案例尚待目标读者试读。"],
+  "evidence": [
+    {"evidence_id": "E01", "source_id": "brk-letter-1978", "locator": "Textiles 末段；本地 PDF 第 3—4 页", "event_date": "1978", "availability": "reconstructed", "statement": "信件列出就业、管理、劳工合作和适度现金回报四项继续经营条件。", "nature": "participant_commitment", "confidence": "high", "boundary": "可以证明当时写下的承诺；本案未核实首次公开日期，也不把承诺当成经营预测必然实现。"},
+    {"evidence_id": "E02", "source_id": "brk-letter-1984", "locator": "经营利润表 Textiles 行；PDF 第 1 页表头、第 2 页数值", "event_date": "1984", "availability": "reconstructed", "statement": "税前经营利润 1984 年为 418 千美元，1983 年为 -100 千美元。", "nature": "reported", "confidence": "high", "unit": "USD thousand", "value": 418, "scope": "Textiles 税前经营利润，1984 年", "boundary": "不是现金流。表中 Berkshire 税后份额分别为 226 与 -63 千美元，不能混用。首次公开日期未知。"},
+    {"evidence_id": "E03", "source_id": "bls-employment-198506", "locator": "PDF 第 6 页／印刷页 4，Industry payroll employment 末段", "event_date": "1985-05", "availability": "public", "statement": "本期报告称服装与纺织品行业就业从 1984 年 12 月至 1985 年 5 月合计减少 55,000 个岗位。", "nature": "reported_estimate", "confidence": "high", "unit": "jobs", "value": -55000, "scope": "美国服装与纺织品行业合计；月度企业调查、季节调整语境", "boundary": "行业背景，不是单家公司人数，也不能据此归因于某一政策。本期基准修订不是今日最终值。"},
+    {"evidence_id": "E04", "source_id": "brk-letter-1978", "locator": "Textiles 前三段；本地 PDF 第 3—4 页", "event_date": "1978", "availability": "reconstructed", "statement": "信件指出资金周转、产品差异不足、过剩产能及同行也在努力降低成本等问题。", "nature": "participant_explanation", "confidence": "high", "boundary": "管理层的分析，不是对每家纺织企业的普遍定律；首次公开日期未核实。"},
+    {"evidence_id": "E05", "source_id": "brk-letter-1985", "locator": "Shutdown of Textile Business，Ken and Garry 段；PDF 第 6 页", "event_date": "1985 及此前", "availability": "reconstructed", "statement": "后来回顾记录了管理层重组产品线、机器配置、分销安排及 Waumbec 收购等尝试。", "nature": "participant_explanation", "confidence": "medium", "boundary": "只据此重建尝试的类别，不伪造会议、具体预算或截至 6 月底每个项目的完成程度。"},
+    {"evidence_id": "E06", "source_id": "brk-letter-1985", "locator": "Shutdown of Textile Business 首段；PDF 第 5 页", "event_date": "1985-07", "availability": "retrospective", "statement": "公司在 1985 年 7 月决定关闭纺织业务，到年末基本完成。", "nature": "participant_report", "confidence": "high", "boundary": "决策月份，不是确切公开宣布日，也不证明所有安置工作完成。"},
+    {"evidence_id": "E07", "source_id": "brk-letter-1985", "locator": "It turned out 段；PDF 第 6 页", "event_date": "1985", "availability": "retrospective", "statement": "Buffett 承认适度现金回报的预期错误；称 1979 年后消耗大量现金，至 1985 年中认为将继续，并称未找到愿意接续经营的买家。", "nature": "participant_explanation", "confidence": "high", "boundary": "证明其事后表述，不是逐年现金流表；不能把 1984 年正经营利润改写成账面亏损。"},
+    {"evidence_id": "E08", "source_id": "brk-letter-1985", "locator": "But in the end nothing worked 段；PDF 第 6 页", "event_date": "1986-03-04", "availability": "retrospective", "statement": "Buffett 认为自己应更早退出，并承认接受了自己愿意相信的判断。", "nature": "participant_self_assessment", "confidence": "high", "boundary": "自我评价不能推导最优退出年月或若早退出必然实现的收益。"},
+    {"evidence_id": "E09", "source_id": "brk-letter-1985", "locator": "Over the years / But the promised benefits / Thus 三段；PDF 第 6—7 页", "event_date": "1985 及此前", "availability": "retrospective", "statement": "其解释是同行也进行降本投资，使节省反映为更低价格；不投则竞争力下降，投入也未必获得好的资本回报。", "nature": "participant_explanation", "confidence": "high", "boundary": "经营机制解释；没有对每个历史项目的预测与实际现金流逐项验证，不泛化为所有行业。"},
+    {"evidence_id": "E10", "source_id": "congress-textiles-19850904", "locator": "PDF 第 39 页末栏引介、第 40 页前两栏／印刷页 22939—22940", "event_date": "1985-09-04", "availability": "retrospective", "statement": "地方评论把危机联系到美元、进口与贸易政策，要求企业承担责任、尽力维持有合理工资条件的就业。", "nature": "contemporary_interpretation", "confidence": "high", "boundary": "高置信度仅指确有这种同期立场，不指其因果解释已证实；工会立场与 Berkshire 独立，但不是全体员工调查。"},
+    {"evidence_id": "E11", "source_id": "brk-letter-1985", "locator": "设备处置段；PDF 第 8 页，Gross proceeds 开头", "event_date": "1986 年初及此前数月", "availability": "retrospective", "statement": "设备处置总收入为 163,122 美元；必要售前售后成本计入后，净额小于零。", "nature": "participant_report", "confidence": "high", "unit": "USD", "value": 163122, "scope": "该段所指机器设备出售，含拍卖前数月处置", "boundary": "不含义为整个纺织业务全部清算回收；不是决策时已知报价，净负金额未披露。"},
+    {"evidence_id": "E12", "source_id": "brk-letter-1985", "locator": "劳工及回报取舍段；PDF 第 6 页", "event_date": "1985", "availability": "retrospective", "statement": "Buffett 不将关停归咎于工人，并区分不为微小回报提升关厂和不持续资助无尽亏损这两种立场。", "nature": "participant_explanation", "confidence": "high", "boundary": "当事人的价值取舍，不是已证明企业履行全部责任，也不是唯一合理伦理标准。"}
+  ],
+  "claims": [
+    {"claim_id": "C1", "text": "此前继续经营具有经济与非经济条件，不能归纳为永不退出。", "type": "inference", "evidence_ids": ["E01"], "confidence": "high", "limitation": "不证明该承诺已充分履行。"},
+    {"claim_id": "C2", "text": "正的单年经营利润不能单独反驳持续现金消耗。", "type": "inference", "evidence_ids": ["E02", "E07"], "confidence": "high", "limitation": "现金流序列缺失，不估计每年的缺口。"},
+    {"claim_id": "C3", "text": "Buffett 把适度现金回报预期和延迟退出视为自己的错误。", "type": "participant_explanation", "evidence_ids": ["E07", "E08"], "confidence": "high", "limitation": "不能反推他在每个早期时点都已经确定知道结局。"},
+    {"claim_id": "C4", "text": "同期就业压力和劳工视角要求把资本退出与就业影响分别讨论。", "type": "inference", "evidence_ids": ["E03", "E10", "E12"], "confidence": "medium", "limitation": "未取得全部安置资料，不给社会成本打总分。"},
+    {"claim_id": "C5", "text": "投资于降本设备是否创造价值，取决于竞争反应等条件。", "type": "inference", "evidence_ids": ["E04", "E09"], "confidence": "medium", "limitation": "没有完整项目级回报数据，不能证明所有改造项目都亏损。"},
+    {"claim_id": "C6", "text": "退出处置价值须另行核实，不能直接采用设备账面价值。", "type": "inference", "evidence_ids": ["E11"], "confidence": "high", "limitation": "不能将后来处置所得提前当作决策前可知的价格。"}
+  ]
+}

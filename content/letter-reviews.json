@@ -1,0 +1,82 @@
+{
+  "1964": {
+    "author": "Warren E. Buffett", "issuer": "Buffett Partnership, Ltd.", "document_kind": "compiled_partnership_letters",
+    "document_date": "1965-01-18", "date_precision": "day",
+    "date_locator": "PDF 第 1 页／汇编印刷页 67，首封信；并非文件内全部信件的日期",
+    "public_at": null, "public_at_status": "unknown", "review_status": "identity_checked",
+    "content_review": "核对首封信的 1957—1964 年三列收益表及脚注，已渲染；第 12 页有署名，后续含 1965 年其他信件，未审核全文",
+    "reviewed_at": "2026-10-07"
+  },
+  "1978": {
+    "author": "Warren E. Buffett", "issuer": "Berkshire Hathaway Inc.", "document_kind": "shareholder_letter",
+    "document_date": "1979-03-26", "date_precision": "day",
+    "date_locator": "PDF 第 8 页落款，与官方 HTML 末尾一致",
+    "original_url": "https://www.berkshirehathaway.com/letters/1978.html",
+    "public_at": null, "public_at_status": "unknown", "review_status": "identity_checked",
+    "completeness_status": "ending_checked",
+    "content_review": "核读纺织业务段落及落款；末尾有署名，不代表逐字版本比对或全信审核",
+    "reviewed_at": "2026-10-07"
+  },
+  "1983": {
+    "original_url": "https://www.berkshirehathaway.com/letters/1983.html",
+    "review_status": "incomplete_copy", "completeness_status": "truncated",
+    "completeness_note": "第 15 页在 annua 一词中途结束；渲染确认原页面如此，不是提取故障。未覆盖完整信件，不从本副本推定落款。",
+    "tasks": ["保留当前副本及哈希", "对照官方完整 HTML 补充独立版本", "复核全文与落款，不能沿用年份推定公开日期"],
+    "reviewed_at": "2026-10-07"
+  },
+  "1984": {
+    "original_url": "https://www.berkshirehathaway.com/letters/1984.html",
+    "review_status": "incomplete_copy", "completeness_status": "truncated",
+    "completeness_note": "第 15 页在 major cloud ove 中途结束，已渲染确认。第 1—2 页经营利润表可读，但不能把本文件当作完整信件。",
+    "content_review": "纺织业务利润行已与官方 HTML 对照；其余内容不宣称审核完成",
+    "tasks": ["保留当前副本及哈希", "对照官方完整 HTML 补充独立版本", "核验落款和首次公开时间"],
+    "reviewed_at": "2026-10-07"
+  },
+  "1985": {
+    "original_url": "https://www.berkshirehathaway.com/letters/1985.html",
+    "review_status": "incomplete_copy", "completeness_status": "truncated",
+    "completeness_note": "第 20 页在 We expect WPC’s business values to grow at 中途结束，已渲染确认。纺织关停章节在第 5—8 页可读；完整信件与落款须以官方 HTML 补证。",
+    "content_review": "核读纺织章节并与官方完整网页对应；另核第 19 页 Washington Post 回顾；未审核全信",
+    "tasks": ["保留当前副本及哈希", "补充官方完整 HTML 版本", "首次公开日期仍待核"],
+    "reviewed_at": "2026-10-07"
+  },
+  "2007": {
+    "author": "Warren E. Buffett",
+    "issuer": "Berkshire Hathaway Inc.",
+    "document_kind": "shareholder_letter",
+    "document_date": "2008-02",
+    "date_precision": "month",
+    "date_locator": "PDF 第 21 页，印刷页 22，落款只到月份",
+    "public_at": null,
+    "public_at_status": "unknown",
+    "review_status": "identity_checked",
+    "content_review": "仅核对落款及与本案相关段落，未逐条审核全信",
+    "reviewed_at": "2026-10-07"
+  },
+  "2008": {
+    "author": "Warren E. Buffett",
+    "issuer": "Berkshire Hathaway Inc.",
+    "document_kind": "shareholder_letter",
+    "document_date": "2009-02-27",
+    "date_precision": "day",
+    "date_locator": "PDF 第 22 页，印刷页 23，落款",
+    "public_at": null,
+    "public_at_status": "unknown",
+    "review_status": "identity_checked",
+    "content_review": "已核读 PDF 第 3、15、22 页；第 15 页经渲染核对，印刷页 16",
+    "reviewed_at": "2026-10-07"
+  },
+  "2009": {
+    "author": "Warren E. Buffett",
+    "issuer": "Berkshire Hathaway Inc.",
+    "document_kind": "shareholder_letter",
+    "document_date": "2010-02-26",
+    "date_precision": "day",
+    "date_locator": "PDF 第 19 页，印刷页 20，落款",
+    "public_at": null,
+    "public_at_status": "unknown",
+    "review_status": "identity_checked",
+    "content_review": "已核读 PDF 第 3、19 页；作为事后自述使用",
+    "reviewed_at": "2026-10-07"
+  }
+}

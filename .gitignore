@@ -6,6 +6,7 @@ __pycache__/
 env/
 venv/
 .venv/
+.cache/
 pip-wheel-metadata/
 .pytest_cache/
 .mypy_cache/
