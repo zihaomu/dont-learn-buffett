@@ -104,6 +104,10 @@ def validate_case(case: dict, sources: dict, article: str, root: Path = ROOT) ->
         require(bool(case["review"].get("date")) and bool(case["review"].get("reviewer")), f"{label}: missing review record")
         for option in case["options"]:
             require(all(option.get(f) for f in ("label", "reason", "cost", "reflection")), f"{label}: incomplete option")
+        require(bool(case["outcomes"]), f"{label}: ready case missing outcomes")
+        for outcome in case["outcomes"]:
+            require(all(isinstance(outcome.get(f), str) and outcome[f].strip()
+                        for f in ("date", "title", "text")), f"{label}: incomplete outcome")
         for lesson in case["lessons"]:
             require(all(lesson.get(f) for f in ("method", "conditions", "misuse", "invalidation")), f"{label}: incomplete lesson")
         require(case["review"].get("content_sha256") == review_fingerprint(case, sources, article, root),

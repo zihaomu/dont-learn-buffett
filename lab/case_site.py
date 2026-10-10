@@ -14,6 +14,7 @@ from markdown_it import MarkdownIt
 
 from case_data import READY, ROOT, load_content
 from discovery_data import load_discovery, local_source_path
+from research_data import load_research, YEAR_STATUSES
 
 MD = MarkdownIt("commonmark", {"html": False}).enable("table")
 E = html.escape
@@ -92,9 +93,9 @@ def research_page(cases: list[dict], discovery: dict) -> str:
             cards.append(f'''<article class="discovery-card" id="{t['id']}" data-topic-id="{t['id']}">
 <p class="eyebrow">{E(t['period'])} / {E(t['theme'])}</p><h3>{E(t['title'])}</h3>
 <p class="meta">原信已定位 · 待补历史材料 · 不是完整练习</p>
-<p><b>信里记下了什么：</b>{E(t['record'])}</p><p><b>真正的取舍：</b>{E(t['tension'])}</p>
+<p><b>已定位的记录：</b>{E(t['record'])}</p><p><b>真正的取舍：</b>{E(t['tension'])}</p>
 <p><b>值得研究的学习问题：</b>{E(t['learn'])}</p>
-<details><summary>查看原信出处与研究缺口</summary>{discovery_source_links(t['sources'])}<p><b>还缺什么：</b>{E(t['gaps'])}</p></details></article>''')
+<details><summary>查看来源与研究缺口</summary>{discovery_source_links(t['sources'])}<p><b>还缺什么：</b>{E(t['gaps'])}</p></details></article>''')
         groups.append(f'<section id="priority-{priority}"><div class="section-head"><h2>{E(label)}</h2><span class="meta">{len(selected)} 项候选</span></div><div class="discovery-grid">{"".join(cards)}</div></section>')
     chains = []
     for chain in discovery["deepening"]:
@@ -104,9 +105,9 @@ def research_page(cases: list[dict], discovery: dict) -> str:
     return shell("决策地图：更多问题，更深研究", f'''<header class="case-heading"><p class="eyebrow">Decision research map</p>
 <h1>一笔投资，<br>往往不止一个决定。</h1><p class="lede">把买入之后的持有、追加、退出与责任也纳入研究。既寻找值得学习的判断，也检查失效的假设和不能照搬的条件。</p></header>
 <div class="research-counts"><span><strong>{len(cases)}</strong> 个完整练习</span><span><strong>{len(topics)}</strong> 项待深入选题</span><span><strong>1</strong> 篇对照深读</span></div>
-<aside class="notice">这不是 {len(cases) + len(topics)} 个完成案例。下方新选题仅核对了所列原信段落，尚缺同期背景、反证或事前信息包。此页包含行动与后续结果；若想先练习，请从<a href="index.html#cases">完整案例</a>进入。</aside>
+<aside class="notice">这不是 {len(cases) + len(topics)} 个完成案例。下方新选题仅按标注范围核对了所列材料，尚缺同期背景、反证或事前信息包。此页包含行动与后续结果；若想先练习，请从<a href="index.html#cases">完整案例</a>进入。</aside>
 {promoted}<section class="reading-feature"><p class="eyebrow">现在可以继续读</p><h2>{E(reading['title'])}</h2><p>{E(reading['summary'])}</p><a class="button" href="readings/{reading['id']}.html">打开深读文章 →</a></section>
-<nav class="stepnav" aria-label="地图章节"><a href="#priority-1">优先选题</a><a href="#priority-2">继续扩展</a><a href="#priority-3">后续研究</a><a href="#decision-chains">已有案例，继续深挖</a></nav>
+<nav class="stepnav" aria-label="地图章节"><a href="#priority-1">优先选题</a><a href="#priority-2">继续扩展</a><a href="#priority-3">后续研究</a><a href="#decision-chains">已有案例，继续深挖</a><a href="years.html#coverage">逐年筛查进度</a></nav>
 {''.join(groups)}<section id="decision-chains"><div class="section-head"><h2>把已有案例拆成决策链</h2></div><p>以下是深化方向，不把一个案例拆成标题后重复计数。</p><div class="discovery-grid">{''.join(chains)}</div></section>
 <p class="footnote">核读与整理：{E(discovery['updated_at'])} · Codex；独立人工审阅未完成。回顾性信件不能直接充当早年已公开信息。本地 PDF 可能为汇编或不完整副本，只使用注明段落。<a href="data/discovery.json">下载选题、出处与缺口清单</a>。</p>''')
 
@@ -140,6 +141,8 @@ def evidence_html(case: dict, sources: dict, prefix: str) -> str:
 
 
 def review_html(case: dict, sources: dict, prefix: str, standalone: bool = False) -> str:
+    review_note = (f"内容核对：{E(case['review']['date'])} · {E(case['review']['reviewer'])}；独立人工审阅与试读状态见上方边界说明。"
+                   if case['status'] in READY else "草稿：尚无内容审核回执；独立审阅与读者试读均未完成。")
     timelines = "".join(f'<article><time>{E(o["date"])}</time><h3>{E(o["title"])}</h3><p>{E(o["text"])} {refs(o["evidence_ids"])}</p></article>' for o in case["outcomes"])
     lessons = "".join(f'''<article class="lesson"><h3>{E(l['method'])}</h3><p><b>适用条件：</b>{E(l['conditions'])}</p>
 <p><b>容易误用：</b>{E(l['misuse'])}</p><p><b>重新判断的信号：</b>{E(l['invalidation'])}</p><p>{refs(l['evidence_ids'])}</p></article>''' for l in case["lessons"])
@@ -156,13 +159,15 @@ def review_html(case: dict, sources: dict, prefix: str, standalone: bool = False
 <div class="prose">{MD.render(case['article'])}</div><h2>把时间重新展开</h2><div class="timeline">{timelines}</div>
 <h2>可以带走的方法</h2>{lessons}{transfer}<h2>证据与原文</h2><p class="meta">每条引用说明了它能证明什么，以及不能证明什么。点击展开原文出处。</p>
 {evidence_html(case, sources, prefix)}<h2>这个案例还不能回答什么</h2><ul>{limits}</ul>
-<p class="footnote">内容核对：{E(case['review']['date'])} · {E(case['review']['reviewer'])}；独立人工审阅与试读状态见上方边界说明。</p></section>'''
+<p class="footnote">{review_note}</p></section>'''
 
 
 def case_page(case: dict, sources: dict, standalone: bool = False) -> str:
     prefix = "../"
     heading = f'''<header class="case-heading"><p class="eyebrow">Case file / {case['primary_year']} / {E(' · '.join(case['tags']))}</p>
 <h1>{E(case['title'])}</h1><p class="lede">{E(case['subtitle'])}</p><span class="meta">约 {case['reading_minutes']} 分钟 · {len(case['evidence'])} 条可追溯证据</span></header>'''
+    if case['status'] not in READY:
+        heading = '<aside class="notice" data-draft-notice><b>草稿预览 · 未审核</b><p>仅供本地核对，不计完整练习。独立审阅与读者试读均未完成。</p></aside>' + heading
     if standalone:
         body = f'''{heading}<div class="reading"><p class="review-direct-note">你正在直接阅读复盘，下面包含实际行动与后续结果。<a href="{case['case_id']}.html">返回决策练习</a></p>{review_html(case, sources, prefix, True)}</div>'''
         return shell(case["title"] + " · 复盘", body, prefix, True)
@@ -191,8 +196,9 @@ def case_page(case: dict, sources: dict, standalone: bool = False) -> str:
     return shell(case["title"], body, prefix, True)
 
 
-def year_page(year: int, cases: list[dict], events: list[dict], inventory: dict, discovery: dict | None = None) -> str:
-    related = [c for c in cases if year in c["years"]]
+def year_page(year: int, cases: list[dict], events: list[dict], inventory: dict, discovery: dict | None = None, research: dict | None = None) -> str:
+    current = [c for c in cases if int(c["decision_cutoff"][:4]) == year]
+    related = [c for c in cases if year in c["years"] and c not in current]
     topics = [e for e in events if int(e["year"]) == year]
     topic_text = "".join(f'<li>{E(e["title"])}：旧选题，具体主张尚待重新复核。</li>' for e in topics)
     discovered = [t for t in [*(discovery or {}).get("topics", []), *(discovery or {}).get("promoted", [])] if year in t["years"]]
@@ -201,31 +207,64 @@ def year_page(year: int, cases: list[dict], events: list[dict], inventory: dict,
     warning = ""
     if record.get("completeness_status") == "truncated":
         warning = f'<aside class="notice">副本不完整：{E(record["completeness_note"])} <a href="{E(record["original_url"])}">查看官方完整网页</a>。</aside>'
+    elif record.get("completeness_status") in {"version_conflict", "incomplete_copy"}:
+        warning = f'<aside class="notice" data-version-warning="{E(record["completeness_status"])}">副本存在版本问题：{E(record["completeness_note"])} <a href="{E(record["original_url"])}">查看年报扫描对应页</a>。扫描为第三方转载，实际核读范围见下方记录。</aside>'
+    scan = ""
+    if research:
+        row = next(r for r in research["years"] if r["year"] == year)
+        readings = [r for r in research["readings"] if r["id"] in row["reading_ids"]]
+        reading_items = ''.join(f'<li><a href="../data/discovery-primary/{Path(r["local_path"]).name}#page={r["pages"][0]}">{E(Path(r["local_path"]).name)} · PDF {r["pages"][0]}—{r["pages"][1]}</a>：{E(r["scope"])}<br><span class="meta">文档日期：{E(r.get("document_date") or "未确认")}；首次公开：{E(r.get("public_at") or "未确认")}。{E(r["limitations"])}</span></li>' for r in readings)
+        gaps = ''.join(f'<li>{E(g)}</li>' for g in row['gaps'])
+        scan = f'<section class="year-scan" data-scan-status="{row["scan_status"]}"><h2>这一年的研究到哪里了</h2><p>{E(YEAR_STATUSES[row["scan_status"]])}。当年独立截点练习 {len(current)} 篇；其他年份关联 {len(related)} 篇；相关候选 {len(row["topic_ids"])} 项；未定型线索 {len(row["unresolved_ids"])} 项。</p><p>下一步：{E(row["next_step"])}</p>{"<ul>" + reading_items + "</ul>" if readings else "<p class=\"meta\">已有案例和候选沿用其原文定位，不代表本轮已完成全年筛查。</p>"}{"<h3>资料缺口</h3><ul>" + gaps + "</ul>" if gaps else ""}<p><a href="../years.html#coverage">查看全部年份台账</a> · <a href="../data/year-research.json">下载可核对的研究记录</a></p></section>'
     return shell(f"{year} 年资料索引", f'''<p class="eyebrow">Archive / {year}</p><h1>{year} 年资料索引</h1>
 <p>年份帮助定位材料。一年可能有多个决定，一项决定也可能持续多年。</p>
-{case_cards(related, '../') if related else '<div class="notice">这一年尚无完成审核的决策案例。我们保留资料入口，不用年代概述自动生成答案。</div>'}
+<section data-cutoff-cases="{len(current)}"><h2>当年独立截点的练习</h2>{case_cards(current, '../') if current else '<div class="notice">这一年尚无独立截点的完整练习。相关案例和研究线索另列，不用年代概述自动生成答案。</div>'}</section>
+{('<section data-related-cases="' + str(len(related)) + '"><h2>其他年份的相关案例</h2><p class="meta">包含本年的背景或后续阶段，不计为本年新增练习。</p>' + case_cards(related, '../') + '</section>') if related else ''}
 <div class="reading"><h2>原始资料</h2><p><a href="{REPO}/blob/main/raw_data/primary/warren_buffett_letters/{year}.pdf">{year} 年文件副本</a> · <a href="../sources.html">出处与核验状态</a></p>
 {warning}
 <p class="meta">文件名表示档案索引年份，不一定是公开年份；早期文件可能包含多封信。身份与日期仍按审计队列逐份核对。</p>
+{scan}
 {f'<h2>新挖掘的决策问题</h2><ul>{discovery_links}</ul>' if discovery_links else ''}
 {f'<h2>旧版研究选题</h2><ul>{topic_text}</ul>' if topic_text else ''}<p><a href="../years.html">← 返回全部年份</a></p></div>''', "../")
 
 
-def years_page(cases: list[dict]) -> str:
-    covered = {y for c in cases for y in c["years"]}
-    links = "".join(f'<a class="{"available" if y in covered else "pending"}" href="decisions/{y}.html" aria-label="{y} 年，{"有相关案例" if y in covered else "资料索引，案例待研究"}">{y}</a>' for y in range(1957, 2025))
-    return shell("年份与研究进度", f'<p class="eyebrow">Research archive</p><h1>年份是入口，决策才是主线。</h1><p>深绿色年份有相关案例，其余提供资料索引。未完成的研究保持空白。</p><div class="year-grid">{links}</div><p><a href="performance.html">查看历史收益与口径说明 →</a></p>')
+def years_page(cases: list[dict], research: dict | None = None) -> str:
+    covered = {int(c["decision_cutoff"][:4]) for c in cases}
+    links = "".join(f'<a class="{"available" if y in covered else "pending"}" href="decisions/{y}.html" aria-label="{y} 年，{"有独立截点练习" if y in covered else "资料索引，独立练习待研究"}">{y}</a>' for y in range(1957, 2025))
+    coverage = ""
+    if research:
+        counts = research['counts']
+        complete = sum(n for status, n in counts['year_statuses'].items() if status.startswith('scanned_'))
+        rows = ''.join(f'<tr data-research-year="{r["year"]}"><th scope="row"><a href="decisions/{r["year"]}.html">{r["year"]}</a></th><td>{E(YEAR_STATUSES[r["scan_status"]])}</td><td>{len(r["cutoff_case_ids"])} / {len(r["related_case_ids"])}</td><td>{len(r["topic_ids"])}</td></tr>' for r in research['years'])
+        coverage = f'<section id="coverage"><h2>逐年筛查台账</h2><p>{counts["cases"]} 篇完整练习 · {counts["topics"]} 项原文已定位候选 · {counts["unresolved"]} 项未定型线索。已完成约定范围年度筛查 {complete} / 68；局部核读不等于整年扫完。</p><p class="meta">候选可关联多个年份，下表不能相加得到独立候选总数。独立练习按题目截点统计，跨年背景不重复计数。</p><div class="table-scroll"><table><thead><tr><th>年份</th><th>年度筛查</th><th>独立 / 关联练习</th><th>相关候选</th></tr></thead><tbody>{rows}</tbody></table></div><p><a href="data/year-research.json">下载逐年研究记录</a></p></section>'
+    return shell("年份与研究进度", f'<p class="eyebrow">Research archive</p><h1>年份是入口，决策才是主线。</h1><p>深绿色年份有独立截点的练习；其他年份提供关联案例、候选或资料入口。没有证据的年份保持空白。</p><div class="year-grid">{links}</div>{coverage}<p><a href="performance.html">查看历史收益与口径说明 →</a></p>')
 
 
-def sources_page(cases: list[dict], sources: dict) -> str:
+def sources_page(cases: list[dict], sources: dict, inventory: list[dict]) -> str:
     used = {e["source_id"] for c in cases for e in c["evidence"]}
+    truncated = [r for r in inventory if r.get('completeness_status') == 'truncated']
+    truncated_links = '、'.join(
+        f'<a data-truncated-source="{E(r["document_id"])}" href="decisions/{int(r["filename_year"])}.html">{E(r["document_id"])}</a>'
+        for r in truncated
+    )
+    completeness_notice = (
+        f'<p>已确认 {truncated_links} 的本地副本存在截断。原件保留用于追溯，相关年份页提供官方完整网页；不将这些副本标为完整信件。</p>'
+        if truncated else ''
+    )
+    version_issues = [r for r in inventory if r.get('completeness_status') in {'version_conflict', 'incomplete_copy'}]
+    if version_issues:
+        issue_items = ''.join(
+            f'<li><a data-version-source="{E(r["document_id"])}" href="decisions/{int(r["filename_year"])}.html">{E(r["document_id"])}</a>：{E(r["completeness_note"])}</li>'
+            for r in version_issues
+        )
+        completeness_notice += f'<aside class="notice"><h2>已知转录差异与漏句</h2><p>署名和末页齐全也不保证正文没有遗漏。以下副本保留原字节，年份页提供对照原页：</p><ul>{issue_items}</ul></aside>'
     items = "".join(f'''<article id="source-{E(s['source_id'])}"><span class="meta">{E(s['type'])} · {E(s['author'])}</span>
 <h3><a href="{E(s['url'])}">{E(s['title'])}</a></h3><p>文档日期：{E(s.get('document_date') or '未确认')} · 公开日期：{E(s.get('public_at') or '未确认')} · 获取：{E(s['accessed_at'])}</p>
 <p>{E(s['read_scope'])}</p><p class="meta">{E(s['limitations'])}</p></article>''' for sid, s in sources.items() if sid in used)
     return shell("资料与证据", f'''<div class="reading"><p class="eyebrow">Sources & evidence</p><h1>每个判断，都应当能追到出处。</h1>
 <p>股东信是研究的起点。公司公告用于核对交易，政策文件说明当时规则，同期报道帮助检视不同解释。不同网站转载同一公告，只算一条来源链。</p>
-<aside class="notice">当前档案有 77 份信件 PDF。文件存在不代表已经逐条核验；作者、落款、公开日期和原始版本仍在逐份审计。</aside>
-<p>已确认 1983、1984、1985 年的本地转载副本在句中截断。原件保留用于追溯，相关年份页提供官方完整网页；不将这些副本标为完整信件。</p>
+<aside class="notice">当前档案有 {len(inventory)} 份信件 PDF。文件存在不代表已经逐条核验；作者、落款、公开日期和原始版本仍在逐份审计。</aside>
+{completeness_notice}
 <p><a href="data/letter_inventory.json">下载逐份档案元数据与核验状态</a> · <a href="{REPO}/tree/main/raw_data/primary/warren_buffett_letters">原始 PDF 档案</a></p>
 <h2>案例使用的来源</h2><div class="source-index">{items}</div><h2>如何定位一个主张</h2><p>在案例复盘中点击 E 编号，展开具体段落、PDF 页码、事实性质及使用边界。文档日期未知时保留未知，不以文件名填补。</p></div>''')
 
@@ -265,11 +304,20 @@ def performance_page(rows: list[dict], early_report: dict) -> str:
 <p><a href="data/returns.csv">下载原始加工表及所有口径字段</a>。表中保留的旧拼接序列只供追溯，不用作本页同口径比较。</p></div>''')
 
 
-def build_site(destination: Path) -> dict:
+def build_site(destination: Path, draft_case_id: str | None = None) -> dict:
     cases, sources = load_content()
     ready = [c for c in cases if c["status"] in READY]
+    drafts = []
+    if draft_case_id:
+        drafts = [c for c in cases if c['case_id'] == draft_case_id and c['status'] not in READY]
+        if len(drafts) != 1:
+            raise ValueError('draft preview requires an existing non-ready case')
+    # Draft-only sources and their local files do not enter a normal build.
+    used = {e['source_id'] for c in [*ready, *drafts] for e in c['evidence']}
+    sources = {sid: s for sid, s in sources.items() if sid in used}
     ready.sort(key=lambda c: (c["primary_year"], c["case_id"]), reverse=True)
     discovery = load_discovery({c["case_id"] for c in ready})
+    research = load_research(cases, discovery)
     with (ROOT / "raw_data/processed/returns.csv").open(encoding="utf-8", newline="") as stream:
         rows = list(csv.DictReader(stream))
     early_report = json.loads((ROOT / "content/partnership-returns.json").read_text())
@@ -291,21 +339,25 @@ def build_site(destination: Path) -> dict:
         target.write_text(text, encoding="utf-8")
     write("assets/site.css", (ROOT / "content/site.css").read_text())
     write("assets/case.js", (ROOT / "content/case.js").read_text())
-    write("index.html", index_page(ready, discovery))
+    index = index_page(ready, discovery)
+    if drafts:
+        notice = f'<aside class="notice" data-draft-entry><b>本地草稿审阅区，不计入下方完整练习</b><p><a href="cases/{drafts[0]["case_id"]}.html">打开草稿练习：{E(drafts[0]["title"])}</a> · <a href="cases/{drafts[0]["case_id"]}-review.html">直接读草稿复盘（含结果）</a></p></aside>'
+        index = index.replace('<main id="main">', '<main id="main">' + notice, 1)
+    write("index.html", index)
     write("research.html", research_page(ready, discovery))
     write(f"readings/{discovery['reading']['id']}.html", reading_page(discovery))
-    write("years.html", years_page(ready))
-    write("sources.html", sources_page(ready, sources))
+    write("years.html", years_page(ready, research))
+    write("sources.html", sources_page(ready, sources, list(inventory.values())))
     write("performance.html", performance_page(rows, early_report))
     method = (ROOT / "doc/research-method.md").read_text()
     write("method.html", shell("研究方法", '<div class="reading prose">' + MD.render(method) + '</div>'))
-    for case in ready:
+    for case in [*ready, *drafts]:
         write(f"cases/{case['case_id']}.html", case_page(case, sources))
         write(f"cases/{case['case_id']}-review.html", case_page(case, sources, True))
     for year in range(1957, 2025):
-        write(f"decisions/{year}.html", year_page(year, ready, events, inventory, discovery))
+        write(f"decisions/{year}.html", year_page(year, ready, events, inventory, discovery, research))
     for event in events:
-        write(f"events/{event['slug']}.html", year_page(int(event["year"]), ready, events, inventory, discovery))
+        write(f"events/{event['slug']}.html", year_page(int(event["year"]), ready, events, inventory, discovery, research))
     (destination / "data/primary").mkdir(parents=True, exist_ok=True)
     for relative in ("returns.csv", "letter_inventory.json"):
         shutil.copy2(ROOT / "raw_data/processed" / relative, destination / "data" / relative)
@@ -320,9 +372,15 @@ def build_site(destination: Path) -> dict:
                 path = local_source_path(source["local_path"])
                 shutil.copy2(path, destination / "data/discovery-primary" / path.name)
     write("data/discovery.json", json.dumps(discovery, ensure_ascii=False, indent=2) + "\n")
+    for reading in research['readings']:
+        path = local_source_path(reading['local_path'])
+        shutil.copy2(path, destination / 'data/discovery-primary' / path.name)
+    write("data/year-research.json", json.dumps(research, ensure_ascii=False, indent=2) + "\n")
     write("data/partnership-returns.json", json.dumps(early_report, ensure_ascii=False, indent=2) + "\n")
     # Full case data is an auditable export, not a confidentiality boundary for the exercise.
     write("data/cases.json", json.dumps(ready, ensure_ascii=False, indent=2) + "\n")
+    if drafts:
+        write("data/draft-cases.json", json.dumps(drafts, ensure_ascii=False, indent=2) + "\n")
     write("data/sources.json", json.dumps(sources, ensure_ascii=False, indent=2) + "\n")
     # Keep old download URLs reachable without reviving unsupported annual narratives.
     write("data/decisions.json", json.dumps({

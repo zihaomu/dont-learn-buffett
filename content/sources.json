@@ -1,5 +1,200 @@
 [
   {
+    "source_id": "bnsf-agreement-20091102", "title": "BNSF 原合并协议（2009-11-02）", "author": "Berkshire Hathaway / BNSF / R Acquisition Company", "type": "merger_agreement",
+    "document_date": "2009-11-02", "public_at": "2009-11-03", "public_at_status": "verified",
+    "public_at_basis": "SEC 8-K 索引：2009-11-03 接收；https://www.sec.gov/Archives/edgar/data/934612/000095015709000805/0000950157-09-000805-index.htm；不是签署前公开。",
+    "url": "https://www.sec.gov/Archives/edgar/data/934612/000095015709000805/ex2-1.htm",
+    "alternative_url": "https://www.bnsf.com/about-bnsf/financial-information/berkshire-hathaway-merger-filings/pdf/berkshirehathaway_S4A_20091223.pdf#page=132",
+    "version": "SEC Exhibit 2.1；S4A 附件 A 复本互校", "coverage": "支付、配售、股价区间、资金陈述及交割约束", "accessed_at": "2026-10-09",
+    "read_scope": "§§2.1—2.3、2.6、4.10、6—7 相关段及 8.1；非全文法律审计", "independence_group": "bnsf-berkshire-transaction",
+    "limitations": "待批条款是事后公开原件的教学重建。保密披露函和原会议包未取得；资金陈述不是银行证明。SEC HTML 下载本轮返回 403，备用合同已在 S4A 本地 PDF 保存，不把两份复本算独立证据。"
+  },
+  {
+    "source_id": "brk-bnsf-s4a-20091223", "title": "Berkshire S4A：BNSF 交易背景与融资", "author": "Berkshire Hathaway / BNSF", "type": "securities_filing",
+    "document_date": "2009-12-23", "public_at": "2009-12-23", "public_at_status": "verified", "public_at_basis": "封面 As filed with the SEC on December 23, 2009；修订第 2 版，不是首次注册日。",
+    "url": "https://www.bnsf.com/about-bnsf/financial-information/berkshire-hathaway-merger-filings/pdf/berkshirehathaway_S4A_20091223.pdf",
+    "local_path": "raw_data/primary/bnsf-context/s4a-20091223.pdf", "version": "公司档案原 PDF，195 页", "coverage": "私人谈判、批准签署、预测信息边界及预计融资", "accessed_at": "2026-10-09",
+    "read_scope": "前轮核 PDF 45—51、87—88 及附件相关段；草稿 v2 自审重读 PDF 45、48—49、51、87—88、133、135—136、140—141、152、160—164，目检 87、136、141；15.8 十亿美元及 50/50 来源在 PDF 87，88 为融资续文。详见 doc/review-2009-bnsf.md", "independence_group": "bnsf-berkshire-transaction",
+    "limitations": "当事方申报，非独立会议记录。四套内部预测未向 Berkshire 提供，不进入买方事前卡；卖方公平性意见不能证明买方买价合理，195 页未全审。"
+  },
+  {
+    "source_id": "bnsf-q3-2009", "title": "BNSF 2009 Q3 10-Q", "author": "Burlington Northern Santa Fe Corporation", "type": "quarterly_report",
+    "document_date": "2009-10-23", "public_at": "2009-10-23", "public_at_status": "verified",
+    "public_at_basis": "SEC 申报索引接收 2009-10-23 08:01:03；https://www.sec.gov/Archives/edgar/data/934612/000095012309052564/0000950123-09-052564-index.htm。数据期截至 09-30。",
+    "url": "https://www.sec.gov/Archives/edgar/data/934612/000095012309052564/d68781e10vq.htm", "archived_path": "raw_data/primary/bnsf-context/bnsf-q3-2009.html",
+    "version": "SEC 原 HTML（已保存）；未转换成 PDF", "coverage": "2009 三季度及前九个月财务与运量", "accessed_at": "2026-10-09",
+    "read_scope": "印刷 3—5、33—34、39—41 相关表及经营段；草稿轮复核损益、现金流口径及货运收入段", "independence_group": "bnsf",
+    "limitations": "季度未审计报表，不是公司内在价值模型；燃油附加费、业务量和基础定价不能混同。资本支出有设备及融资项目，不能随手推成所有者盈余。"
+  },
+  {
+    "source_id": "brk-q2-2009-bnsf", "title": "Berkshire 2009 Q2 10-Q：现金与 BNSF 持股", "author": "Berkshire Hathaway Inc.", "type": "quarterly_report",
+    "document_date": "2009-08-07", "public_at": "2009-08-07", "public_at_status": "verified", "public_at_basis": "https://www.berkshirehathaway.com/news/aug0709.pdf 首页称 10-Q 已上线；不是以 06-30 数据期冒充发布日期。",
+    "url": "https://www.berkshirehathaway.com/qtrly/2ndqtr09.pdf", "local_path": "raw_data/primary/bnsf-context/berkshire-q2-2009.pdf",
+    "version": "官方 PDF，40 页", "coverage": "截至 2009-06-30 的资金与持股公开基线", "accessed_at": "2026-10-09",
+    "read_scope": "PDF 5、10、32／印刷 4、9、31；草稿 v2 自审重读这三页，重新目检 PDF 32 的流动性判断与限制；另重查 08-07 发布稿首页上线声明", "independence_group": "berkshire",
+    "limitations": "不是 11-02 当日可自由划转的现金；三季报 11-06 才发布，不可倒灌。未取得当日内部资金压力表。"
+  },
+  {
+    "source_id": "up-q3-20091022", "title": "Union Pacific 2009 Q3 业绩发布稿", "author": "Union Pacific Corporation", "type": "company_release",
+    "document_date": "2009-10-22", "public_at": "2009-10-22", "public_at_status": "dated_release",
+    "url": "https://www.sec.gov/Archives/edgar/data/100885/000119312509211553/dex991.htm", "version": "SEC 托管发布稿", "coverage": "同业 Q3 运量和低位趋稳展望", "accessed_at": "2026-10-09",
+    "read_scope": "前四页经营、Outlook 及前瞻警告；本轮重读，不全审附后报表", "independence_group": "union-pacific",
+    "limitations": "独立同业，货种和线路不同，不能替代 BNSF 财务；低位趋稳是管理层判断。正文可由检索工具读取，本轮直接下载返回 403，原网页快照待补。"
+  },
+  {
+    "source_id": "bea-gdp-2009q3-advance", "title": "BEA：2009 Q3 GDP 初值（2009-10-29）", "author": "U.S. Bureau of Economic Analysis", "type": "government_statistics",
+    "document_date": "2009-10-29", "public_at": "2009-10-29", "public_at_status": "dated_release",
+    "url": "https://www.bea.gov/news/2009/gross-domestic-product-third-quarter-2009-advance-estimate", "archived_path": "raw_data/primary/bnsf-context/bea-gdp-20091029.html",
+    "version": "官方历史发布 HTML（已保存）", "coverage": "当时的第三季度实际 GDP 初值及修订警告", "accessed_at": "2026-10-09",
+    "read_scope": "正文首段、季调折年率脚注及资料不完整／将修订说明；本轮重读", "independence_group": "bea",
+    "limitations": "使用当时初值，不换成今天修订序列；宏观回升不能证明铁路需求已恢复或某个买价合理，不推定 Buffett 因此交易。"
+  },
+  {
+    "source_id": "brk-bnsf-announcement-20091103", "title": "Berkshire／BNSF 联合收购公告", "author": "Berkshire Hathaway / BNSF", "type": "company_release",
+    "document_date": "2009-11-03", "public_at": "2009-11-03", "public_at_status": "dated_release",
+    "url": "https://www.berkshirehathaway.com/news/nov0309.pdf", "local_path": "raw_data/primary/bnsf-context/announcement-20091103.pdf",
+    "version": "官方原 PDF", "coverage": "剩余股份收购与全部交易估值口径", "accessed_at": "2026-10-09",
+    "read_scope": "PDF 1—2 已核文字与图像，非所有后附免责声明逐段审阅", "independence_group": "bnsf-berkshire-transaction",
+    "limitations": "签署后公告，不能作公众事前材料；交易估值含旧持股及目标债务，不等于新增现金。支付摘要精度以原协议为准。"
+  },
+  {
+    "source_id": "brk-bnsf-close-20100212", "title": "Berkshire／BNSF 完成及最终配售公告", "author": "Berkshire Hathaway Inc.", "type": "company_release",
+    "document_date": "2010-02-12", "public_at": "2010-02-12", "public_at_status": "dated_release",
+    "url": "https://www.berkshirehathaway.com/news/feb1210.pdf", "local_path": "raw_data/primary/bnsf-context/close-20100212.pdf",
+    "version": "官方原 PDF，1 页", "coverage": "交割完成、现金总额及卖方选择的配售", "accessed_at": "2026-10-09",
+    "read_scope": "全文文字及图像已核；草稿 v2 自审再核 will pay / will receive 的时态及配售分母", "independence_group": "bnsf-berkshire-transaction",
+    "limitations": "公司公告合并完成，称将支付现金及交付股票，不证明所有卖方当日到账；不是付款银行流水，也不证明长期投资回报。股票选择者的配售比例不是整体支付比例。"
+  },
+  {
+    "source_id": "brk-letter-2009-bnsf", "title": "2009 年股东信：BNSF 换股成本", "author": "Warren E. Buffett / Berkshire Hathaway Inc.", "type": "shareholder_letter",
+    "document_date": "2010-02-26", "public_at": null, "public_at_status": "unknown",
+    "url": "https://www.berkshirehathaway.com/letters/2009ltr.pdf", "local_path": "raw_data/primary/warren_buffett_letters/2009.pdf",
+    "version": "用户本地 19 页副本，另有官方 PDF 入口", "coverage": "支付代价与最终取舍的事后解释", "accessed_at": "2026-10-09",
+    "read_scope": "本地 PDF 15—16、19／印刷 16—17、20 已核；本轮重新目检 PDF 16；不称全信或官方与本地全文件已比对", "independence_group": "berkshire",
+    "limitations": "低估是作者判断，不是独立估值。40% 本次对价和约 30% 整体成本分母不同。2 月 24 日公告只预告 27 日上线，本轮未以预告代填实际首次公开日。"
+  },
+  {
+    "source_id": "brk-letter-1987-salomon", "title": "Berkshire 1987 年信：Salomon 投资",
+    "author": "Warren E. Buffett / Berkshire Hathaway Inc.", "type": "shareholder_letter",
+    "document_date": "1988-02-29", "public_at": null, "public_at_status": "unknown",
+    "url": "https://www.berkshirehathaway.com/letters/1987.html",
+    "version": "官方 HTML", "coverage": "1987 年优先股投资及当事人判断", "accessed_at": "2026-10-09",
+    "read_scope": "Salomon 的购买、可转条件、行业可预测性、管理者信任四段及末尾落款；非全信审计", "independence_group": "berkshire",
+    "limitations": "当事人自述，不是原合同或独立尽调；首次公开日未知，只用于教学重建与复盘。"
+  },
+  {
+    "source_id": "brk-letter-1991-salomon", "title": "Berkshire 1991 年信：A Second Job",
+    "author": "Warren E. Buffett / Berkshire Hathaway Inc.", "type": "shareholder_letter",
+    "document_date": "1992-02-28", "public_at": null, "public_at_status": "unknown",
+    "url": "https://www.berkshirehathaway.com/letters/1991.html", "local_path": "raw_data/primary/warren_buffett_letters/1991.pdf",
+    "version": "官方 HTML 对照本地截断副本", "coverage": "1991 年接任与时间投入的事后解释", "accessed_at": "2026-10-09",
+    "read_scope": "PDF 1—2、14—15 文本和全页图像；官方对应段落、截断接续及末尾落款", "independence_group": "berkshire",
+    "limitations": "本地第 15 页在 USAir 的 cost 处截断，未含余文及落款。只使用已核部分；人员条件是作者事后解释，不证明兼任没有成本。"
+  },
+  {
+    "source_id": "treasury-joint-market-1992", "title": "Treasury／SEC／Federal Reserve：Joint Report on the Government Securities Market",
+    "author": "U.S. Treasury, SEC, Federal Reserve Board（纽约联储参加）", "type": "government_report",
+    "document_date": "1992-01-22", "public_at": null, "public_at_status": "unknown",
+    "url": "https://home.treasury.gov/system/files/276/joint-report-on-the-government-securities-Market-1992.pdf",
+    "version": "财政部原 PDF，197 页", "coverage": "1991 年违规披露与拍卖限制", "accessed_at": "2026-10-09",
+    "read_scope": "传送函日期；PDF 164—170／C-1—C-7 文本，164、170 整页目检", "independence_group": "us-government-salomon",
+    "limitations": "C-1 明说违规叙述主要据公司披露且调查未完成；不能算对所有事实的独立裁决。日期为传送函，不冒充最初公开日，更不是 1991 年 8 月可读材料。"
+  },
+  {
+    "source_id": "corrigan-salomon-19910904", "title": "E. Gerald Corrigan：1991-09-04 国会证词（联储月刊转载）",
+    "author": "E. Gerald Corrigan / Federal Reserve Bank of New York; Federal Reserve Bulletin", "type": "congressional_testimony",
+    "document_date": "1991-09-04", "public_at": "1991-11", "public_at_precision": "month", "public_at_status": "verified",
+    "public_at_basis": "Federal Reserve Bulletin 封面档案及页眉为 November 1991，仅确认所读转载的出版月；不将证词日期充当 8 月公众可得时间。",
+    "url": "https://fraser.stlouisfed.org/docs/publications/FRB/1990s/frb_111991.pdf",
+    "version": "FRASER 原刊扫描，215 页", "coverage": "纽约联储业务关系及 8 月 9—19 日接洽", "accessed_at": "2026-10-09",
+    "read_scope": "该证词全文 PDF 45—49／印刷 887—891，完整页面文字和图像核对；未审核整期及相邻证词", "independence_group": "nyfed-salomon",
+    "limitations": "当事机构证词，有自身立场；附件不在本刊。对公司披露的转述可能与联合报告同源，对自身接洽与复核的说明才提供另一方记录。"
+  },
+  {
+    "source_id": "lat-salomon-19910819", "title": "Salomon Receives Penalty, Reprieve",
+    "author": "Scot J. Paltrow / Los Angeles Times", "type": "contemporary_reporting",
+    "document_date": "1991-08-19", "public_at": "1991-08-19", "public_at_status": "dated_article",
+    "url": "https://www.latimes.com/archives/la-xpm-1991-08-19-mn-600-story.html",
+    "version": "报社档案页", "coverage": "任职前身份及周日记者会", "accessed_at": "2026-10-09",
+    "read_scope": "署名、日期、原董事身份及 volunteered 的记者会段；仅承载一项简短事实，不转载全文", "independence_group": "latimes-salomon",
+    "limitations": "记者对当事人讲话的记录，不是董事会会议记录或全部私人动机。8 月 19 日报道不作为接任前公开信息。"
+  },
+  {
+    "source_id": "doj-salomon-settlement-19920520", "title": "DOJ／SEC：Salomon 2.9 亿美元和解公告",
+    "author": "U.S. Department of Justice（与 SEC 联合处理）", "type": "government_release",
+    "document_date": "1992-05-20", "public_at": "1992-05-20", "public_at_status": "dated_release",
+    "url": "https://www.justice.gov/archive/atr/public/press_releases/1992/211182.htm",
+    "version": "DOJ 档案 HTML", "coverage": "公司和解、继续配合要求与执法机关解释", "accessed_at": "2026-10-09",
+    "read_scope": "公告全文；金额分拆、公司／个人范围及合作措施段", "independence_group": "us-government-salomon",
+    "limitations": "公告不等于支付流水；未全核原判决与协议。所涉公司事项不追究刑责不等于无违规或所有个人免责，政府理由不量化每项整改的贡献。"
+  },
+  {
+    "source_id": "brk-letter-1992-salomon", "title": "Berkshire 1992 年信：The Salomon Interlude",
+    "author": "Warren E. Buffett / Berkshire Hathaway Inc.", "type": "shareholder_letter",
+    "document_date": "1993-03-01", "public_at": null, "public_at_status": "unknown",
+    "url": "https://www.berkshirehathaway.com/letters/1992.html",
+    "version": "官方 HTML", "coverage": "结束临时任期与团队贡献", "accessed_at": "2026-10-09",
+    "read_scope": "The Salomon Interlude 全节与落款，非全信审计", "independence_group": "berkshire",
+    "limitations": "事后自述，只确认作者对母公司任期和团队贡献的陈述；不将证券子公司职位与母公司交接混为同日，不独立复算声誉、收益或反事实存活概率。"
+  },
+  {
+    "source_id": "bpl-goals-19671009", "title": "Buffett Partnership — 1967-10-09 目标调整信",
+    "author": "Warren E. Buffett / Buffett Partnership, Ltd.; 用户提供的 csinvesting 汇编副本", "type": "partnership_letter", "document_date": "1967-10-09", "public_at": null, "public_at_status": "unknown",
+    "url": "https://github.com/zihaomu/dont-learn-buffett/blob/main/raw_data/primary/warren_buffett_letters/1966.pdf", "local_path": "raw_data/primary/warren_buffett_letters/1966.pdf",
+    "version": "文件末尾单独收录的四页信，非 1966 年当时材料", "coverage": "目标调整、规模、方法与个人投入", "accessed_at": "2026-10-08",
+    "read_scope": "PDF 12—15／汇编 111—114 全部文本；12 页日期与身份目检；未审核文件其他信件", "independence_group": "buffett-partnership",
+    "limitations": "同一作者自述，不能独立证明市场无机会；网络入口只是本地副本，不是原始通信认证。首次公开日未知，事前使用须明确教学重建。"
+  },
+  {
+    "source_id": "bpl-letter-19680124", "title": "Buffett Partnership — 1968-01-24 年度信",
+    "author": "Warren E. Buffett / Buffett Partnership, Ltd.; 用户汇编副本", "type": "partnership_letter", "document_date": "1968-01-24", "public_at": null, "public_at_status": "unknown",
+    "url": "https://github.com/zihaomu/dont-learn-buffett/blob/main/raw_data/primary/warren_buffett_letters/1967.pdf", "local_path": "raw_data/primary/warren_buffett_letters/1967.pdf",
+    "version": "1967 文件内首封五页信", "coverage": "1967 结果与 1968 继续管理安排", "accessed_at": "2026-10-08",
+    "read_scope": "PDF 1—5／汇编 115—119 文本全读；4 页 Miscellaneous 的否认退出计划段目检", "independence_group": "buffett-partnership",
+    "limitations": "只证实当时所述意向，不替代合伙协议或后来私人动机。汇编上游版本与首次公开日未认证，不能写成 1967 年公众已知。"
+  },
+  {
+    "source_id": "bpl-letter-19690122", "title": "Buffett Partnership — 1969-01-22 年度信",
+    "author": "Warren E. Buffett / Buffett Partnership, Ltd.; 用户汇编副本", "type": "partnership_letter", "document_date": "1969-01-22", "public_at": null, "public_at_status": "unknown",
+    "url": "https://github.com/zihaomu/dont-learn-buffett/blob/main/raw_data/primary/warren_buffett_letters/1968.pdf", "local_path": "raw_data/primary/warren_buffett_letters/1968.pdf",
+    "version": "六页汇编副本，署名在末页", "coverage": "1968 业绩、类别口径与 1969 机会判断", "accessed_at": "2026-10-08",
+    "read_scope": "PDF 1—6／汇编 123—128 提取全文；案例用 1 页表头脚注与 5 页机会讨论；1 页日期与三列口径目检", "independence_group": "buffett-partnership",
+    "limitations": "没有独立复审全套账户审计。整体、有限合伙人及含股息 Dow 是不同口径；机会匮乏是作者判断，首次公开日未知。"
+  },
+  {
+    "source_id": "bpl-winddown-19690529", "title": "Buffett Partnership — 1969-05-29 致合伙人信",
+    "author": "Warren E. Buffett / Buffett Partnership, Ltd.; 用户汇编副本", "type": "partnership_letter", "document_date": "1969-05-29", "public_at": null, "public_at_status": "unknown",
+    "url": "https://github.com/zihaomu/dont-learn-buffett/blob/main/raw_data/primary/warren_buffett_letters/1969-midyear.pdf", "local_path": "raw_data/primary/warren_buffett_letters/1969-midyear.pdf",
+    "version": "三页汇编，亦重复收录于 1969.pdf 首三页", "coverage": "机会、个人目标、宣布收尾及初步分配设想", "accessed_at": "2026-10-08",
+    "read_scope": "PDF 1—3／汇编 129—131 全文；1 页日期与资产约数目检；逐页文本与 1969.pdf 首三页相同", "independence_group": "buffett-partnership",
+    "limitations": "拟议机制不等于可执行权利或已完成付款。workout 未具名，不能直接归因于某项监管措施。没有私人尽调或原始通信版本认证；首次公开时间未知。"
+  },
+  {
+    "source_id": "bpl-transition-1969", "title": "Buffett Partnership — 1969 年收尾通信组合包",
+    "author": "Warren E. Buffett / Buffett Partnership, Ltd.; 用户汇编副本", "type": "compiled_partnership_letters", "document_date": null, "public_at": null, "public_at_status": "unknown",
+    "url": "https://github.com/zihaomu/dont-learn-buffett/blob/main/raw_data/primary/warren_buffett_letters/1969.pdf", "local_path": "raw_data/primary/warren_buffett_letters/1969.pdf",
+    "version": "四封通信：1969-05-29、10-09、12-05、12-26；不按文件名设单一日期", "coverage": "宣布、过渡、分配设想变化与出售限制", "accessed_at": "2026-10-08",
+    "read_scope": "全部 16 页文本已读；PDF 9、11、13 目检；四封分别为 1—3、4—8、9—12、13—16，印刷页 129—144", "independence_group": "buffett-partnership",
+    "limitations": "12 页仅续附件清单，律师意见和账户审计正文不在副本中。信中预计 1970 分配不证明已到账；本人估值及公平解释未独立验证。首次公开日期未知，后续方案仅用于复盘。"
+  },
+  {
+    "source_id": "nyfed-capital-markets-196904", "title": "Recent Developments in the Capital Markets — Monthly Review, April 1969",
+    "author": "Federal Reserve Bank of New York", "type": "contemporary_economic_review", "document_date": "1969-04", "public_at": "1969-04", "public_at_precision": "month", "public_at_status": "verified",
+    "public_at_basis": "原件页眉 MONTHLY REVIEW, APRIL 1969 与官方年度目录 Number 4 April 一致；仅核到月，按月末作为时序最晚界限。",
+    "url": "https://www.newyorkfed.org/medialibrary/media/research/monthly_review/1969_pdf/04_3_69.pdf", "local_path": "raw_data/primary/partnership-context/nyfed-capital-markets-1969-04.pdf",
+    "alternative_url": "https://www.newyorkfed.org/research/monthly_review/1969.html", "version": "六页官方历史刊物扫描", "coverage": "1968 下半年与 1969 年初资本市场", "accessed_at": "2026-10-08",
+    "read_scope": "PDF 1—2／印刷 84—85 双栏全文及页眉目检；仅采用融资、利率、新股及流动资产方向性背景", "independence_group": "federal-reserve-bank-ny",
+    "limitations": "独立于 BPL，但不是其持仓或内部信息；宏观融资状况不证明所有证券贵或市场必跌。不使用未读后四页，不以今天修订数据替换当时版本。"
+  },
+  {
+    "source_id": "ftc-annual-1969", "title": "FTC Annual Report — Fiscal Year Ended June 30, 1969",
+    "author": "U.S. Federal Trade Commission；FRASER 保存副本", "type": "regulator_annual_report", "document_date": null, "public_at": null, "public_at_status": "unknown",
+    "url": "https://www.ftc.gov/sites/default/files/documents/reports_annual/annual-report-1969/ar1969_0.pdf", "local_path": "raw_data/primary/partnership-context/ftc-annual-report-1969.pdf",
+    "alternative_url": "https://fraser.stlouisfed.org/files/docs/publications/ftc/ftc_ar_1969.pdf", "version": "官方文字版与 FRASER 同题副本；财年终点不当发行日", "coverage": "1969 财年并购调查与预先报告计划", "accessed_at": "2026-10-08",
+    "read_scope": "官网及已保存的 FRASER 副本 PDF 27—28／印刷 22—23 的并购调查与 5 月 6 日计划段相符；FRASER 28 页目检；未审全报告", "independence_group": "us-ftc",
+    "limitations": "仅在复盘中使用。监管者自述不证明具体 BPL 标的受哪项措施影响，也不等同后来 HSR 制度。官网直接下载 403，保留 FRASER 同源副本；首次公开日未核。"
+  },
+  {
     "source_id": "brk-letter-1978", "title": "Berkshire Hathaway 1978 Chairman's Letter",
     "author": "Warren E. Buffett / Berkshire Hathaway Inc.", "type": "shareholder_letter", "document_date": "1979-03-26", "public_at": null, "public_at_status": "unknown",
     "url": "https://www.berkshirehathaway.com/letters/1978.html", "local_path": "raw_data/primary/warren_buffett_letters/1978.pdf",

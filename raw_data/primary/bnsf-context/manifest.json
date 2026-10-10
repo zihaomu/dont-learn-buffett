@@ -1,0 +1,19 @@
+{
+  "accessed_at": "2026-10-09",
+  "scope": "BNSF 草稿所用原始副本及日期辅助资料；保存不代表全页核读，范围见各来源 read_scope。HTML 快照不直接作为可执行网页复制进预览。",
+  "files": [
+    {"path": "raw_data/primary/bnsf-context/s4a-20091223.pdf", "sha256": "9039010629c2bd14d7adbf90f41dc05576c2437d1eba94a1268d671a3b2ede7d", "url": "https://www.bnsf.com/about-bnsf/financial-information/berkshire-hathaway-merger-filings/pdf/berkshirehathaway_S4A_20091223.pdf"},
+    {"path": "raw_data/primary/bnsf-context/berkshire-q2-2009.pdf", "sha256": "294dc9ff1f89aa014481ea0571405e0522014826ae4fd21f221a0d8a187de72b", "url": "https://www.berkshirehathaway.com/qtrly/2ndqtr09.pdf"},
+    {"path": "raw_data/primary/bnsf-context/announcement-20091103.pdf", "sha256": "32a26273e2d083aadde1f2bfda0b317b2e6fc2008027a1eb1ef0a1771f9aaf77", "url": "https://www.berkshirehathaway.com/news/nov0309.pdf"},
+    {"path": "raw_data/primary/bnsf-context/close-20100212.pdf", "sha256": "005e81df19c60442729dd3296d289238bb8b327f70b9b97adce14406570b6382", "url": "https://www.berkshirehathaway.com/news/feb1210.pdf"},
+    {"path": "raw_data/primary/bnsf-context/release-20100224.pdf", "sha256": "0ad766c399a562394a9ba1fd6d541109079d87987df3b919fd3697e156848247", "url": "https://www.berkshirehathaway.com/news/feb2410.pdf", "use": "发布日期计划的辅助证据，不替代实际首次上线日"},
+    {"path": "raw_data/primary/bnsf-context/bnsf-q3-2009.html", "sha256": "844e7e97a27da6ff5823cb7608763bc363906c8ce2eb58f37de3e0004d6aee6f", "url": "https://www.sec.gov/Archives/edgar/data/934612/000095012309052564/d68781e10vq.htm"},
+    {"path": "raw_data/primary/bnsf-context/bea-gdp-20091029.html", "sha256": "3fd9d4e2d62f4b1cf87374670288fd8f6475b125e9a79a68500947091e87f917", "url": "https://www.bea.gov/news/2009/gross-domestic-product-third-quarter-2009-advance-estimate"},
+    {"path": "raw_data/primary/warren_buffett_letters/2009.pdf", "sha256": "f53e845e58cf4cc34c78538c662a0aebcbd5689fda3f16eaa605a73fee3d31df", "provenance": "用户已有本地副本，字节保留；不是声称本轮从官方 URL 下载并作全文同一性认证"}
+  ],
+  "snapshot_gaps": [
+    "原协议 SEC HTML 下载返回 403；核读入口仍可用，附件 A 复本已随 S4A 保存。",
+    "Union Pacific 发布稿 SEC HTML 下载返回 403；正文经检索工具重读，稳定原件快照待补。",
+    "辅助 SEC 申报索引及 Berkshire 发布目录保留 URL 和定位，未全部保存网页快照。"
+  ]
+}

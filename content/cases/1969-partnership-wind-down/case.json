@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "case_id": "1969-partnership-wind-down",
+  "title": "还能按原来的承诺继续管理吗？",
+  "subtitle": "1969 · 机会、授权、个人投入与退出安排",
+  "summary": "过去的成绩很好，眼下熟悉的机会却少了。降低目标也没有减少你的管理压力。继续、重新协商还是结束委托？先说明你能兑现什么，以及合伙人会承担什么。",
+  "years": [1967, 1968, 1969, 1970], "primary_year": 1969,
+  "tags": ["管理承诺", "停止与责任", "流动性"], "reading_minutes": 18,
+  "status": "reviewed",
+  "review": {"date": "2026-10-08", "reviewer": "Codex", "independent_human_review": false, "method": "逐项核对私人通信、1968 否认退出的反证、同期纽约联储背景及 FTC 事后记录；目检关键日期与分配基数，分别审查三个附条件提议", "scope": "所列 15 条证据、数字口径、信息时序及教学取舍；不覆盖缺失法律附件、个别账户、最终付款或全部私人动机", "content_sha256": "72dc3f92656ec3e1008f9a9126019e7c04f27ab19a6f66b7383a6e40a560d662"},
+  "decision_cutoff": "1969-05-29", "cutoff_label": "1969 年 5 月 29 日发信前 · 日精度教学重建，非真实会议重放",
+  "role": "需要向合伙人提出下一阶段方案的投资管理人（教学角色）",
+  "decision_actor": "Warren E. Buffett / Buffett Partnership, Ltd.",
+  "scene": "你管理的不只是自己的资产，还有信任你多年的合伙人的钱。过去已调整过目标，现在仍难以兼顾管理责任和其他生活安排；熟悉的机会不足以支持过去那样的期待。你需要提出下一阶段的方案，但组合中有不容易随时出售的资产。",
+  "reconstruction_notice": "管理人的条件取自截点前及当日私人信件，是有来源的教学重建，不表示公众当时读得到，也不复原私人会议或心理。我们仅选取作决策所需的约束；当日信里的最终选择和后来方案变化在复盘层展开。三个选项都是需要核查协议、征求相关同意和确认执行条件的提议，不赋予读者任何虚构的法律权利。",
+  "constraints": [
+    "资金来自不同合伙人；管理人自己愿意长期持有，不代表每个人的现金需要、经验与目标相同。",
+    "控股及受限证券不能默认按管理人给定估值马上换成现金。不得假设有承销商、现成买方或无成本的资产分配。",
+    "修改授权、撤资与收尾的具体协议及法律条件尚待核清；本题讨论应提出什么方案，不要求制定税务或法律操作。",
+    "没有完整持仓、逐人账户、实时买卖价和独立估值，不计算假设策略的收益，也不能靠追加陌生策略保证达到目标。"
+  ],
+  "information": [
+    {"id": "I1", "kind": "reconstruction", "title": "目标已经改过一次", "text": "1967 年信把熟悉机会减少、业绩竞争、规模和个人意愿分别列出，调低未来目标。1968 年初，管理人仍明确表示这不是逐步结束合伙企业；有人因新目标撤资。这里不能假设所有合伙人已经同意任何进一步改变。", "evidence_ids": ["E01", "E02"]},
+    {"id": "I2", "kind": "reconstruction", "title": "好年与好机会不是同一件事", "text": "1969 年 1 月信报告，1968 年整体结果为 58.8%，有限合伙人为 45.6%，Dow 含股息为 7.7%。管理人同时承认年初预期很差，并表示目前熟悉类别的机会质量和数量都很低。过去结果不能替当前机会清单作答。", "evidence_ids": ["E03", "E04"]},
+    {"id": "I3", "kind": "reconstruction", "title": "规模与投入意愿是两种约束", "text": "截至 5 月信所述条件，资产约 1 亿美元，低于约 300 万美元的投入难以明显影响整体表现。管理人说，降低目标没有真正减少自己持续投入的压力。缩小规模或调低目标，分别能解决多少问题仍待判断。", "evidence_ids": ["E05"]},
+    {"id": "I4", "kind": "reconstruction", "title": "停止管理不意味着资产立即变现", "text": "组合中有控股和受限证券，难以自由流通，且可能长期不带来现金分配。无论继续还是结束关系，都必须处理这些资产与不同合伙人资金需要之间的不匹配；当前信息不能保证每个人都可立即按估值拿现金。", "evidence_ids": ["E06"]},
+    {"id": "I5", "kind": "public", "title": "融资承压，市场活动并未消失", "text": "纽约联储 1969 年 4 月刊描述了融资需求和利率压力上升，同时记录此前新股发行活跃与企业流动资产增加。这不是所有证券都不能投的证明，也不是下一次市场转折的预告。", "evidence_ids": ["E07"]}
+  ],
+  "question": "你会向合伙人提出哪条路线？说明它依赖的条件、给对方增加的负担，以及条件不成立时怎么办。",
+  "options": [
+    {"id": "continue-with-review", "label": "在现有授权内有期限地继续，明确复核条件", "reason": "机会可能再出现，立即结束会让合伙人承担寻找替代管理与处置资产的成本；有依据的等待可以保留选择。", "cost": "你仍须投入管理精力，合伙人的钱仍承担风险与机会成本；没有新增机会时，期限不能被无限顺延。", "reflection": "请写出下一次复核要看到什么，以及自己是否仍愿意承担所承诺的工作。不能只拿去年的成绩证明应继续，也不能为了漂亮收尾临时换成不理解的策略。"},
+    {"id": "renegotiate", "label": "提出缩减规模或修改目标，让合伙人重新选择", "reason": "若主要问题是机会容量或授权范围，减少管理资本、调整策略边界可能保留有价值的关系；先解释再征求同意。", "cost": "谈判和撤资有成本，受限资产不一定能按比例立即变现；这也未必解决个人投入意愿的变化。", "reflection": "请区分要解决的是规模、方法、目标还是时间投入。只改目标数值可能再次无效；也不能把留在合伙企业里视为对所有新安排的默许。"},
+    {"id": "orderly-transition", "label": "提出分阶段收尾，先核实可兑现的过渡安排", "reason": "如果难以继续履行管理承诺，可以停止新增承诺，并让合伙人重新安排资金；处理剩余资产和提供过渡帮助仍是工作的一部分。", "cost": "好机会可能在之后出现；处置价格、受限股份、不同资金需要和替代经理都带来成本，收尾不等于当场把钱退净。", "reflection": "请说明现金从哪里来、哪些资产需等待、谁核估值、方案失败时如何调整。不能把一个善意的选择写成已经落实的现金保证，也不能默认别人愿意与你长期持有。"}
+  ],
+  "actual_action": {"text": "1969 年 5 月 29 日，Buffett 表示打算在年底前发出退出通知，并提出替代管理与分配目标。他随后安排分阶段过渡，但受限股份的换现金机制和部分资产出售没有按最初设想推进。宣布停止管理，不等于当时已将全部资产变成现金。", "evidence_ids": ["E08", "E10", "E11", "E12"]},
+  "outcomes": [
+    {"date": "1967-10-09 → 1968-01-24", "title": "调整目标，尚不是宣布退出", "text": "降低目标后，管理人还明确否认逐步结束合伙企业。不能用后来结果改写此前所有表态。", "evidence_ids": ["E01", "E02"]},
+    {"date": "1969-05-29", "title": "宣布意向，同时承担错误判断责任", "text": "信件宣布退出意向，并承认当年 workout 对政府趋势判断不当；没有具体头寸，不能确定哪项政策造成多少损失。", "evidence_ids": ["E08", "E09"]},
+    {"date": "1969-10-09", "title": "退出仍需过渡工作", "text": "日程涉及分期分配、其他经理、书面问答及有限期协助。计划可以核对，全部服务是否实现仍不由这一封信证明。", "evidence_ids": ["E10"]},
+    {"date": "1969-12-05", "title": "自动现金机制无法稳妥落实", "text": "信中不再提供此前设想的自动换现金机制，要求处分股份遵循随信律师意见。本地副本只有附件清单，不足以重建所有出售规则。", "evidence_ids": ["E11"]},
+    {"date": "1969-12-26 · 对 1970 年初的安排", "title": "保留未售资产，安排初次分配", "text": "信称 Blue Chip 出售安排撤回；预计初次现金分配约为年初资本的 64%，再扣此前分配等。它不是收益率，不证明所有资产已清算或现金已经到账。", "evidence_ids": ["E12", "E13"]}
+  ],
+  "lessons": [
+    {"method": "重新确认管理承诺，而不是用过去业绩替当前条件作保证", "conditions": "分别检查机会、规模、方法、个人投入和合伙人的授权；及时说明发生了什么变化。", "misuse": "把去年高收益或曾经调低目标当成今天仍能兑现承诺的证据。", "invalidation": "当前机会或投入能力改变，或合伙人不同意新的目标和安排。", "evidence_ids": ["E01", "E02", "E03", "E04", "E05"]},
+    {"method": "让退出选择先通过现金与执行条件检查", "conditions": "区分宣布意向、拟议机制、可执行权利、出售及实际付款；给未完成部分留出处理办法。", "misuse": "把组合估值当作随时可取的现金，把收尾日期当成全部资产清零日。", "invalidation": "出售条件改变、法律核查否定机制、现金进度与资金需要不匹配。", "evidence_ids": ["E06", "E10", "E11", "E12", "E13"]},
+    {"method": "检查估值、流动性与利益冲突落在谁身上", "conditions": "考虑不同出资人的现金期限和处置能力，区分管理人自身持有意愿与他人可承受的安排。", "misuse": "因为管理人愿意持有，便认定每个人都应该持有；用善意解释代替公平性验证。", "invalidation": "合伙人拿不到估值对应的现金、不同人出售价格差异扩大，或估值影响管理人报酬。", "evidence_ids": ["E06", "E11", "E14"]},
+    {"method": "留下反证，不把后来经历改写为早有预见", "conditions": "按不同文件日期保留目标、否认、意向和修改；把自述判断与独立背景分开。", "misuse": "把停止管理写成准确预言熊市，或把同时发生的监管变化写成已查明的亏损原因。", "invalidation": "取得新的同期交易或通信材料，足以改变某一阶段的解释。", "evidence_ids": ["E02", "E07", "E08", "E09"]}
+  ],
+  "transfer": {
+    "prompt": "只改一个条件：若干合伙人在六个月内有确定的大额付款，需要从合伙资产取回现金；管理人的机会判断与受限资产状况不变。你会怎样修改原方案？停止管理是否能自动满足他们的付款需求？",
+    "rubric": ["资金期限变化不自动改变企业价值，却会改变过渡方案能否承受。", "先核现金来源、可出售资产、价格和时限，不能把受限股份分出去就视为完成付款安排。", "继续、修改授权或收尾都必须处理现金缺口；不能假定管理人垫付、必有买方或借款已获批准。", "给出条件未满足时的备选安排与沟通，而非用 Buffett 日后成功要求所有人等下去。"]
+  },
+  "limitations": [
+    "私人信件为用户汇编副本，署名与日期按所读范围核对；原始通信版本认证及首次公众可得时间仍未完成。",
+    "未取得律师意见、个别协议条款、审计与账户流水；不提供历史或现行法律税务结论，不宣称每一过渡承诺都已兑现。",
+    "没有 workout 具体头寸和监管因果证据；FTC 只用于复盘背景，不能证明某项措施造成 BPL 损失。",
+    "不计算继续管理、提前收尾或改换策略的反事实收益；64% 是拟议初次分配基数，不是回报率。",
+    "终结日期、全部实际付款和每位合伙人的选择未知；Berkshire 后来的结果不作为选择受限股份的事前证明。",
+    "本轮核读不等于独立人工审阅或真实读者试读。"
+  ],
+  "evidence": [
+    {"evidence_id": "E01", "source_id": "bpl-goals-19671009", "locator": "PDF 12—15／汇编 111—114，四项原因、调整目标及提前沟通", "event_date": "1967-10-09", "availability": "reconstructed", "statement": "信件调低目标，将个人意愿列为最重要因素，并称规模在四项中影响最小。", "nature": "participant_explanation", "confidence": "high", "boundary": "高置信度指副本文本；不是独立验证全部动机或所有证券都无机会。"},
+    {"evidence_id": "E02", "source_id": "bpl-letter-19680124", "locator": "PDF 4／汇编 118，Miscellaneous；日期见 PDF 1", "event_date": "1968-01-24", "availability": "reconstructed", "statement": "对目标调整是否意味着逐步结束合伙企业，Buffett 明确否认；并记录合伙人因新目标撤资。", "nature": "participant_statement", "confidence": "high", "boundary": "当时意向，不是保证永不退出；不能删掉这条反证制造早有计划的叙事。"},
+    {"evidence_id": "E03", "source_id": "bpl-letter-19690122", "locator": "PDF 1／汇编 123，首段及年度表、脚注", "event_date": "1968", "availability": "reconstructed", "statement": "1968 整体结果 58.8%、有限合伙人 45.6%、Dow 含股息 7.7%；信中承认年初前景判断很差。", "nature": "participant_performance_report", "confidence": "high", "unit": "percent", "value": 58.8, "scope": "1968 年整体、分配给普通合伙人前的结果；非有限合伙人净结果", "boundary": "未独立审计账户，三个口径不互换，过去结果不是未来承诺。"},
+    {"evidence_id": "E04", "source_id": "bpl-letter-19690122", "locator": "PDF 5／汇编 127，Private Owner 与星号后机会讨论", "event_date": "1969-01-22", "availability": "reconstructed", "statement": "信称当前熟悉类别的投入和后续想法很少，机会质量与数量处在其经验中的低位。", "nature": "participant_assessment", "confidence": "high", "boundary": "不能外推所有投资者都没有机会。"},
+    {"evidence_id": "E05", "source_id": "bpl-winddown-19690529", "locator": "PDF 1／汇编 129，环境三项与个人投入两段", "event_date": "1969-05-29", "availability": "reconstructed", "statement": "资产约 $100m，低于约 $3m 投入难以影响整体表现；此前降低目标未降低自身持续投入压力。", "nature": "participant_assessment", "confidence": "high", "unit": "USD", "value": 100000000, "scope": "5 月信所述近似资产规模，不是逐日审计净资产", "boundary": "只重建约束，不在信息卡透露同信最终决定；个人自述不是独立心理判断。"},
+    {"evidence_id": "E06", "source_id": "bpl-winddown-19690529", "locator": "PDF 1 末项至 PDF 2／汇编 130 的受限股份段", "event_date": "1969-05-29", "availability": "reconstructed", "statement": "控股与受限证券不易自由流通；信中希望让合伙人选择保留或取得现金等价物。", "nature": "participant_constraint_and_plan", "confidence": "high", "boundary": "事前卡只取现存流动性约束；拟议现金机制在复盘出现，不作已落实权利。"},
+    {"evidence_id": "E07", "source_id": "nyfed-capital-markets-196904", "locator": "PDF 1—2／印刷 84—85，首段、Business Finance 与新股／流动资产段", "event_date": "1968 下半年至 1969 年初", "availability": "public", "statement": "同期刊物描述融资与利率压力，同时记录新股发行活跃和企业流动资产增加。", "nature": "contemporary_economic_review", "confidence": "high", "boundary": "方向性宏观背景，不是 BPL 头寸、市场估值或价格方向预测；仅核到 4 月出版。"},
+    {"evidence_id": "E08", "source_id": "bpl-winddown-19690529", "locator": "PDF 1 退出通知段、PDF 2 workout 与继续至 1970/71 的讨论、PDF 3 后续安排", "event_date": "1969-05-29", "availability": "retrospective", "statement": "宣布年底前发出退出通知的打算，承担 workout 政府趋势误判责任，不愿为漂亮收尾而用他人资金碰运气。", "nature": "announced_intention_and_explanation", "confidence": "high", "boundary": "在发信前重建中仅放复盘；没有具体头寸，不确定监管触发或全部动机。"},
+    {"evidence_id": "E09", "source_id": "ftc-annual-1969", "locator": "PDF 27—28／印刷 22—23，并购调查及 May 6, 1969 段", "event_date": "1969-05-06", "availability": "retrospective", "statement": "FTC 报告记载启动一项预先并购报告计划，并讨论调查对交易计划的影响。", "nature": "regulator_retrospective_report", "confidence": "high", "boundary": "不证明该计划造成 BPL 损失；报告晚于本题期间且公开日未知，不冒充事前信息。"},
+    {"evidence_id": "E10", "source_id": "bpl-transition-1969", "locator": "PDF 4—8／汇编 132—136，1969-10-09 全信，重点日程与推荐限制", "event_date": "1969-10-09", "availability": "retrospective", "statement": "过渡计划含分期分配、替代经理、同等书面信息与有限期帮助。", "nature": "announced_transition_plan", "confidence": "high", "boundary": "计划不证明所有服务实际发生；不采用未独立审核的替代经理收益数字。"},
+    {"evidence_id": "E11", "source_id": "bpl-transition-1969", "locator": "PDF 11／汇编 139，In past letters 段；信日期在 PDF 9", "event_date": "1969-12-05", "availability": "retrospective", "statement": "此前设想的自动转换现金机制没有稳妥实施路径，需按随信律师意见处理处分。", "nature": "participant_report", "confidence": "high", "boundary": "律师附件正文未取得，不把参与者解释扩为具体法律结论或永远不能卖出。"},
+    {"evidence_id": "E12", "source_id": "bpl-transition-1969", "locator": "PDF 13／汇编 141，Blue Chip 出售及继续持有两段", "event_date": "1969-12-26", "availability": "retrospective", "statement": "信称退出 Blue Chip 出售安排，拟继续保留至以后处置或分配。", "nature": "participant_transaction_report", "confidence": "high", "boundary": "没有成交单，不认定其最终处置价格、日期或收益；不将收尾写成全部卖光。"},
+    {"evidence_id": "E13", "source_id": "bpl-transition-1969", "locator": "PDF 13／汇编 141，首段", "event_date": "1969-12-26 提出的 1970-01-05 付款安排", "availability": "retrospective", "statement": "预计初次现金分配约为 1969 年初资本的 64%，减此前分配，并有个人利息调整。", "nature": "announced_distribution_plan", "confidence": "high", "unit": "percent of January 1 1969 capital", "value": 64, "scope": "拟议初次现金分配基数，非投资回报率", "boundary": "预定支票日期不证明已付款、到账或最终清算完成。"},
+    {"evidence_id": "E14", "source_id": "bpl-transition-1969", "locator": "PDF 14—16／汇编 142—144，问题 9—11", "event_date": "1969-12-26", "availability": "retrospective", "statement": "问答讨论薄弱市场、合伙人卖价差异，以及估值和管理人利润分配之间的冲突；本人拟继续持有。", "nature": "participant_explanation", "confidence": "high", "boundary": "不独立背书估值、处置公平或适合所有合伙人；未来持有意愿不等于永不出售承诺。"},
+    {"evidence_id": "E15", "source_id": "bpl-letter-19680124", "locator": "PDF 3／汇编 117，Analysis of 1967 Results 中重述 workout 定义的段落", "event_date": "1968-01-24", "availability": "reconstructed", "statement": "Workout 围绕已公开宣布的公司事项，主要风险包括预期事项未能完成；不是依据传闻的无风险价差。", "nature": "participant_method_description", "confidence": "high", "boundary": "用于解释作者的术语，不识别 1969 年的具体头寸或造成损失的监管措施；私人信首次公开日未知。"}
+  ],
+  "claims": [
+    {"claim_id": "C1", "text": "不能仅凭后来收尾，断言目标调整时已有退出计划；1968 年信中明确否认这一意向。", "type": "inference", "evidence_ids": ["E01", "E02", "E08"], "confidence": "high", "limitation": "核实的是给合伙人的表述，不据此证明全部私人动机或确定内部决策形成日。"},
+    {"claim_id": "C2", "text": "好业绩、机会容量与个人意愿须分别检查。", "type": "teaching_inference", "evidence_ids": ["E03", "E04", "E05"], "confidence": "high", "limitation": "不声称缩小规模一定有效或市场没有任何机会。"},
+    {"claim_id": "C3", "text": "独立背景不支持把收尾简化为准确预测熊市。", "type": "inference", "evidence_ids": ["E01", "E07", "E08", "E09"], "confidence": "medium", "limitation": "宏观背景也不能独立查明 BPL 具体亏损原因。"},
+    {"claim_id": "C4", "text": "宣布收尾、设计分配与实现现金是不同阶段。", "type": "fact_and_inference", "evidence_ids": ["E06", "E10", "E11", "E12", "E13"], "confidence": "high", "limitation": "未查证最后的实际付款和法律终结，正文不跨越该缺口。"},
+    {"claim_id": "C5", "text": "管理人继续持有的意愿不能替代每位合伙人的流动性条件。", "type": "teaching_inference", "evidence_ids": ["E06", "E11", "E14"], "confidence": "high", "limitation": "读者迁移条件是假设，不是对历史合伙人账户的描述。"}
+  ]
+}

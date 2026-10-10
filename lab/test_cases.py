@@ -8,11 +8,12 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from html import unescape
 from pathlib import Path
 from datetime import date
 
 from case_data import ROOT, load_content, validate_case, latest_public_date, review_fingerprint
-from case_site import performance_page, index_page, build_site
+from case_site import performance_page, index_page, build_site, sources_page, year_page
 from verify_site import verify_site
 from discovery_data import load_discovery, validate_discovery
 
@@ -83,10 +84,74 @@ class EvidenceTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "unverified"):
             validate_case(case, sources, case["article"])
 
+    def test_private_partnership_letter_is_not_public_by_its_date(self):
+        cases, sources = load_content()
+        case = copy.deepcopy(next(c for c in cases if c['case_id'] == '1969-partnership-wind-down'))
+        next(e for e in case['evidence'] if e['evidence_id'] == 'E05')['availability'] = 'public'
+        with self.assertRaisesRegex(ValueError, 'unverified'):
+            validate_case(case, sources, case['article'])
+
+    def test_winddown_later_plans_stay_in_review(self):
+        cases, _ = load_content()
+        case = next(c for c in cases if c['case_id'] == '1969-partnership-wind-down')
+        later = {'E08', 'E09', 'E10', 'E11', 'E12', 'E13', 'E14'}
+        for card in case['information']:
+            self.assertFalse(set(card['evidence_ids']) & later)
+        for evidence in case['evidence']:
+            if evidence['evidence_id'] in later:
+                self.assertEqual(evidence['availability'], 'retrospective')
+
+    def test_april_issue_is_not_assumed_available_early_april(self):
+        cases, sources = load_content()
+        case = copy.deepcopy(next(c for c in cases if c['case_id'] == '1969-partnership-wind-down'))
+        case['decision_cutoff'] = '1969-04-10'
+        with self.assertRaisesRegex(ValueError, 'future source'):
+            validate_case(case, sources, case['article'])
+
     def test_core_content_change_requires_review(self):
         self.case["information"][0]["text"] += " Changed fact."
         with self.assertRaisesRegex(ValueError, "content changed"):
             validate_case(self.case, self.sources, self.case["article"])
+
+    def test_outcome_render_fields_are_checked_before_build(self):
+        for field in ('date', 'title', 'text'):
+            for value in (None, '', '  ', 1991):
+                with self.subTest(field=field, value=value):
+                    case = copy.deepcopy(self.case)
+                    case['outcomes'][0][field] = value
+                    with self.assertRaisesRegex(ValueError, 'incomplete outcome'):
+                        validate_case(case, self.sources, case['article'])
+        self.case['outcomes'] = []
+        with self.assertRaisesRegex(ValueError, 'missing outcomes'):
+            validate_case(self.case, self.sources, self.case['article'])
+
+    def test_salomon_later_actions_are_not_predecision_information(self):
+        cases, sources = load_content()
+        case = next(c for c in cases if c['case_id'] == '1991-salomon-intervention')
+        self.assertEqual(case['decision_cutoff'], '1991-08-15')
+        self.assertIn('不是真实会议时刻', case['cutoff_label'])
+        self.assertIn('不是实际董事会议案', case['reconstruction_notice'])
+        before_choice = ' '.join([case['summary'], case['scene'], case['reconstruction_notice'],
+                                  case['cutoff_label'], case['role'], *case['constraints'],
+                                  *(card['text'] for card in case['information']),
+                                  *(option[field] for option in case['options'] for field in ('label', 'reason', 'cost'))])
+        for spoiler in ('8 月 16 日', '接任安排', '正式任职', '和解'):
+            self.assertNotIn(spoiler, before_choice)
+        later = {f'E{i:02d}' for i in range(7, 15)}
+        for card in case['information']:
+            self.assertEqual(card['kind'], 'reconstruction')
+            self.assertFalse(set(card['evidence_ids']) & later)
+        evidence = {e['evidence_id']: e for e in case['evidence']}
+        for identifier in later:
+            self.assertEqual(evidence[identifier]['availability'], 'retrospective')
+        self.assertEqual(evidence['E15']['availability'], 'reconstructed')
+        self.assertIn('Buffett', evidence['E15']['boundary'])
+        for identifier in ('E03', 'E09', 'E11', 'E15'):
+            with self.subTest(evidence=identifier):
+                changed = copy.deepcopy(case)
+                next(e for e in changed['evidence'] if e['evidence_id'] == identifier)['availability'] = 'public'
+                with self.assertRaisesRegex(ValueError, 'future source|unverified'):
+                    validate_case(changed, sources, changed['article'])
 
     def test_article_change_requires_review(self):
         with self.assertRaisesRegex(ValueError, "content changed"):
@@ -166,10 +231,88 @@ class DiscoveryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "missing discovery field"):
             validate_discovery(self.data, self.case_ids)
 
+    def test_geico_research_keeps_access_and_time_boundaries(self):
+        topic = next(t for t in self.data['topics'] if t['id'] == '1976-geico-rescue')
+        self.assertEqual(topic['status'], 'source_located')
+        self.assertNotIn(topic['id'], self.case_ids)
+        self.assertIn('尚非完整案例', topic['gaps'])
+        self.assertIn('私人信首次公开时间未知', topic['gaps'])
+        self.assertIn('原页目检受限', topic['gaps'])
+        locators = {s.get('url', ''): s['locator'] for s in topic['sources']}
+        private = next(v for k, v in locators.items() if 'Buffett-Letter-about-GEICO-1976.pdf' in k)
+        self.assertIn('原件来源链', private)
+        self.assertIn('不是公众信息', private)
+        annual = next(v for k, v in locators.items() if '1976-GEICO-10K.pdf' in k)
+        self.assertIn('1977-03-28', annual)
+        self.assertIn('不是事前材料', annual)
+        correction = next(v for k, v in locators.items() if 'dig111576.pdf' in k)
+        self.assertIn('不得提前', correction)
+
+    def test_geico_prospectus_catalog_is_not_the_prospectus(self):
+        topic = next(t for t in self.data['topics'] if t['id'] == '1976-geico-rescue')
+        self.assertIn('馆藏目录不是招股书正文', topic['gaps'])
+        self.assertIn('申报日期记载不同', topic['gaps'])
+        locators = {s.get('url', ''): s['locator'] for s in topic['sources']}
+        catalog = next(v for k, v in locators.items() if 'apps.lib.purdue.edu' in k)
+        self.assertIn('未取得招股书正文', catalog)
+        baseline = next(v for k, v in locators.items() if '1975-GEICO-10K.pdf' in k)
+        self.assertIn('不是秋季最新财务', baseline)
+        self.assertIn('首次公开未核', baseline)
+        effective = next(v for k, v in locators.items() if 'dig111876.pdf' in k)
+        self.assertIn('不得把公告提前', effective)
+
+    def test_sees_research_separates_contract_index_cost_and_hindsight(self):
+        topic = next(t for t in self.data['topics'] if t['id'] == '1972-sees-purchase')
+        self.assertEqual(topic['status'], 'source_located')
+        self.assertNotIn(topic['id'], self.case_ids)
+        for boundary in ('尚非完整案例', '合同正文', '独立财报', '不把交割日当作最初承诺日'):
+            self.assertIn(boundary, topic['gaps'])
+        locators = {s.get('url', s.get('local_path')): s['locator'] for s in topic['sources']}
+        index = next(v for k, v in locators.items() if '1972-Blue-Chip-Stamps-10K.pdf' in k)
+        self.assertIn('未取得合同正文', index)
+        self.assertIn('1972-05-30', index)
+        subsequent = next(v for k, v in locators.items() if '1973-Blue-Chip-Stamps-10K.pdf' in k)
+        self.assertIn('99% 权益累计成本', subsequent)
+        self.assertIn('不等于一月单笔付款', subsequent)
+        buyer = next(v for k, v in locators.items() if '1971-Blue-Chip-Stamps-10K.pdf' in k)
+        self.assertIn('不是 See’s 独立财报', buyer)
+        retrospective = next(v for k, v in locators.items() if k.endswith('2007.pdf'))
+        self.assertIn('不是收购前信息', retrospective)
+
     def test_duplicate_topics_are_rejected(self):
         self.data["topics"].append(copy.deepcopy(self.data["topics"][0]))
         with self.assertRaisesRegex(ValueError, "duplicate/invalid"):
             validate_discovery(self.data, self.case_ids)
+
+    def test_b2_candidates_keep_execution_and_source_limits(self):
+        topics = {t['id']: t for t in self.data['topics']}
+        identifiers = ('1970-tax-exempt-bond-selection', '1971-home-auto-acquisition',
+                       '1972-insurance-underwriting-discipline', '1973-berkshire-long-term-financing')
+        for identifier in identifiers:
+            self.assertEqual(topics[identifier]['status'], 'source_located')
+            self.assertNotIn(identifier, self.case_ids)
+        self.assertIn('不是已经核实的成交', topics[identifiers[0]]['record'])
+        self.assertIn('漏掉', topics[identifiers[1]]['gaps'])
+        self.assertIn('不代表全行业', topics[identifiers[2]]['gaps'])
+        self.assertEqual(topics[identifiers[3]]['years'], [1973, 1980])
+        self.assertNotIn(1972, topics[identifiers[3]]['years'])
+        self.assertIn('另一笔', topics[identifiers[3]]['record'])
+        self.assertIn('不是完整合同', topics[identifiers[3]]['gaps'])
+
+    def test_1967_candidates_keep_authorship_and_financing_stage_boundaries(self):
+        topics = {t['id']: t for t in self.data['topics']}
+        insurance = topics['1967-national-indemnity-purchase']
+        debt = topics['1967-drc-debenture-refinancing']
+        for topic in (insurance, debt):
+            self.assertEqual(topic['status'], 'source_located')
+            self.assertNotIn(topic['id'], self.case_ids)
+        self.assertIn('不称为 Buffett 亲笔股东信', insurance['gaps'])
+        self.assertIn('最初拟议', debt['record'])
+        self.assertIn('825 万美元、7%', debt['record'])
+        self.assertIn('660 万美元、最低年息 8%', debt['record'])
+        self.assertIn('不能用 1969 财务倒推', debt['gaps'])
+        self.assertTrue(any('原页图像未取得' in s['locator'] for s in debt['sources']))
+        self.assertTrue(any('不是实际收到资金证明' in s['locator'] for s in debt['sources']))
 
     def test_escaping_source_is_rejected(self):
         self.data["topics"][0]["sources"][0]["local_path"] = "../private.pdf"
@@ -211,6 +354,36 @@ class DiscoveryTests(unittest.TestCase):
 
 
 class BuildTests(unittest.TestCase):
+    def test_version_conflicts_are_visible_without_javascript(self):
+        reviews = json.loads((ROOT / 'content/letter-reviews.json').read_text())
+        inventory = [{**reviews[str(year)], 'document_id': str(year), 'filename_year': year}
+                     for year in (1972, 1973)]
+        index = sources_page([], {}, inventory)
+        for record in inventory:
+            identifier = record['document_id']
+            self.assertIn(f'data-version-source="{identifier}"', index)
+            page = year_page(record['filename_year'], [], [], {identifier: record})
+            self.assertIn(f'data-version-warning="{record["completeness_status"]}"', page)
+            self.assertIn(record['original_url'], page)
+            self.assertIn(record['completeness_note'], unescape(page))
+            self.assertIn('第三方转载', page)
+        self.assertIn('50%', index)
+        self.assertIn('60%', index)
+        self.assertIn('漏掉', index)
+
+    def test_source_completeness_notice_follows_inventory(self):
+        inventory = [
+            {'document_id': '1993', 'filename_year': 1993, 'completeness_status': 'truncated'},
+            {'document_id': '2024', 'filename_year': 2024, 'completeness_status': 'unchecked'},
+        ]
+        page = sources_page([], {}, inventory)
+        self.assertIn('2 份信件 PDF', page)
+        self.assertIn('data-truncated-source="1993" href="decisions/1993.html"', page)
+        self.assertNotIn('data-truncated-source="2024"', page)
+        self.assertNotIn('1983', page)
+        inventory[0]['completeness_status'] = 'unchecked'
+        self.assertNotIn('已确认', sources_page([], {}, inventory))
+
     def test_legacy_downloads_have_explicit_migration_destinations(self):
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)
@@ -218,15 +391,47 @@ class BuildTests(unittest.TestCase):
             verify_site(root)
             discovery = json.loads((root / "data/discovery.json").read_text())
             cases = json.loads((root / "data/cases.json").read_text())
-            self.assertEqual(len(cases), 4)
+            canonical, _ = load_content()
+            self.assertEqual({c['case_id'] for c in cases}, {c['case_id'] for c in canonical if c['status'] in {'reviewed', 'published'}})
             self.assertEqual(result["research_topics"], len(discovery["topics"]))
             self.assertEqual(result["readings"], 1)
             research = (root / "research.html").read_text()
-            self.assertEqual(research.count("data-topic-id="), 14)
-            self.assertEqual(research.count("data-promoted-case="), 1)
+            self.assertEqual(research.count("data-topic-id="), len(discovery['topics']))
+            self.assertIn('已定位的记录：', research)
+            self.assertNotIn('信里记下了什么：', research)
+            self.assertIn('查看来源与研究缺口', research)
+            self.assertIn('仅按标注范围核对了所列材料', research)
+            self.assertNotIn('仅核对了所列原信段落', research)
+            self.assertEqual(research.count("data-promoted-case="), len(discovery['promoted']))
+            self.assertIn('id="1969-partnership-wind-down"', research)
+            self.assertNotIn('data-topic-id="1969-partnership-wind-down"', research)
             self.assertIn('id="2013-tesco-delayed-exit"', research)
             self.assertNotIn('data-topic-id="2013-tesco-delayed-exit"', research)
-            self.assertIn("这不是 18 个完成案例", research)
+            self.assertIn(f"这不是 {len(cases) + len(discovery['topics'])} 个完成案例", research)
+            dexter = next(t for t in discovery['topics'] if t['id'] == '1993-dexter-stock-payment')
+            self.assertEqual(dexter['status'], 'source_located')
+            self.assertNotIn('1993-dexter-stock-payment', {c['case_id'] for c in cases})
+            self.assertIn('最初承诺日期', research)
+            self.assertIn('暂缓成篇', dexter['gaps'])
+            self.assertIn('两页日期不同', dexter['gaps'])
+            self.assertTrue(any('wc115_brc_08_ptd.pdf#page=17' in s.get('url', '') for s in dexter['sources']))
+            self.assertTrue(any('26834' in s['title'] for s in dexter['sources']))
+            self.assertTrue(any('PMN 94-0010' in s['locator'] and '1993-11-01' in s['locator'] for s in dexter['sources']))
+            self.assertIn('首次公开时间未知', research)
+            geico = next(t for t in discovery['topics'] if t['id'] == '1976-geico-rescue')
+            for source in geico['sources']:
+                self.assertIn(source['url'], research)
+            year_1976 = (root / 'decisions/1976.html').read_text()
+            self.assertIn('research.html#1976-geico-rescue', year_1976)
+            self.assertIn('决策前准备金与法定资本', year_1976)
+            self.assertIn('data-cutoff-cases="0"', year_1976)
+            self.assertEqual((root / 'data/discovery-primary/usitc-footwear-1993.pdf').read_bytes(),
+                             (ROOT / 'raw_data/primary/dexter-context/usitc-footwear-1993.pdf').read_bytes())
+            year_1993 = (root / 'decisions/1993.html').read_text()
+            self.assertIn('副本不完整', year_1993)
+            self.assertIn('Kirby', year_1993)
+            self.assertIn('https://www.berkshirehathaway.com/letters/1993.html', year_1993)
+            self.assertIn('data-truncated-source="1993"', (root / 'sources.html').read_text())
             self.assertIn("research.html", (root / "index.html").read_text())
             self.assertIn("research.html#2013-tesco-delayed-exit", (root / "decisions/2013.html").read_text())
             reading = (root / "readings/patience-or-delay.html").read_text()

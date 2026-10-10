@@ -1,8 +1,12 @@
 # 决策点挖掘：扩展数量与深度
 
-更新：2026-10-07。工作模式：混合研究；先核本地原信，再针对历史环境与反方解释检索。本文是研究底稿，不将新选题自动计为已完成案例。
+更新：2026-10-09。工作模式：混合研究；先核本地原信，再针对历史环境与反方解释检索。本文是研究底稿，不将新选题自动计为已完成案例。
+
+最新增量：[1977—1980 扫描包](research-b2-1977-1980.md) 新增七项定位候选：Capital Cities、Cypress、DRC、保证再保险、GEICO 追加、Iowa 退出和 Rockford 银行处置。当前 46 项候选、6 篇完整练习；六项内部线索另计。四项旧题补后续，1980 信截断及官方补齐入口已登记；48 年部分核读、20 年未筛查，不是全年完审。[Salomon](research-1991-salomon.md) 仍是第六篇，关联年份不增篇。各批原文、版本问题与去重理由继续保留；路线见 [扩展计划](case-expansion-plan.md)。下方首轮数字保留其历史口径，不是当前总数。
 
 ## 本次要核实什么
+
+后续已交 [1983／1989 七项独立性裁定](research-multi-decision-1983-1989.md)：不新增候选，区分五项独立研究方向与两项优先对照。[USAir 首次可行性包](research-1989-usair.md) 仍缺关键原件与最新财务，暂缓承诺前互动写作。[BNSF 首次裁定](research-2009-bnsf.md) 通过后，已写出 [草稿 v2](../content/cases/2009-bnsf-cash-and-stock/article.md) 并交 [作者自审](review-2009-bnsf.md)：八张信息卡、三项有代价的建议、24 条证据和迁移题；不把交易总值当单次现金，不把未共享预测放进买方事前卡。它仍是 `draft`，独立审阅与试读未完成，不新增完整案例计数。年度线接 1981—1984，不重复交已有底稿。
 
 | 问题 | 所需证据 | 范围 |
 | --- | --- | --- |
@@ -52,7 +56,8 @@ R3 原始记录：[Tesco RNS 公告全文](https://www.investegate.co.uk/announc
 
 - 站点：`research.html`；首页显式入口和全站导航“决策地图”。相关年份页链接至每个具体选题。
 - 深读：`readings/patience-or-delay.html`；正文源文件 [patience-or-delay.md](../content/readings/patience-or-delay.md)。
-- 结构化清单：`content/discovery.json`，构建导出至 `data/discovery.json`。14 项保持 `source_located`，文章为 `editorial_reading`；Tesco 原锚点保留在 `promoted` 中，标为 `case_available` 并指向实际通过审核检查的案例，完整练习共四篇。
+- 结构化清单：`content/discovery.json`，构建导出至 `data/discovery.json`。当前 23 项为 `source_located`，文章为 `editorial_reading`；Tesco 原锚点保留在 `promoted` 中，标为 `case_available` 并指向实际通过审核检查的案例，完整练习共四篇。
+- 逐年台账：`years.html#coverage` 及每个年份页，明确年度筛查进度、原文范围与下一步；研究输入在 `content/research/`，导出 `data/year-research.json`，可读版为 [逐年研究地图](year-decision-map.md)。
 - Tesco：`cases/2014-tesco-reassessment.html`；静态复盘为 `cases/2014-tesco-reassessment-review.html`。首页、地图、深读末尾及 2013—2015 年份页均可进入，不仅埋在底稿里。
 - 本地原信链接构建到 `data/discovery-primary/`，保留 PDF 页码锚点；不修改用户原始文件。
 - 决策地图桌面首屏、手机展开出处卡片、深读手机比较表和首页手机扩展入口已目视检查，未见截断或重叠；自动检查覆盖 390／768 px、键盘和无 JavaScript 入口。

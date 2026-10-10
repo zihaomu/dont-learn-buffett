@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "case_id": "1991-salomon-intervention",
+  "title": "要不要从投资人变成危机管理者？",
+  "subtitle": "1991 · 信任受损之后，谁来承担执行责任",
+  "summary": "被投企业接连披露问题，有关机构要求解释和整改。你与企业已有董事关系，也要对另一家公司负责。亲自接任和推动别人负责，各自需要哪些条件？",
+  "years": [1987, 1991, 1992], "primary_year": 1991,
+  "tags": ["治理责任", "信息可信度", "授权与监督"], "reading_minutes": 15,
+  "status": "reviewed",
+  "review": {"date": "2026-10-09", "reviewer": "Codex", "independent_human_review": false, "method": "逐项对照七份来源、15 条证据及正文；目检年信与政府原刊相关整页，核对接任前后时序、金额口径、主体和两项附条件提议；补核未授权投标与上报迟延，不推定 Buffett 知情日；目检后删去练习前的接任安排提示", "scope": "所列出处与学习问题；不覆盖缺失董事会原件、全部内部尽调、流动性、原合同、全部诉讼或反事实结果。所有事前信息为明示教学重建", "content_sha256": "0360e89bfade56f0d6d24d3807ee4338a5f32e2ba8a9762d09bd4579ba47473e"},
+  "decision_cutoff": "1991-08-15",
+  "cutoff_label": "1991 年 8 月 15 日日终 · 纽约当地日期，教学截点，不是真实会议时刻",
+  "role": "与被投企业已有董事关系、同时管理另一家企业的投资者（教学角色）",
+  "decision_actor": "Warren E. Buffett / Salomon Inc 董事会；各自权限不能混用",
+  "scene": "被投企业披露了交易中的严重问题，信息仍在增加。有关机构要的不只是道歉，还包括解释与防止重犯的安排。你需要决定是否提出承担临时执行责任；原来的投资和人际信任不能替你回答有没有能力做这份工作。",
+  "reconstruction_notice": "这是依据年信、政府记录和同期报道重建的提议练习，不是当时公众完整信息包，也不复原 Buffett 的私人思考。不能确认他在教学截点前具体掌握哪些内部资料。两项是需获授权和落实团队的教学提议，不是实际董事会议案。所有当时信息卡都明确标为重建，实际行动与后续结果只在复盘出现。",
+  "constraints": [
+    "提出愿意接任不等于获得任命。执行权限、报告关系和日常经营负责人须由有权主体落实，不假设大股东自动拥有控制权。",
+    "不接执行职位也不等于可以放弃既有职责或停止配合调查。两条路线都要安排责任人和持续信息通报。",
+    "没有完整的接任前资产负债、融资到期、客户变动或诉讼资料；本题不评价股票买价、不计算救助资金，也不保证企业能存活。",
+    "没有证据证明另一个合适负责人已经答应接任。选择让别人负责时，必须说明如何确认人选及等待期间的责任，而不是假定替代方案已就绪。"
+  ],
+  "information": [
+    {"id": "I1", "kind": "reconstruction", "title": "已经投入的资金与原有判断", "text": "Berkshire 曾以 7 亿美元购入 9% 可转优先股。作者当时承认投行业务难预测，同时信任管理者。这个投资背景不能回答眼下的信息和控制机制是否可靠。", "evidence_ids": ["E01"]},
+    {"id": "I2", "kind": "reconstruction", "title": "问题不是一份完整、封闭的清单", "text": "8 月 9 日的初步披露涉及未经客户授权、以客户名义参与美国国债拍卖的投标；14 日又有披露。不能假设所有问题都已查明，也不能把后来调查细节当作手里已有的事实。", "evidence_ids": ["E02", "E03"]},
+    {"id": "I3", "kind": "reconstruction", "title": "知道问题，不等于及时报告", "text": "联储后来的证词称，公司高层四月底已知其中二月投标问题，但联储直到 8 月 9 日才得知；13 日要求书面解释和防止重犯的报告。这里重建的是报告失灵风险，不证明 Buffett 在何时知情。", "evidence_ids": ["E03", "E15"]},
+    {"id": "I4", "kind": "reconstruction", "title": "原有身份不是新职位的授权", "text": "你已有董事关系，但仍需判断是否另行承担执行工作。纽约联储与一级交易商的关系涉及交易对手风险，不是对企业的信用保证；也不能替代其他机构的权限。", "evidence_ids": ["E04", "E06"]},
+    {"id": "I5", "kind": "reconstruction", "title": "你还对另一家企业负责", "text": "教学条件保留原企业已有成熟经营团队这一基础，但能够转移多少精力仍需判断。有人可处理日常经营，不等于资本配置、监督和突发情况都不再需要你。", "evidence_ids": ["E05"]}
+  ],
+  "question": "你会提出哪条路线？请写清需要谁批准、依靠谁执行、最担心的信息缺口，以及什么条件不成立就改变提议。",
+  "options": [
+    {"id": "offer-interim-role", "label": "提出临时接任，并要求落实授权、团队和复核安排", "reason": "严重的信息失灵可能需要新的责任人；自己与企业已有关系，可以提出集中协调调查、整改和对外沟通。", "cost": "执行需要持续时间，可能挤占原企业职责；个人信用将与后续发现和整改效果联系起来，没有结果保证。", "reflection": "请写出接任前必须落实的权限、执行负责人和报告机制。不能以已有投资作为唯一理由，也不能把获得宽限或表达诚意等同整改完成。"},
+    {"id": "support-another-leader", "label": "暂不接执行职位，推动董事会落实其他负责人并继续监督", "reason": "如果自己缺少时间、行业执行能力或必要授权，让可胜任的人负责可能更可靠；过去投入不是必须亲自经营的义务证明。", "cost": "替代人选和过渡安排尚未落实，等待也可能增加业务和信任压力；现有职责、调查合作和监督并不消失。", "reflection": "请说明由谁、在何种时限内确认人选，等待期间谁负责。不能把“请专业人士”当成无需执行的答案；若无人可承担，需重新审视自己的路线和承诺。"}
+  ],
+  "actual_action": {"text": "Buffett 提出了接任；纽约联储记录在 8 月 16 日已涉及这一安排，1991 年信记述他于 18 日当选 Salomon Inc 临时董事长。接任提议、正式任职与之后的处置分开看，不能用 18 日全天结果替此前作决定。", "evidence_ids": ["E07", "E08", "E13"]},
+  "outcomes": [
+    {"date": "1991-08-18", "title": "限制调整，不是全面恢复", "text": "财政部当天先限制参加拍卖，后来允许为自营账户投标，但仍不允许代客投标。不是全面恢复业务资格，更不是免除调查。", "evidence_ids": ["E09"]},
+    {"date": "1991-09-04", "title": "业务关系与整改仍待复核", "text": "纽约联储证词说明：它支持有关调整，但未来与该公司的业务关系仍在复核，管理和控制改变仍需评估。", "evidence_ids": ["E10"]},
+    {"date": "1992-05-20", "title": "和解仍有代价和持续义务", "text": "DOJ／SEC 公告总额 2.9 亿美元的和解安排，并要求继续合作与防止重犯。公告记述公司提供内部调查资料、文件并安排员工接受访谈和作证；这是机构对合作的评价，不代表个人和其他机构调查结束。", "evidence_ids": ["E11", "E14"]},
+    {"date": "1992-06", "title": "结束临时任期，不等于所有问题结束", "text": "1992 年信记述于六月结束 Salomon Inc 临时任期，并强调经营、法律等多人的贡献。这是作者对交接与团队的回顾，不是证明亲自接任为唯一可行路线。", "evidence_ids": ["E12"]}
+  ],
+  "lessons": [
+    {"method": "把对人的信任与信息验证机制分开", "conditions": "有渠道核查异常、报告迟延和独立复核；信任可以是起点，不能阻止追问。", "misuse": "因为曾经欣赏管理者，便将新问题解释成不影响判断的小插曲；或反过来从后来失败断言早先全是谎言。", "invalidation": "出现新增隐瞒、未经授权的行为，或管理者不能提供可验证解释。", "evidence_ids": ["E01", "E02", "E03", "E15"]},
+    {"method": "决定亲自介入前，列出权限、执行人和机会成本", "conditions": "接任须获实际授权，日常执行和原企业职责有人承担，并设持续复核。", "misuse": "只因已投入很多钱，就再投入无限时间和信用；把个人声誉当作执行团队。", "invalidation": "拿不到关键信息、授权受限、团队无法落实，或原企业工作因兼任受损。", "evidence_ids": ["E04", "E05", "E12"]},
+    {"method": "把获得业务宽限与完成整改分开检查", "conditions": "能明确哪一家机构改变了什么条件，以及哪些调查、业务限制和报告要求仍存在；合作须有资料与行动，不能只有保证。", "misuse": "把一项限制调整理解为全面背书，把没有追究公司某项刑责写成所有人无责任。", "invalidation": "承诺没有落实、出现新违规，或另一机构／交易对手不再接受现有安排。", "evidence_ids": ["E06", "E09", "E10", "E11", "E14"]},
+    {"method": "把临时介入设计成可以交接的组织安排", "conditions": "留下可持续的报告、监督和执行职责，不以个人在场作为唯一控制措施。", "misuse": "把结束临时职务当成所有风险消失，或只用后来的盈利证明过程正确。", "invalidation": "关键工作仍只有本人能完成，交接后无人复核，或调查与赔偿义务被遗漏。", "evidence_ids": ["E10", "E11", "E12"]}
+  ],
+  "transfer": {
+    "prompt": "只改一个条件：你不是董事，只是没有管理授权、也无法取得内部资料的小股东。其他公开情形不变。原来关于接任、指挥整改和监督的路线，哪些已不能由你执行？你还会要求哪些公开证据来判断自己的风险？",
+    "rubric": ["先承认角色改变，不能默认能任免经理、协调监管或取得内部资料。", "区分可以提出的问题、能观察的公开行动与自己无法控制的结果。", "方法仍可迁移：检查披露是否持续可靠、措施是否有负责人、哪些约束尚未解除。", "不因 Buffett 能介入而要求小股东照做，也不预设持有、出售或加仓必然正确。"]
+  },
+  "limitations": [
+    "接任前情境为明确标示的教学重建，未取得全部内部材料；8 月 15 日不是声称发现的一次真实会议或私人决定时刻。",
+    "没有董事会原始授权、完整来函或潜在替代经理承诺；选项为附条件提议，不是法律操作或事实上的表决记录。",
+    "没有逐日流动性、客户变化和完整财务资料；不计算拯救概率、投资回报、最优等待时间或反事实破产损失。",
+    "年信是当事人解释；政府也是事件参与者。不同机构材料中的公司自述不能重复计作独立证据。",
+    "本地 1991 年信在第 15 页截断；已核相关段落以官方 HTML 对照，未使用缺失内容作无来源判断。",
+    "不把未经认证的薪酬、缩表报告转录纳入已核结论；母公司与证券子公司的任期不混用。",
+    "独立人工史料审阅与目标读者试读尚未开展。"
+  ],
+  "evidence": [
+    {"evidence_id": "E01", "source_id": "brk-letter-1987-salomon", "locator": "By far our largest 开头四段", "event_date": "1987", "availability": "reconstructed", "statement": "作者报告购入 7 亿美元、9% 的可转优先股，承认行业难预测，同时表达对管理者的信任。", "nature": "participant_report_and_assessment", "confidence": "high", "value": 700000000, "unit": "USD", "scope": "1987 年购买额，非 1991 市值或救助追加额", "boundary": "不是原合同或独立尽调；不从优先股推断无损失风险，也不将早先信任等同事前知道违规。"},
+    {"evidence_id": "E02", "source_id": "treasury-joint-market-1992", "locator": "PDF 164／C-1，首次披露、Unauthorized customer bids 小节及脚注 1—2", "event_date": "1991-08-09", "availability": "reconstructed", "statement": "联合报告记述公司报告并发布初步发现，涉及未经客户授权、以客户名义在国债拍卖中投标。", "nature": "government_reconstruction_of_company_disclosure", "confidence": "high", "boundary": "报告承认依赖公司披露且调查未完；不是截点前完整调查结果，也不据此裁定所有指控。"},
+    {"evidence_id": "E03", "source_id": "corrigan-salomon-19910904", "locator": "PDF 48／印刷 890，8 月 13 日来函、随后电话与 14 日披露", "event_date": "1991-08-13/1991-08-14", "availability": "reconstructed", "statement": "纽约联储要求书面解释和管理改进报告，期间进一步收到违规披露。", "nature": "official_participant_testimony", "confidence": "high", "boundary": "原来函未取得；不证明公众或 Buffett 在某一时刻掌握其全部内容。"},
+    {"evidence_id": "E04", "source_id": "lat-salomon-19910819", "locator": "Buffett 原有董事身份段", "event_date": "接任之前", "availability": "reconstructed", "statement": "同期报道将其原有身份记为董事。", "nature": "contemporary_reporting", "confidence": "medium", "boundary": "不替代章程、董事授权或私人会议记录。"},
+    {"evidence_id": "E05", "source_id": "brk-letter-1991-salomon", "locator": "A Second Job；本地 PDF 1—2", "event_date": "1991", "availability": "reconstructed", "statement": "作者将能够分配精力归因于 Berkshire 的经营经理团队。", "nature": "retrospective_participant_explanation", "confidence": "medium", "boundary": "只重建组织基础，不声称截点前完整证明可用时间或兼任没有机会成本。"},
+    {"evidence_id": "E06", "source_id": "corrigan-salomon-19910904", "locator": "PDF 46—47／印刷 888—889，一级交易商与监管权限", "event_date": "1991", "availability": "reconstructed", "statement": "纽约联储以交易对手开展业务，承担交易对手风险；该关系不等于对所有业务的法定监管。", "nature": "official_description_of_institutional_role", "confidence": "high", "boundary": "历史制度背景，不提供现行法律结论，也不推导政府兜底。"},
+    {"evidence_id": "E07", "source_id": "corrigan-salomon-19910904", "locator": "PDF 48／印刷 890，Friday August 16 段", "event_date": "1991-08-16", "availability": "retrospective", "statement": "证词记载，16 日上午讨论已涉及管理层辞任和 Buffett 周末接任安排。", "nature": "official_participant_testimony", "confidence": "high", "boundary": "不是正式任命日，也不是本人内心形成决定的准确时刻。"},
+    {"evidence_id": "E08", "source_id": "brk-letter-1991-salomon", "locator": "A Second Job 首段；本地 PDF 1", "event_date": "1991-08-18", "availability": "retrospective", "statement": "年信记述 8 月 18 日当选 Salomon Inc 临时董事长。", "nature": "participant_report", "confidence": "high", "boundary": "保留母公司身份，不用大股东持股比例代替授权。"},
+    {"evidence_id": "E09", "source_id": "treasury-joint-market-1992", "locator": "PDF 170／C-7 开头拍卖限制段", "event_date": "1991-08-18", "availability": "retrospective", "statement": "当天暂停参加拍卖的决定后来调整为允许自营投标、仍禁止代客投标。", "nature": "government_action_record", "confidence": "high", "boundary": "没有精确到分钟的董事会及电话记录；不把时序写成单一人物独力造成的结果。"},
+    {"evidence_id": "E10", "source_id": "corrigan-salomon-19910904", "locator": "PDF 49／印刷 891，8 月 18 日接洽和后续评估段", "event_date": "1991-08-18/1991-09-04", "availability": "retrospective", "statement": "纽约联储支持相应调整，同时说明未来业务关系仍受复核，整改仍需评估。", "nature": "official_participant_testimony", "confidence": "high", "boundary": "机构对自身处理的说明，不是独立审计已证明整改有效。"},
+    {"evidence_id": "E11", "source_id": "doj-salomon-settlement-19920520", "locator": "总额、1.9 亿／1 亿分拆、继续配合及刑事处理段", "event_date": "1992-05-20", "availability": "retrospective", "statement": "公告总额 2.9 亿美元，并要求继续配合和采取防止重犯措施；个人及其他机构调查继续。", "nature": "government_settlement_announcement", "confidence": "high", "value": 290000000, "unit": "USD", "scope": "1.9 亿罚款与没收，加 1 亿受害者补偿基金", "boundary": "不是单纯罚款总额、Berkshire 投资损失或已核全部支付；公司处理范围不能外推为个人免责。"},
+    {"evidence_id": "E12", "source_id": "brk-letter-1992-salomon", "locator": "The Salomon Interlude 全节", "event_date": "1992-06", "availability": "retrospective", "statement": "作者记述六月结束 Salomon Inc 临时任期，强调经营团队和法律人员的贡献。", "nature": "retrospective_participant_explanation", "confidence": "medium", "boundary": "不将各子公司职位统一到某日；团队贡献的自述不是可计算的反事实存活证明。"},
+    {"evidence_id": "E13", "source_id": "lat-salomon-19910819", "locator": "Buffett said the decision…Friday…volunteered 段", "event_date": "1991-08-16", "availability": "retrospective", "statement": "报道记其称周五主动提出接任。", "nature": "reported_participant_statement", "confidence": "medium", "boundary": "不推出其他可用人选或董事会实际表决的完整选项。"},
+    {"evidence_id": "E14", "source_id": "doj-salomon-settlement-19920520", "locator": "公告末尾 Obermaier 对管理重组和合作的说明", "event_date": "1991—1992；1992-05-20 公告回顾", "availability": "retrospective", "statement": "执法者记述公司提交内部调查资料与文件、安排员工接受访谈和作证，并评价管理重组。", "nature": "official_assessment_of_cooperation", "confidence": "high", "boundary": "核实的是政府说明，不独立审计每项措施，不推导合作必然免罚、所有决定均由 Buffett 个人执行或个人声誉是唯一原因。"},
+    {"evidence_id": "E15", "source_id": "corrigan-salomon-19910904", "locator": "PDF 48／印刷 890，左栏上报迟延及右栏 top management's knowledge since late April 段", "event_date": "1991-04/1991-08-09", "availability": "reconstructed", "statement": "证词称，公司高层四月底已知二月的未授权客户投标，但纽约联储直到 8 月 9 日来电才获知该违规。", "nature": "official_participant_testimony", "confidence": "high", "boundary": "只核证词所报时间差；不能把公司高层泛指自动套到 Buffett，也不声称掌握每名董事的知情日期或该证词在截点前公开。"}
+  ],
+  "claims": [
+    {"claim_id": "C1", "text": "原来的证券条款与对人的判断，不能替代当前监督和信息检查。", "type": "teaching_inference", "evidence_ids": ["E01", "E02", "E03", "E15"], "confidence": "medium", "limitation": "不判定原投资必错或管理者全部行为，不推定 Buffett 的知情日。"},
+    {"claim_id": "C2", "text": "接任意向、正式任职与拍卖限制调整须分阶段处理。", "type": "fact_and_inference", "evidence_ids": ["E07", "E08", "E09", "E13"], "confidence": "high", "limitation": "不虚构日内准确顺序或私人会议。"},
+    {"claim_id": "C3", "text": "是否介入取决于权限、团队和持续投入，既有投资不是充分理由。", "type": "teaching_inference", "evidence_ids": ["E04", "E05", "E12"], "confidence": "medium", "limitation": "两个提议须核执行条件，替代人选未知。"},
+    {"claim_id": "C4", "text": "获得部分业务宽限不等于完成整改或责任消失。", "type": "fact_and_inference", "evidence_ids": ["E06", "E09", "E10", "E11"], "confidence": "high", "limitation": "不扩展为全部法律事项或现行规则。"},
+    {"claim_id": "C5", "text": "应学习可持续的报告、监督与交接安排，不把个人声誉视为充分条件。", "type": "teaching_inference", "evidence_ids": ["E03", "E05", "E10", "E11", "E12", "E14"], "confidence": "medium", "limitation": "没有反事实对照，不能证明其他路线必然失败。"}
+  ]
+}

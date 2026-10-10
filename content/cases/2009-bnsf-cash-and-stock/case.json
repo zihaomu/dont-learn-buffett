@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "case_id": "2009-bnsf-cash-and-stock",
+  "title": "买下一家铁路，付出谁的资本？",
+  "subtitle": "2009 · 长期机会、现金约束与换股代价",
+  "summary": "一家仍在盈利的铁路，正经历运量下滑，也需要持续资本投入。你已经是股东，要不要进一步买下全部权益？除了它值多少，还要计算交出去的现金与自身股权。",
+  "years": [2009, 2010], "primary_year": 2009,
+  "tags": ["资本配置", "支付代价", "周期与价格"], "reading_minutes": 16,
+  "status": "draft",
+  "review": {"date": null, "reviewer": null, "independent_human_review": false, "reader_trial_completed": false, "scope": "草稿，尚无内容审核回执；独立审阅和试读均未完成。"},
+  "decision_cutoff": "2009-11-02",
+  "cutoff_label": "2009 年 11 月 2 日 · 美国当地日期，Berkshire 董事会批准之前；具体钟点未核实，不按日终处理",
+  "role": "向 Berkshire 董事会提交资本配置建议的负责人（教学角色，无单独批准整笔交易的权限）",
+  "decision_actor": "Berkshire Hathaway 董事会与 Warren E. Buffett；卖方董事会及股东另有权限",
+  "scene": "你要评估一项买下 BNSF 剩余股份的方案。铁路需求仍弱，但企业没有停止盈利或资本投入。你需要建议是否按现有条件推进，而不是回答抽象的“美国将来会不会繁荣”。此前已经持有股份，既不能替这次增量收购作担保，也不能让原来的风险消失。",
+  "reconstruction_notice": "这是有限信息下的买方建议练习，不是 Buffett 全部私人尽调或真实会议记录。公开卡使用截点前已发布的资料；待批方案卡依据事后公开原件重建，不声称合同当时已向公众公开。三条路线是编辑设计的附条件建议，不是真实董事的发言或投票记录；实际行动及后来解释在复盘层展开。",
+  "constraints": [
+    "本题在批准前停住。建议改变报价或结构不等于卖方会接受；不推进整购不等于无成本退出旧持仓。",
+    "签署、满足交割条件和完成付款是不同动作。不能把拟议合同视为签字后可以随时撤回的报价。",
+    "没有完整私人估值模型、当日可划转现金与到期义务压力表，也没有已落实的全现金替代报价；本信息包不足以独立证明每股 100 美元划算。信息缺口应进入建议，不由你补造数字，也不因本题未提供就断言真实董事会没有掌握。",
+    "只使用截至截点已公开的财务基线；数据期较近但发布较晚的报表不能提前使用。宏观初值和同业展望也不是本公司的盈利保证。"
+  ],
+  "information": [
+    {"id": "I1", "kind": "public", "title": "你已经有一笔投资", "text": "8 月 7 日已公开的 Berkshire 二季报记载：截至 6 月 30 日，持有 BNSF 22.6% 权益。现在评估的是进一步取得全部权益的增量承诺，不是第一次认识这家公司。旧持股比例本身不能告诉你旧仓成本或新报价是否便宜。", "evidence_ids": ["E01"]},
+    {"id": "I2", "kind": "public", "title": "需求在降，利润没有归零", "text": "10 月 23 日公开的 BNSF 三季报显示：Q3 单位业务量同比下降 17%，货运收入下降约 27%，其中燃油附加费收入减少 7.25 亿美元；同季净利润仍有 4.88 亿美元，上年为 6.95 亿美元。不能把收入下降全解释为运量或基础定价崩塌，也不能把仍盈利当作复苏保证。", "evidence_ids": ["E08", "E09", "E10"]},
+    {"id": "I3", "kind": "public", "title": "赚来的现金，还要留给铁路", "text": "前三季度经营现金流为 26.38 亿美元。现金流表另列不含设备的资本支出 16.69 亿美元、设备购置 6.15 亿美元，并有设备融资出售等项目。9 月末还有非流动长期债务 100.62 亿美元及一年内到期部分 3.23 亿美元。不能只减一项资本支出就把剩余称为全部可分配现金。", "evidence_ids": ["E11", "E12", "E13"]},
+    {"id": "I4", "kind": "public", "title": "其他铁路也没有恢复到原来的业务量", "text": "Union Pacific 在 10 月 22 日报告 Q3 revenue carloads 同比下降 15%；管理层认为业务量似乎在很低水平趋稳。这是另一家公司的实绩与判断，不同线路和货种不能直接代替 BNSF 的未来。", "evidence_ids": ["E16"]},
+    {"id": "I5", "kind": "public", "title": "宏观出现回升信号，但只是初值", "text": "BEA 在 10 月 29 日发布的初值显示，美国 Q3 实际 GDP 季调环比折年率增长 3.5%，同时提醒资料不完整、后续会修订。这个信号不是同比或全年增长，更不能直接变成铁路运量预测。", "evidence_ids": ["E17"]},
+    {"id": "I6", "kind": "public", "title": "有现金，不等于都能拿来支付", "text": "Berkshire 二季报列示 6 月末保险及其他业务现金及等价物 214.39 亿美元。管理层认为流动性足以覆盖现有合同义务及或有需求，也讨论了其他重大投入和信贷市场限制。这是报告中的管理层判断与公开基线，不是今天可自由划转的余额；基线较旧也不证明当日资金不足。新增承诺需连同现有义务、融资和备用资金核实。", "evidence_ids": ["E14", "E15"]},
+    {"id": "I7", "kind": "reconstruction", "title": "待批方案：现金和股票都要付", "text": "依后来公开的原协议重建：现金对价为每股 100 美元，股票依公式换算；本次合并对价按合同计量尽可能接近 60% 现金、40% 股票，不含以前买入旧持股的成本，也不含目标债务。换股公式使用指定十日均价和上下限；即使按参考价算得 100 美元，也不保证交割日市值。整体配售另用交割日前一交易日股价计量，不是每个卖方固定拿 60／40。", "evidence_ids": ["E04", "E05", "E06"]},
+    {"id": "I8", "kind": "reconstruction", "title": "批准方案，也是在接受执行约束", "text": "拟签条款要求买方与合并子公司声明签署时及生效时有足够资金，并规定批准、登记等交割条件和终止条款，修改须协议各方书面同意。这是待接受的声明与义务，不是银行余额或资金已到账的独立证明；本题不提供签后可无条件撤回承诺的选项。", "evidence_ids": ["E07"]}
+  ],
+  "question": "你会提交哪条建议？说明最有力的依据、最可能失效的假设，以及什么可核实的新材料会使你改变建议。不要只写“长期看好”或“等更确定”。",
+  "options": [
+    {"id": "recommend-approval", "label": "建议批准现有方案，接受现金与换股的组合代价", "reason": "衰退中仍有利润与现金流；若持续投入后的长期收益足以覆盖取得权益的代价，取得全部权益可能比维持原持股更合适，等待所有不确定性消失也有机会成本。", "cost": "承担新增付款、融资及让出自身所有权的成本，还要面对运量继续低迷和未来资本投入；本信息包未验证正常化收益和支付余量，支持推进所依赖的假设必须写明，批准不等于交割。", "reflection": "你是否同时解释了买入的资产、交出的权益和资金承受范围？请区分资料支持、你的假设和待核执行条件；“会复苏”不能替代买价与支付成本判断。实际获批不会自动证明你的理由充分。"},
+    {"id": "seek-verification", "label": "暂不建议批准，要求补资金核验或争取调整条件", "reason": "如果未核实的现金义务或价值差额会改变承诺能力，应先补决定性材料、写明可接受条件；不是要求未来完全确定才行动。", "cost": "补证和重谈需要时间，卖方不必接受，交易可能失去；没有证据表明全现金等替代结构已可执行。", "reflection": "请列具体缺件、核验责任和决定规则，不要无限期等待。若补齐材料后仍有正常商业风险，但支付余量与价格判断未变，你还要求等什么？要求重谈不是已经拿到更好条款。"},
+    {"id": "retain-existing-stake", "label": "不推进整购，暂保留已有股份并持续评估", "reason": "即使业务恢复，增量权益也未必比保留现金与自身股权更有价值；若你认为支付代价未被补偿，可以保留原敞口，不新增整购承诺。这是一项需论证的比较，不是本题已经算出的结论。", "cost": "放弃取得全部权益的机会，仍承受旧仓波动和经营风险；不能享有整购后的控制，也不代表旧持仓永远值得保留。", "reflection": "你拒绝的是企业、当前价格还是支付结构？何种新增证据会使你重新支持整购？不整购仍要说明旧仓风险及复核条件，不能把它当作无风险观望，更不必为与历史不同而自我否定。"}
+  ],
+  "actual_action": {"text": "后续 S4A 记述：2009 年 11 月 2 日下午，Berkshire 董事会批准协议；当日晚间双方签署，11 月 3 日上午公告。这里记录实际行动，不把一致批准当作买价合理或其他建议必错的证明。", "evidence_ids": ["E03"]},
+  "outcomes": [
+    {"date": "2009-11-03", "title": "公告的交易价值，不是单次现金支出", "text": "公告称剩余 77.4% 股份将被收购；约 440 亿美元交易价值按含旧持股的全部股权计算，并含约 100 亿美元 BNSF 债务。这个总值不能当作本次新增现金付款。", "evidence_ids": ["E21"]},
+    {"date": "2009-12-23", "title": "融资计划仍须与执行分开", "text": "所核 S4A 修订版预计现金对价约 158 亿美元，约半来自现有资金、半来自借款。它是后续时点的估算及融资安排，不是批准前已公开的资金到账证明。", "evidence_ids": ["E20"]},
+    {"date": "2010-02-12", "title": "合并完成与将付对价分别看", "text": "公司宣布合并完成，并称将支付现金约 158.7 亿美元；选择股票的卖方将获配的对价约 92.25% 为股票，其余为现金。后者不是整笔交易的换股比例；公告不证明全部款项当日到账，也不是长期回报结论。", "evidence_ids": ["E22"]},
+    {"date": "2010-02-26（信件落款）", "title": "事后解释承认取舍接近", "text": "Buffett 认为交出的 Berkshire 股份价值高于市价，但长期部署资本的机会补偿了这项代价；他称最终取舍接近，若需要更多换股就不合理。这是作者解释，不是独立估值裁决，落款不等于已核首次公开日。", "evidence_ids": ["E23", "E24"]}
+  ],
+  "lessons": [
+    {"method": "分别判断业务、买价和付款方式", "conditions": "能把取得的权益、现金承诺及交出的自身所有权放到同一项增量决定中比较，并保留估值不确定性。", "misuse": "因为企业好就接受任何价格，或因为用股票支付就认为没有付出现金以外的代价。", "invalidation": "支付结构变化、自身价值判断改变，或正常化收益无法支撑增量承诺。", "evidence_ids": ["E04", "E05", "E23", "E24"]},
+    {"method": "在衰退中区分需求、附加费、利润与现金需求", "conditions": "使用同期间口径，检查设备、维护及融资项目，不以某一季度利润替代长期可分配现金。", "misuse": "把全部收入下降都叫价格崩塌，或只看经营现金流就认为收购会自己偿付。", "invalidation": "业务量继续恶化、现金投入大于预期，或恢复假设不成立。", "evidence_ids": ["E08", "E09", "E10", "E11", "E12", "E13"]},
+    {"method": "保留反方证据，不把宏观信号当公司答案", "conditions": "知道指标是初值、实绩还是管理层展望，并能说明同业比较不能替代哪些公司资料。", "misuse": "从 GDP 回升直接推断铁路需求和合理买价，或把同一交易的多份文件当独立共识。", "invalidation": "新数据推翻恢复假设，或所谓独立意见实际服务的是另一方股东。", "evidence_ids": ["E16", "E17", "E19"]},
+    {"method": "先问自己的资金和权限能否执行", "conditions": "核对可划转现金、义务、融资及对方同意；把建议、批准、签署、交割分别看。", "misuse": "照搬大公司的控制权与融资条件，或把现金余额等同全部可用于收购的闲钱。", "invalidation": "资金压力超出承受范围，必要条件不能落实，或想要的替代结构无人接受。", "evidence_ids": ["E07", "E14", "E15", "E20", "E22"]}
+  ],
+  "transfer": {
+    "prompt": "只改一个条件：你仍代表买方，但不能发行自身股票支付，其余业务判断暂不变。无论你原先建议批准、补证还是不整购，现在会保留还是修改建议？请指出需要重新核实哪些资金与条款，不假定更多借款、动用全部现金或卖方接受改约已经可行。",
+    "rubric": ["取消换股不是免费改进：若仍要取得同样权益，需要重算现金需求、资金来源、流动性余量及其他机会成本。", "不能从“有现金”推定可以全部调用，也不能假定贷款额度、期限和价格已落实。", "原合同不能单方改写；新方案需对方接受，原先三种建议都要重新核对其依据，不预设你选过批准。", "可以有条件批准、继续补证或拒绝新增承诺；评价依据和条件，不给唯一正确选择。"]
+  },
+  "limitations": [
+    "这是 draft，未签发内容审核回执；独立审阅与读者试读均未完成，不计第七篇完整练习。",
+    "11-02 为美国当地批准前日期，具体钟点未知。后公开协议用于教学重建，不是假造当天原始会议包；建议角色不能独自批准或替卖方表决。",
+    "BNSF 四套内部预测明确未向 Berkshire 提供；不能由此推断双方没有其他尽调，也不能把这些预测加入买方事前卡。",
+    "没有完整私人估值、当日资金压力表或全现金替代承诺；不计算最优买价、保证收益、长期 IRR 或未发生路线的回报。",
+    "实际执行采用公司公告，非付款流水；完成公告对现金使用将来时，不证明全部卖方当日到账。只追踪到合并完成和事后解释，不将后来经营增长作为本次买价合理的证明。",
+    "SEC 托管不是价值背书，卖方顾问意见不是买方公平性结论；同业和宏观数据只作独立背景。部分 HTML 原件快照仍待补。"
+  ],
+  "evidence": [
+    {"evidence_id": "E01", "source_id": "brk-q2-2009-bnsf", "locator": "PDF 10／印刷 9，附注 7", "event_date": "2009-06-30", "availability": "public", "statement": "Berkshire 二季报列 BNSF 持股 22.6%。", "nature": "reported_holding", "confidence": "high", "value": 22.6, "unit": "percent", "scope": "6 月末 BNSF 权益比例", "boundary": "不是原始现金成本或新增收购回报；日期是报告基线。"},
+    {"evidence_id": "E02", "source_id": "brk-bnsf-s4a-20091223", "locator": "PDF 45／印刷 36，Background of the Merger", "event_date": "2009-10-23", "availability": "reconstructed", "statement": "背景披露记述 10 月 23 日晚间提出 100 美元、约 60% 现金和 40% 股票的方案。", "nature": "retrospective_transaction_history", "confidence": "high", "boundary": "私人谈判由后续文件披露，不证明公众当时已知或完整私有决策过程。"},
+    {"evidence_id": "E03", "source_id": "brk-bnsf-s4a-20091223", "locator": "PDF 48—49／印刷 39—40，Berkshire Board 电话会议至公告", "event_date": "2009-11-02/2009-11-03", "availability": "retrospective", "statement": "11-02 下午 Berkshire 董事会批准，当日晚签署，11-03 上午公告。", "nature": "transaction_history", "confidence": "high", "boundary": "与批准前截点同日但发生在其后；不能只按日期相同就放入事前卡。没有具体钟点，也不证明只有这条路线合理。"},
+    {"evidence_id": "E04", "source_id": "bnsf-agreement-20091102", "locator": "§§2.1—2.3；S4A 附件 A 相应条款", "event_date": "2009-11-02 待批方案重建", "availability": "reconstructed", "statement": "现金对价为每股 100 美元，股票依公式计算，卖方选举受整体配售约束。", "nature": "contract_term_reconstruction", "confidence": "high", "value": 100, "unit": "USD per BNSF share", "scope": "现金选择的名义对价", "boundary": "不是每位卖方固定得到 60／40，也不是买方可自由改写全部支付结构。"},
+    {"evidence_id": "E05", "source_id": "bnsf-agreement-20091102", "locator": "§2.6(c)(e)(j)；S4A PDF 140—141／A-9—A-10", "event_date": "2009-11-02 待批方案重建", "availability": "reconstructed", "statement": "交换比率用指定十日 A 股每日 VWAP 的平均值；在 79,777.34—124,652.09 美元区间内按 100 美元除以参考价计算，区间外固定交换比率。", "nature": "contract_term_reconstruction", "confidence": "high", "boundary": "十日窗口结束于生效前第二个完整交易日，不是交割瞬时价格；即使在区间内也不保证交割日或出售时市值为 100 美元，区间外连按参考价计算的价值也不固定。"},
+    {"evidence_id": "E06", "source_id": "bnsf-agreement-20091102", "locator": "§2.2(d) Cash Limit；S4A PDF 135—136／A-4—A-5", "event_date": "2009-11-02 待批方案重建", "availability": "reconstructed", "statement": "本次合并现金目标按专门 VWAP 等计量规则迭代，尽可能接近所定义现金加发行股票价值总额的 60%。", "nature": "contract_term_reconstruction", "confidence": "high", "value": 60, "unit": "percent", "scope": "§2.2(d) 定义的本次合并对价；不含买方旧持股成本和目标债务", "boundary": "股票按交割日前一个交易日 VWAP 计量，不能混成 E05 的十日平均窗口；含零碎股份、异议股等处理，不是每位股东固定获配 60／40。"},
+    {"evidence_id": "E07", "source_id": "bnsf-agreement-20091102", "locator": "§4.10、§§6—7、§8.1；S4A PDF 152、160—164", "event_date": "2009-11-02 待批义务重建", "availability": "reconstructed", "statement": "买方与合并子公司声明签署时及生效时有足够付款资源；合同有交割和终止条件，修改须协议各方书面同意。", "nature": "contract_term_reconstruction", "confidence": "high", "boundary": "待批条款依据最终签署文本重建；不是银行余额证明或全文法律意见，教学选择发生在批准前，不提供签后无条件退出权。"},
+    {"evidence_id": "E08", "source_id": "bnsf-q3-2009", "locator": "印刷 33，Executive Summary / Overview", "event_date": "2009-Q3", "availability": "public", "statement": "Q3 单位业务量同比下降 17%。", "nature": "reported_operating_result", "confidence": "high", "value": -17, "unit": "percent YoY", "scope": "BNSF 2009 Q3 对 2008 Q3", "boundary": "不是 GDP、收入或下一年预测。"},
+    {"evidence_id": "E09", "source_id": "bnsf-q3-2009", "locator": "印刷 33，Overview 货运收入段", "event_date": "2009-Q3", "availability": "public", "statement": "Q3 货运收入同比下降约 27%，燃油附加费收入同比少 725 百万美元。", "nature": "reported_operating_result", "confidence": "high", "value": 725000000, "unit": "USD", "scope": "同比少收的燃油附加费，非总收入", "boundary": "27% 为公司取整；收入变化不能全部归因运量或基础运价。"},
+    {"evidence_id": "E10", "source_id": "bnsf-q3-2009", "locator": "印刷 3，Consolidated Statements of Income", "event_date": "2009-Q3", "availability": "public", "statement": "Q3 净利润 488 百万美元，上年同季 695 百万美元。", "nature": "unaudited_financial_result", "confidence": "high", "value": 488000000, "unit": "USD", "scope": "单季净利润", "boundary": "不能直接年化成正常收益，仍盈利不保证后续复苏。"},
+    {"evidence_id": "E11", "source_id": "bnsf-q3-2009", "locator": "印刷 5，Consolidated Statements of Cash Flows", "event_date": "2009-01/2009-09", "availability": "public", "statement": "前九个月经营现金流 2,638 百万美元。", "nature": "unaudited_financial_result", "confidence": "high", "value": 2638000000, "unit": "USD", "scope": "九个月累计经营现金流", "boundary": "不是单季利润或全部可向股东分配的现金。"},
+    {"evidence_id": "E12", "source_id": "bnsf-q3-2009", "locator": "印刷 5，投资活动现金流", "event_date": "2009-01/2009-09", "availability": "public", "statement": "不含设备的资本支出为 1,669 百万美元，设备购置另列 615 百万美元，并有设备融资出售等项目。", "nature": "unaudited_financial_result", "confidence": "high", "boundary": "两项为分列口径，不能漏设备后称自由现金流，也未全部视为维护性支出。"},
+    {"evidence_id": "E13", "source_id": "bnsf-q3-2009", "locator": "印刷 4，负债表", "event_date": "2009-09-30", "availability": "public", "statement": "非流动长期债务 10,062 百万美元；一年内到期长期债务另列 323 百万美元。", "nature": "unaudited_balance_sheet", "confidence": "high", "boundary": "目标公司债务不是买方单次现金付款；不将两项重复计入交易价值。"},
+    {"evidence_id": "E14", "source_id": "brk-q2-2009-bnsf", "locator": "PDF 5／印刷 4，现金流表末 Insurance and Other", "event_date": "2009-06-30", "availability": "public", "statement": "保险及其他业务现金及等价物 21,439 百万美元。", "nature": "unaudited_balance", "confidence": "high", "value": 21439000000, "unit": "USD", "scope": "6 月末保险及其他业务余额，非集团合计", "boundary": "不是 11-02 可全部自由划转余额，不证明全现金方案可行。"},
+    {"evidence_id": "E15", "source_id": "brk-q2-2009-bnsf", "locator": "PDF 32／印刷 31，Financial Condition", "event_date": "2009-H1 财报中的管理层讨论", "availability": "public", "statement": "报表讨论其他重大资金投入及信贷市场长期受限的风险，也记录管理层认为流动性足以覆盖现有合同义务及或有需求。", "nature": "management_financial_discussion", "confidence": "high", "boundary": "核实的是报告中的管理层判断，不独立证明新增整购可安全支付；不是当日压力表，既不外推所有现金可支配，也不据旧基线断言资金不足。"},
+    {"evidence_id": "E16", "source_id": "up-q3-20091022", "locator": "前两页 Third Quarter Summary / Outlook，第四页前瞻警告", "event_date": "2009-Q3", "availability": "public", "statement": "Union Pacific revenue carloads 同比降 15%；管理层认为业务量似乎在低位趋稳。", "nature": "reported_result_and_outlook", "confidence": "high", "value": -15, "unit": "percent YoY", "scope": "Union Pacific 2009 Q3 运量口径", "boundary": "下降为实绩、趋稳为判断；不同线路不能替代 BNSF 数据。"},
+    {"evidence_id": "E17", "source_id": "bea-gdp-2009q3-advance", "locator": "正文首两段及季调折年率脚注", "event_date": "2009-Q3", "availability": "public", "statement": "实际 GDP 初值季调环比折年率 +3.5%，资料不完整且会修订。", "nature": "official_advance_estimate", "confidence": "high", "value": 3.5, "unit": "percent SAAR quarter-on-quarter", "scope": "2009-10-29 发布版本；美国 Q3 对 Q2", "boundary": "不是同比、全年或最新修订数；不推断 BNSF 盈利或 Buffett 的因果动机。"},
+    {"evidence_id": "E18", "source_id": "brk-bnsf-s4a-20091223", "locator": "PDF 51／印刷 42，Management Cases 末句", "event_date": "2009 谈判的信息范围", "availability": "retrospective", "statement": "四套 BNSF 内部预测未提供给 Berkshire，也未由 Rose 与 Buffett 讨论。", "nature": "disclosed_information_boundary", "confidence": "high", "boundary": "只证明该组预测未共享，不等于没有其他尽调；严禁用作买方事前预测卡。"},
+    {"evidence_id": "E19", "source_id": "brk-bnsf-s4a-20091223", "locator": "PDF 48—49／印刷 39—40，财务顾问意见", "event_date": "2009-11-02", "availability": "retrospective", "statement": "Goldman Sachs 和 Evercore 向 BNSF 董事会提供的意见，评价对价对收款股东（排除 Berkshire 及其关联方）是否在财务上公平。", "nature": "disclosed_adviser_opinion_scope", "confidence": "high", "boundary": "意见附假设和限制，不是买方公平性意见或全体卖方股东观点；只核意见范围，不独立复算估值或顾问激励。"},
+    {"evidence_id": "E20", "source_id": "brk-bnsf-s4a-20091223", "locator": "PDF 87／印刷 78，现金对价及资金来源段；融资续文 PDF 88／印刷 79", "event_date": "2009-12-23 版本", "availability": "retrospective", "statement": "预计现金对价约 15.8 十亿美元，约半用现有资金、半用借款。", "nature": "financing_estimate", "confidence": "high", "value": 15800000000, "unit": "USD", "scope": "按 11-11 股数等预计剩余收购现金", "boundary": "预计不是实际支付，也不是批准前已公开的到账保证。"},
+    {"evidence_id": "E21", "source_id": "brk-bnsf-announcement-20091103", "locator": "PDF 1，公告首段", "event_date": "2009-11-03", "availability": "retrospective", "statement": "公告收购剩余 77.4%；约 44 十亿美元交易价值包括全部股权（含旧持股）和约 10 十亿美元目标债务。", "nature": "announced_transaction_valuation", "confidence": "high", "value": 44000000000, "unit": "USD", "scope": "公告交易估值，非单次付款", "boundary": "不能当新增现金、历史总成本或可分配资产价值。"},
+    {"evidence_id": "E22", "source_id": "brk-bnsf-close-20100212", "locator": "PDF 1，完成、配售及现金总额段", "event_date": "2010-02-12", "availability": "retrospective", "statement": "完成公告称将支付现金约 15.87 十亿美元；选择股票者将获配的对价约 92.25% 为股票，其余为现金。", "nature": "reported_completion_and_proration", "confidence": "high", "value": 15870000000, "unit": "USD", "scope": "公司完成公告称将支付的本次合并现金对价约数", "boundary": "公告为 will pay / will receive，不是银行流水或全部款项当日到账证明；92.25% 不用于全交易分母，不计算长期收益率。"},
+    {"evidence_id": "E23", "source_id": "brk-letter-2009-bnsf", "locator": "PDF 16／印刷 17，BNSF 两段", "event_date": "2010-02-26 事后解释", "availability": "retrospective", "statement": "作者区分本次每股 100 美元对价中的 40% 换股，与含以前现金购股的整体成本约 30% 换股，并讨论部署 22 十亿美元现金。", "nature": "retrospective_cost_explanation", "confidence": "high", "boundary": "分母不同；220 亿美元含前期投入，不等于交割现金，也不以此还原逐笔成本流水。"},
+    {"evidence_id": "E24", "source_id": "brk-letter-2009-bnsf", "locator": "PDF 15—16／印刷 16—17，An Inconvenient Truth", "event_date": "2010-02-26 事后解释", "availability": "retrospective", "statement": "作者认为自身股价低于价值，但长期投入机会补偿换股代价；赞成理由还包括信任 Matt Rose 和预期未来再投资可获合理回报。他称最终决定接近，更多换股就不合理。", "nature": "participant_valuation_and_judgment", "confidence": "medium", "boundary": "核实的是作者这样解释，不是独立证明低估、唯一正确价格、管理能力、未来收益或完整私人模型。"}
+  ],
+  "claims": [
+    {"claim_id": "C1", "text": "应把批准前建议与后来签署、公告、交割分开。", "type": "fact_and_teaching_inference", "evidence_ids": ["E02", "E03", "E07", "E22"], "confidence": "high", "limitation": "没有准确钟点及完整董事会原始材料。"},
+    {"claim_id": "C2", "text": "支付方式也是价格问题；不同总值及换股比例不能混用。", "type": "fact_and_teaching_inference", "evidence_ids": ["E04", "E05", "E06", "E21", "E22", "E23", "E24"], "confidence": "high", "limitation": "方法可核，不独立证明两家公司内在价值。"},
+    {"claim_id": "C3", "text": "需求压力与仍盈利可同时成立，现金流须连同资本支出和义务看。", "type": "fact_and_teaching_inference", "evidence_ids": ["E08", "E09", "E10", "E11", "E12", "E13", "E14", "E15"], "confidence": "high", "limitation": "不将当季数年化为正常化价值。"},
+    {"claim_id": "C4", "text": "独立背景与他方意见有边界，不能填补买方未知。", "type": "teaching_inference", "evidence_ids": ["E16", "E17", "E18", "E19"], "confidence": "medium", "limitation": "没有证据建立 GDP 发布与交易决定的因果联系。"},
+    {"claim_id": "C5", "text": "可迁移的是比较承诺与资源的方法，不是复制大额买入或融资动作。", "type": "teaching_inference", "evidence_ids": ["E07", "E14", "E20", "E23", "E24"], "confidence": "medium", "limitation": "替代结构须另核融资和对方同意，不预设唯一正确答案。"}
+  ]
+}

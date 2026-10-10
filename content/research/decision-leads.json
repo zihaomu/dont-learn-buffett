@@ -1,0 +1,441 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-10-09",
+  "entries": [
+    {"id": "1977-capital-cities-noncontrol", "kind": "topic", "chain_id": "capital-cities", "split_reason": "非控股权益购买与控制权的用途形成明确取舍，区别于 WPC 的买价和波动题；1985 以后交易不倒灌此节点。需补独立估值和事前财务后才能成篇。"},
+    {"id": "1977-cypress-independent-operations", "kind": "topic", "chain_id": "cypress-integration", "split_reason": "新收购后的不合并安排，与 National Indemnity 既有 California 团队整改不是同一动作；1978—1980 表现作为后续检验，不另计三题。"},
+    {"id": "1978-drc-merger", "kind": "topic", "chain_id": "berkshire-ownership-structure", "split_reason": "1978-12-30 的 DRC 合并是独立交易，不能与早先拟议、1975 终止或 1983 Blue Chip 合并混同；比较报表重述不把行动提前到 1977。"},
+    {"id": "1979-surety-reinsurance-entry", "kind": "topic", "chain_id": "surety-reinsurance", "split_reason": "明确的 1979 年末新领域进入与客户筛选问题，区别于既有业务缩量；1969 保证业务失败不自动证明同产品或直接纠错因果。"},
+    {"id": "1980-geico-additional-investment", "kind": "topic", "chain_id": "geico", "split_reason": "信件明确记载当年追加投入，不只依据持股比例推断；危机后追加的价格、权利与经理依赖不同于 1976 救助、1983 交售或 1995 控股。尚缺独立截点和事前信息包。"},
+    {"id": "1980-iowa-underwriting-exit", "kind": "topic", "chain_id": "homestate-insurance", "split_reason": "单点停写、公司合并与保留其他 homestate 单位形成模式检验问题；与 Home & Auto 的 Miami 扩张、存量责任相关但不同主体及经营模式，原监管记录仍待补。"},
+    {"id": "1980-rockford-bank-disposition", "kind": "topic", "chain_id": "rockford-bank", "split_reason": "1980 有处置方案演变及实际换股完成；重点是监管期限下的退出方式与股东选择，不是因业务差而卖出。早先分拆计划、申请受理及完成不重复计数。"},
+    {"id": "1980-advance-notes-financing", "kind": "merged", "chain_id": "berkshire-parent-financing", "merge_into": "1973-berkshire-long-term-financing", "split_reason": "1980 是另一笔可定位发行，但当前教学问题与提前锁定长期资金重叠。", "reason": "先作为 1973 融资题的跨年对照；并入的是研究问题，不表示两个年度是同一合同。取得原契约与同期替代报价、证明新取舍后再裁定是否拆分。"},
+    {
+      "id": "1974-home-auto-exit-repair",
+      "kind": "topic",
+      "chain_id": "home-auto",
+      "split_reason": "区别于 1971 收购与复制扩张：已出现实际撤出、保单尾部义务和新的纠错责任。1975—1980 换经理、合同及业务结构调整先并为后续检验，不按年计新题；独立事前信息包仍待补。"
+    },
+    {
+      "id": "1975-waumbec-acquisition",
+      "kind": "topic",
+      "chain_id": "berkshire-textile",
+      "split_reason": "检验 1975 年收购时继续配置资源的依据，与 1985 关闭剩余纺织业务不同；1976 整合问题、1979 自我修正和 1980 Waumbec 停产作为后续反证，不各计新篇。"
+    },
+    {
+      "id": "1976-kw-products-acquisition",
+      "kind": "topic",
+      "chain_id": "kw-products",
+      "split_reason": "独立资产收购，检验经营价值与集团附加条件是否被混同；行动发生在 1976-01-06，不能按披露所载年报归入 1975。原协议缺失，仍只是定位候选。"
+    },
+    {
+      "id": "1976-kaiser-distribution-investment",
+      "kind": "topic",
+      "chain_id": "kaiser-distribution",
+      "split_reason": "新的发行人和资产分配安排，投资者承受证券分配、剩余义务与时间风险；与 Texas National 可对照但不是同一交易。预计次年分配不计成第二个已执行节点。"
+    },
+    {
+      "id": "1970-tax-exempt-bond-selection",
+      "kind": "topic",
+      "chain_id": "partnership-exit",
+      "split_reason": "区别于 1969 是否结束代客管理；新问题是收款合伙人的期限、现金需求与合同选择。只确认购债协助政策，不把计划当成交。"
+    },
+    {
+      "id": "1971-home-auto-acquisition",
+      "kind": "topic",
+      "chain_id": "home-auto",
+      "split_reason": "收购、补资本、初期区域扩张及信息系统问题先合为一条经营复制链；1974 实际撤出另定位为退出责任题，后续换经理与合同调整仍不按年拆篇。两个候选均须另补事前信息包。"
+    },
+    {
+      "id": "1972-insurance-underwriting-discipline",
+      "kind": "topic",
+      "chain_id": "national-indemnity-underwriting",
+      "split_reason": "1972—1980 缩量、提价、合同变化、业务回升与对经理的组织承诺合为连续承保取舍，不按年重复计数；与 1967 控股收购、特定公司或市场退出不同。"
+    },
+    {
+      "id": "1973-berkshire-long-term-financing",
+      "kind": "topic",
+      "chain_id": "berkshire-parent-financing",
+      "split_reason": "1972 年报记载的是 1973 期后融资，不能挂 1972；与 1967 DRC 不同主体和契约。1980 是另一笔发行，当前先作相同提前备资问题的对照，不增加同质候选。"
+    },
+    {
+      "id": "1973-washington-post",
+      "kind": "case",
+      "chain_id": "1973-washington-post",
+      "split_reason": "既有完整练习；独立截点与相关年份由案例原始字段读取，不重复维护。"
+    },
+    {
+      "id": "1985-textile-exit",
+      "kind": "case",
+      "chain_id": "berkshire-textile",
+      "split_reason": "既有完整练习；独立截点与相关年份由案例原始字段读取，不重复维护。"
+    },
+    {
+      "id": "2008-goldman-capital",
+      "kind": "case",
+      "chain_id": "2008-goldman-capital",
+      "split_reason": "既有完整练习；独立截点与相关年份由案例原始字段读取，不重复维护。"
+    },
+    {
+      "id": "2014-tesco-reassessment",
+      "kind": "case",
+      "chain_id": "tesco",
+      "split_reason": "既有完整练习；独立截点与相关年份由案例原始字段读取，不重复维护。"
+    },
+    {
+      "id": "1958-commonwealth-exit",
+      "kind": "topic",
+      "chain_id": "1958-commonwealth-exit",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。"
+    },
+    {
+      "id": "1960-sanborn-separation",
+      "kind": "topic",
+      "chain_id": "1960-sanborn-separation",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。"
+    },
+    {
+      "id": "1961-partnership-merger-terms",
+      "kind": "topic",
+      "chain_id": "partnership",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。"
+    },
+    {
+      "id": "1983-nfm-control",
+      "kind": "topic",
+      "chain_id": "1983-nfm-control",
+      "split_reason": "2026-10-09 独立性审查：保留独立研究；收购与留任管理先合为同一控制权／授权选择，不拆两篇。缺原协议、卖方及独立经营资料；角色和承诺日未定，不批准互动写作。见 doc/research-multi-decision-1983-1989.md。"
+    },
+    {
+      "id": "1983-blue-chip-merger",
+      "kind": "topic",
+      "chain_id": "1983-blue-chip-merger",
+      "split_reason": "2026-10-09 独立性审查：保留关联交易公平的独立研究，暂缓互动；须先固定一方股东／董事角色，补代理材料、换股依据和实际权利，不由集团收益或投票支持推定本方公平。见 doc/research-multi-decision-1983-1989.md。"
+    },
+    {
+      "id": "1983-geico-proportional-tender",
+      "kind": "topic",
+      "chain_id": "geico",
+      "split_reason": "2026-10-09 独立性审查：保留公司股东参与要约的独立研究，区别于危机投资和控制权收购；先核资格、价格、权益变化与当期公司条件，不能给个人投资者假设相同权利。见 doc/research-multi-decision-1983-1989.md；未批准写作。"
+    },
+    {
+      "id": "1989-gillette-preferred",
+      "kind": "topic",
+      "chain_id": "negotiated-preferred",
+      "split_reason": "2026-10-09 独立性审查：先作与 USAir 的证券选择／机会成本对照，不承诺独立成篇；保留候选，不把两笔交易合成一笔。取得同期估值、普通股替代可得性及独立条款后再裁定教学增量。见 doc/research-multi-decision-1983-1989.md。"
+    },
+    {
+      "id": "1989-champion-preferred",
+      "kind": "topic",
+      "chain_id": "negotiated-preferred",
+      "split_reason": "2026-10-09 独立性审查：先作与 USAir 的周期／支付能力对照，不承诺独立成篇；原候选保留。须补纸业同期压力和原条款，只有行业名不同不算教学增量；未批准互动写作。见 doc/research-multi-decision-1983-1989.md。"
+    },
+    {
+      "id": "1989-berkshire-zero-coupon",
+      "kind": "topic",
+      "chain_id": "1989-berkshire-zero-coupon",
+      "split_reason": "2026-10-09 独立性审查：保留发行人融资的独立研究，与三笔优先股投资者视角分开；回售、赎回、稀释和现金利息分别检验，不推定发债专用于某笔投资。缺原发行文件和融资备选，未批准写作。见 doc/research-multi-decision-1983-1989.md。"
+    },
+    {
+      "id": "1969-partnership-wind-down",
+      "kind": "case",
+      "chain_id": "partnership",
+      "split_reason": "以 1969-05-29 管理人提出下一阶段方案为独立截点；后续分配与先前目标调整是同案前后检验，不拆成多篇。"
+    },
+    {
+      "id": "1972-sees-purchase",
+      "kind": "topic",
+      "chain_id": "1972-sees-purchase",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。"
+    },
+    {
+      "id": "1976-geico-rescue",
+      "kind": "topic",
+      "chain_id": "geico",
+      "split_reason": "分别研究危机投资、回购要约或控制权收购，权利与问题不同；完整案例仍须独立补证。"
+    },
+    {
+      "id": "1988-coca-cola-purchase",
+      "kind": "topic",
+      "chain_id": "1988-coca-cola-purchase",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。"
+    },
+    {
+      "id": "1989-usair-preferred",
+      "kind": "topic",
+      "chain_id": "negotiated-preferred",
+      "split_reason": "2026-10-09 独立性审查见 doc/research-multi-decision-1983-1989.md；作为三笔优先股比较主案。首次可行性包 doc/research-1989-usair.md 已补发行人 1988 年报节选、合同附件路径及同期背景；仍缺原合同、最新财务与承诺时信息边界，暂缓承诺前互动写作。后续停息、失败出售尝试及恢复支付不另计新篇，下一深度题为 BNSF。"
+    },
+    {
+      "id": "1991-salomon-intervention",
+      "kind": "case",
+      "chain_id": "1991-salomon-intervention",
+      "split_reason": "已形成接任提议的教学重建练习；接任意向、正式任职、限制调整分阶段复盘。1987 投资与 1992 和解、交接只是关联，不拆多篇；薪酬及缩表仍待原件补证。"
+    },
+    {
+      "id": "1993-dexter-stock-payment",
+      "kind": "topic",
+      "chain_id": "1993-dexter-stock-payment",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。"
+    },
+    {
+      "id": "1995-geico-full-control",
+      "kind": "topic",
+      "chain_id": "geico",
+      "split_reason": "分别研究危机投资、回购要约或控制权收购，权利与问题不同；完整案例仍须独立补证。"
+    },
+    {
+      "id": "2002-genre-derivatives-runoff",
+      "kind": "topic",
+      "chain_id": "2002-genre-derivatives-runoff",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。"
+    },
+    {
+      "id": "2008-conocophillips-cycle",
+      "kind": "topic",
+      "chain_id": "2008-conocophillips-cycle",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。"
+    },
+    {
+      "id": "2009-bnsf-cash-and-stock",
+      "kind": "topic",
+      "chain_id": "2009-bnsf-cash-and-stock",
+      "split_reason": "2026-10-09 可行性裁定通过，正文与互动草稿 v2 已写入 content/cases/2009-bnsf-cash-and-stock/，状态 draft。2009-11-02 董事会批准前教学重建与同期公众资料分层，排除未共享预测；2010 交割只作后续，不另计案例。作者逐卡自审已交问题清单与修订，仍为候选；独立审阅与试读待完成，不生成审核回执。"
+    },
+    {
+      "id": "2016-pcc-normalized-earnings",
+      "kind": "topic",
+      "chain_id": "2016-pcc-normalized-earnings",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。"
+    },
+    {
+      "id": "2016-apple-position-evolution",
+      "kind": "topic",
+      "chain_id": "2016-apple-position-evolution",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。"
+    },
+    {
+      "id": "2020-berkshire-buybacks",
+      "kind": "topic",
+      "chain_id": "2020-berkshire-buybacks",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。"
+    },
+    {
+      "id": "1957-general-workout-allocation",
+      "kind": "unresolved",
+      "chain_id": "partnership-allocation",
+      "split_reason": "暂未确定可以独立还原的单一决策时点，不拆成年度完成案例。",
+      "title": "市场下跌后调整一般低估证券与特殊情境配置",
+      "years": [
+        1957
+      ],
+      "record": "1957 文件回顾两类配置比例变化，但没有列明全部标的、交易时点与现金流。",
+      "actor": "Buffett 管理的早期合伙企业；各账户动作待核",
+      "decision_period": "1957 年回顾，具体调整日期未知",
+      "date_precision": "year",
+      "gaps": "缺当时逐项机会集、买卖与申赎归因；比例变化不自动等于一次主动交易。",
+      "reason": "有配置叙述，但尚不能建立独立事前信息包；留作内部线索，不进入候选卡或完整案例数。",
+      "sources": [
+        {
+          "local_path": "raw_data/primary/warren_buffett_letters/1957.pdf",
+          "locator": "PDF 1，Our Activities in 1957；PDF 2，Interpretation of results"
+        }
+      ]
+    },
+    {
+      "id": "1961-dempster-control",
+      "kind": "topic",
+      "chain_id": "dempster",
+      "split_reason": "新动作是从被动持仓取得控制；与后来的经理更换和资产出售所需权利、备选路径不同。"
+    },
+    {
+      "id": "1962-dempster-management-change",
+      "kind": "topic",
+      "chain_id": "dempster",
+      "split_reason": "取得控制后的新治理行动；检验原团队失效后任命新经理的条件，不用后来整改结果代替事前依据。"
+    },
+    {
+      "id": "1963-dempster-operating-sale",
+      "kind": "topic",
+      "chain_id": "dempster",
+      "split_reason": "经营改善后的出售与组织形式取舍；不是简单重复当初买入，保留证券资产与经营资产主体须分清。"
+    },
+    {
+      "id": "1962-texas-national-workout",
+      "kind": "topic",
+      "chain_id": "texas-national",
+      "split_reason": "独立标的与交易时间风险；三种证券及分次支付合为同一候选，不拆为三个案例。"
+    },
+    {
+      "id": "1962-partnership-workout-borrowing",
+      "kind": "unresolved",
+      "chain_id": "partnership-financing",
+      "split_reason": "确有年度借款描述，但具体融资节点与投资组合对应关系未厘清，暂不成篇。",
+      "title": "为特殊情境投资使用借款，借款期限是否匹配？",
+      "years": [
+        1962
+      ],
+      "record": "1963-01-18 信记载上一年向银行与经纪商支付利息，并称贷款用于对应 workout 组合；同页还提及未具名交易的卖空。",
+      "actor": "Buffett Partnership, Ltd.；各笔授权与交易责任待核",
+      "decision_period": "1962 年，逐笔日期未核",
+      "date_precision": "year",
+      "gaps": "缺借款合同、期限、抵押要求及对应标的；不能把组合融资自动分摊到 Texas National 或认定卖空对应它。",
+      "reason": "融资确有行动记录，但不能由年度利息反推出某笔交易的杠杆和风险；留内部检索。",
+      "sources": [
+        {
+          "title": "1963-01-18 合伙人信",
+          "local_path": "raw_data/primary/warren_buffett_letters/1962.pdf",
+          "page": 5,
+          "locator": "PDF 5／汇编 36；work-outs、借款及卖空段"
+        }
+      ]
+    },
+    {
+      "id": "1963-1964-unnamed-control-accumulation",
+      "kind": "unresolved",
+      "chain_id": "partnership-unidentified",
+      "split_reason": "未具名的三家持仓作为一条待辨识线索，不能先拆成三项或猜成知名企业。",
+      "title": "持续买入直至可能取得控制的未具名持仓",
+      "years": [
+        1963,
+        1964,
+        1965
+      ],
+      "record": "1964-07-08 信称 BPL 是三家一般低估持仓的最大单一股东，分别已买入约一年至一年半，并继续买入；未披露公司名。 1965 年 1 月信称仍扩大三项持仓；1966 年 1 月信回顾其中年末最大一项已在 1965 年响应要约出售，但仍匿名。",
+      "actor": "Buffett Partnership, Ltd.；具体执行人未核",
+      "decision_period": "约 1963 年起至 1964 年上半年，起点为信中相对时间",
+      "date_precision": "range",
+      "gaps": "缺标的身份、实际交易及是否后来取得控制的证据；不能直接认作 Berkshire 或其他已知投资。 后续 Berkshire 控股已另有具名候选；尚不能将原三项逐一对应或把另一个匿名要约退出算成具名新题。",
+      "reason": "匿名行动仍需后续信与外部记录交叉识别，暂不进入公开候选卡。",
+      "sources": [
+        {
+          "title": "1964-07-08 半年合伙人信",
+          "local_path": "raw_data/primary/warren_buffett_letters/1963.pdf",
+          "page": 14,
+          "locator": "PDF 14／汇编 64；Buying activities 段，日期及提前起草说明在 PDF 13"
+        },
+        {
+          "title": "1965-01-18 与 1966-01-20 后续信",
+          "local_path": "raw_data/primary/warren_buffett_letters/1964.pdf",
+          "page": 7,
+          "locator": "PDF 7／汇编 73，三项继续积累；匿名出售另见 1965.pdf PDF 5／汇编 89"
+        },
+        {
+          "title": "1966-01-20 合伙人信",
+          "local_path": "raw_data/primary/warren_buffett_letters/1965.pdf",
+          "page": 5,
+          "locator": "PDF 5／汇编 89：原三项中最大持仓在 1965 年响应要约出售，仍未具名"
+        }
+      ]
+    },
+    {
+      "id": "1965-berkshire-control",
+      "kind": "topic",
+      "chain_id": "berkshire-textile",
+      "split_reason": "取得控制权与 1985 年关停的权利、时点和选项不同；买入、拒绝回购与接管先作一条形成链，不拆成多个成稿。"
+    },
+    {
+      "id": "1965-concentration-ground-rule",
+      "kind": "topic",
+      "chain_id": "partnership",
+      "split_reason": "新增集中规则是明确的风险授权变化，区别于 1961 合并及流动性安排；不是根据后来仓位反推的新决策。"
+    },
+    {
+      "id": "1966-partnership-new-partner-limit",
+      "kind": "topic",
+      "chain_id": "partnership",
+      "split_reason": "1966 限制纳新但继续投资、允许既有追加，与 1969 收尾的角色承诺及可行选择不同。"
+    },
+    {
+      "id": "1966-hochschild-kohn-purchase",
+      "kind": "topic",
+      "chain_id": "diversified-retailing",
+      "split_reason": "共同平台收购整家零售企业与既有纺织或证券投资的经营、治理和资金结构不同；1967 后续融资现另有独立候选，区分买哪项业务与怎样置换两项收购后的借款，均不计成稿。"
+    },
+    {
+      "id": "1967-national-indemnity-purchase",
+      "kind": "topic",
+      "chain_id": "berkshire-insurance",
+      "split_reason": "从旧 1967 保险事件补证为候选，不是第二笔同名交易；纺织公司进入承保业务的能力与资本边界，区别于 1965 接管纺织、1976 GEICO 危机投资及后来全资控股。"
+    },
+    {
+      "id": "1967-drc-debenture-refinancing",
+      "kind": "topic",
+      "chain_id": "diversified-retailing",
+      "split_reason": "1966 HK 收购后的融资不是同一买入动作的另一标题：DRC 为两项收购置换临时借款，涉及新债权人、条款与持续义务；原合同未齐，只建立独立候选，不算完成练习。"
+    },
+    {
+      "id": "1965-1966-unnamed-tender-exit",
+      "title": "积累未完成便遇到要约，选择提前退出的匿名投资",
+      "years": [
+        1965,
+        1966
+      ],
+      "record": "1967 年 1 月信回顾 1965 年中开始买入，1966 年 2 月因另一方要约而决定出售；公司未具名。",
+      "actor": "Buffett Partnership, Ltd.；信中由 Buffett 解释出售选择",
+      "decision_period": "1965 年中买入至 1966 年 2 月出售",
+      "sources": [
+        {
+          "title": "1967-01-25 合伙人信",
+          "local_path": "raw_data/primary/warren_buffett_letters/1966.pdf",
+          "page": 5,
+          "locator": "PDF 5—6／汇编 104—105，Generals—Private Owner；两年利润口径分开"
+        }
+      ],
+      "gaps": "缺标的身份、要约文件、交易价格及其他可行方案；不能猜名，也不能用已实现收益证明提前退出最优。",
+      "kind": "unresolved",
+      "chain_id": "partnership-unidentified",
+      "split_reason": "匿名行动与已有具名候选未建立可靠对应，单独保留检索记录而不公开为案例。",
+      "date_precision": "range",
+      "reason": "待原始交易与身份补证；不进入公开候选卡或完成案例数量。"
+    },
+    {
+      "id": "1965-unnamed-relative-value-loss",
+      "title": "好年份中一次最差单项经历，标的与过程仍未明",
+      "years": [
+        1965
+      ],
+      "record": "1966 年 1 月信在相对低估类别中承认，1965 年有 BPL 历史上最差的单项投资经历；未披露公司或证券结构。",
+      "actor": "Buffett Partnership, Ltd.；具体交易执行人未核",
+      "decision_period": "1965 年；确切时点与动作待辨识",
+      "sources": [
+        {
+          "title": "1966-01-20 合伙人信",
+          "local_path": "raw_data/primary/warren_buffett_letters/1965.pdf",
+          "page": 6,
+          "locator": "PDF 6 末段／汇编 90；不是 Berkshire 段落的亏损结论"
+        }
+      ],
+      "gaps": "缺买入／退出、损失额、证券结构和失败机制；不能把类别内这次失败归到邻近段落提到的 Berkshire。",
+      "kind": "unresolved",
+      "chain_id": "partnership-unidentified",
+      "split_reason": "匿名行动与已有具名候选未建立可靠对应，单独保留检索记录而不公开为案例。",
+      "date_precision": "range",
+      "reason": "待原始交易与身份补证；不进入公开候选卡或完成案例数量。"
+    },
+    {
+      "id": "1966-unnamed-accumulation-interrupted",
+      "title": "买入尚未完成，价格已失去相对吸引力的匿名持仓",
+      "years": [
+        1966
+      ],
+      "record": "1967 年 1 月信称 1966 年晚春开始购买一项相对低估证券，积累到约 160 万美元时外部条件推高价格；未具名，也未明确说已全部出售。",
+      "actor": "Buffett Partnership, Ltd.；具体执行人未核",
+      "decision_period": "1966 年晚春起；停止积累的精确日期未知",
+      "sources": [
+        {
+          "title": "1967-01-25 合伙人信",
+          "local_path": "raw_data/primary/warren_buffett_letters/1966.pdf",
+          "page": 7,
+          "locator": "PDF 7／汇编 106，Generals—Relatively Undervalued 末段"
+        }
+      ],
+      "gaps": "缺证券身份、价格、外部事件与后续处置；不能把整体 gain 当作已实现现金，不能据传记联想直接命名。",
+      "kind": "unresolved",
+      "chain_id": "partnership-unidentified",
+      "split_reason": "匿名行动与已有具名候选未建立可靠对应，单独保留检索记录而不公开为案例。",
+      "date_precision": "range",
+      "reason": "待原始交易与身份补证；不进入公开候选卡或完成案例数量。"
+    }
+  ]
+}
