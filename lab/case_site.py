@@ -122,16 +122,22 @@ def reading_page(discovery: dict) -> str:
 <div class="reading prose">{MD.render(article)}<p><a href="../cases/1973-washington-post-review.html">继续阅读 Washington Post 完整复盘（含结果）</a></p><p><a href="../cases/2014-tesco-reassessment.html">进入 Tesco 完整决策练习</a> · <a href="../research.html#2013-tesco-delayed-exit">查看 Tesco 的研究边界</a> · <a href="../research.html">返回决策地图</a></p></div>''', "../")
 
 
+def source_copy_links(source: dict, prefix: str = "") -> str:
+    links = []
+    if source.get("local_path"):
+        links.append(f'<a href="{prefix}data/primary/{E(Path(source["local_path"]).name)}">仓库 PDF 副本</a>')
+    if source.get("alternative_url"):
+        links.append(f'<a href="{E(source["alternative_url"])}">备用原件入口</a>')
+    return ' · '.join(links)
+
+
 def evidence_html(case: dict, sources: dict, prefix: str) -> str:
     chunks = []
     labels = {"public": "截点前公开", "reconstructed": "教学重建依据", "retrospective": "复盘资料"}
     for item in case["evidence"]:
         source = sources[item["source_id"]]
-        local = ""
-        if source.get("local_path"):
-            local = f' · <a href="{prefix}data/primary/{E(Path(source["local_path"]).name)}">仓库 PDF 副本</a>'
-        if source.get("alternative_url"):
-            local += f' · <a href="{E(source["alternative_url"])}">备用原件入口</a>'
+        copies = source_copy_links(source, prefix)
+        local = f' · {copies}' if copies else ''
         chunks.append(f'''<details id="evidence-{E(item['evidence_id'])}"><summary><span class="id">{E(item['evidence_id'])}</span>{E(item['statement'])}</summary>
 <p>{E(labels[item['availability']])} · {E(item['nature'])} · 置信度 {E(item['confidence'])}</p>
 <p><a href="{E(source['url'])}">{E(source['title'])}</a>{local}<br>{E(item['locator'])}</p>
@@ -260,6 +266,7 @@ def sources_page(cases: list[dict], sources: dict, inventory: list[dict]) -> str
         completeness_notice += f'<aside class="notice"><h2>已知转录差异与漏句</h2><p>署名和末页齐全也不保证正文没有遗漏。以下副本保留原字节，年份页提供对照原页：</p><ul>{issue_items}</ul></aside>'
     items = "".join(f'''<article id="source-{E(s['source_id'])}"><span class="meta">{E(s['type'])} · {E(s['author'])}</span>
 <h3><a href="{E(s['url'])}">{E(s['title'])}</a></h3><p>文档日期：{E(s.get('document_date') or '未确认')} · 公开日期：{E(s.get('public_at') or '未确认')} · 获取：{E(s['accessed_at'])}</p>
+{f'<p>{source_copy_links(s)}</p>' if source_copy_links(s) else ''}
 <p>{E(s['read_scope'])}</p><p class="meta">{E(s['limitations'])}</p></article>''' for sid, s in sources.items() if sid in used)
     return shell("资料与证据", f'''<div class="reading"><p class="eyebrow">Sources & evidence</p><h1>每个判断，都应当能追到出处。</h1>
 <p>股东信是研究的起点。公司公告用于核对交易，政策文件说明当时规则，同期报道帮助检视不同解释。不同网站转载同一公告，只算一条来源链。</p>

@@ -1,0 +1,36 @@
+{
+  "accessed_at": "2026-12-14",
+  "scope": "Goldman 首篇案例受限来源的官方 PDF 备份；保留下载字节。仅核对所引段落，不宣称全页审阅、完整法律审查或两个独立来源。",
+  "files": [
+    {
+      "source_id": "gs-2008-q3",
+      "path": "raw_data/primary/goldman-context/gs-q3-20080916.pdf",
+      "url": "https://www.goldmansachs.com/pressroom/press-releases/archived/2008/pdfs/2008-q3-earnings.pdf",
+      "discovery_url": "https://www.goldmansachs.com/pressroom/press-releases/2008/2008-09-16-q3-earnings",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000095012308011074/y71185exv99w1.htm",
+      "http_status": 200,
+      "bytes": 913501,
+      "pages": 12,
+      "sha256": "3241acc8c22a899e2e848ae3cb43abfc85ca331150368021bf225b1379a6226a",
+      "visual_review_pages": [1, 4, 5, 11],
+      "comparison_scope": "E01：公告首段；E02：流动性指标、前瞻性说明及脚注 8。对照 SEC 同次公告的对应段落，金额、期间和定义相符。未比对所有附表。"
+    },
+    {
+      "source_id": "gs-series-g",
+      "path": "raw_data/primary/goldman-context/gs-8k-20081002.pdf",
+      "url": "https://www.goldmansachs.com/investor-relations/financials/8k/docs/pdf-attachments/10-2-8-k.pdf",
+      "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000095012308011959/y71604exv3w1.htm",
+      "http_status": 200,
+      "bytes": 105938,
+      "pages": 18,
+      "sha256": "6cca14ad08118777048269c06ac7ce35a4b75a40e8883efd060bdd29717758c9",
+      "visual_review_pages": [6, 7, 8, 9, 11, 12, 13],
+      "comparison_scope": "PDF 第 6 页标有同一 SEC 附件文件名 y71604exv3w1.htm；E07、E08、E10 对应 §§6(a)—(b)、4(a)、5(a)—(b)、3(g)，与 SEC 所引条款互校。PDF 第 7 页起为附件；未做全文件逐字认证。"
+    }
+  ],
+  "remaining_gaps": [
+    "三份 SEC HTML 普通完整下载均返回 403；网页检索工具仍可读取所引段落，不能据 403 认定永久失效。",
+    "证券购买协议 gs-purchase-agreement 尚无已核对且可随站提供的完整副本。Justia 正文开头经网页工具可读，但普通下载为 403；不列为稳定备用原件。",
+    "Luxembourg Stock Exchange 的当季 10-Q 入口仅定位到合同附件目录，不拿目录当合同全文。"
+  ]
+}

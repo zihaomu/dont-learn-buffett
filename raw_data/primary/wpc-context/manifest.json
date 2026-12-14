@@ -1,0 +1,41 @@
+{
+  "accessed_at": "2026-12-14",
+  "scope": "WPC 既有案例的两份原文保存副本，保留完整下载字节；实际核读限下列页面，未将档案镜像计作新的独立来源。",
+  "files": [
+    {
+      "source_id": "broadcasting-19730108",
+      "path": "raw_data/primary/wpc-context/broadcasting-19730108.pdf",
+      "url": "https://archive.org/download/1973-01-08-bc/1973-01-08-BC.pdf",
+      "resolved_url": "https://dn710703.ca.archive.org/0/items/1973-01-08-bc/1973-01-08-BC.pdf",
+      "metadata_url": "https://archive.org/metadata/1973-01-08-bc",
+      "original_entry_url": "https://www.worldradiohistory.com/Archive-All-BC/Broadcasting-Magazine/BC-1973/1973-01-08-BC.pdf",
+      "http_status": 200,
+      "bytes": 3084250,
+      "pages": 60,
+      "sha256": "7e87ab24203d6422d19ab442177c9178b5ef0d2087d230adf8c2f2f61d98e495",
+      "archive_md5": "8e94c39f9d8a4ac4a274fd2a2bc83691",
+      "archive_md5_matches_download": true,
+      "archive_public_date": "2025-01-14",
+      "document_date": "1973-01-08",
+      "visually_checked_pdf_pages": [1, 5, 9, 16, 17, 18],
+      "read_scope": "封面、目录、页 9 Fogbound、页 16—17 主报道和 Renewal outlook 侧栏；页 17—18 为另篇行业背景。用于案例的是页 9、16。",
+      "provenance_limit": "Internet Archive 社区上传，不是出版方认证；出版方按刊物版权栏记为 Broadcasting Publications Inc.，不采用上传元数据中的现代出版者名称。档案描述指向 WRH，可能同源；WRH 仍 403，未核两份文件字节同一性。档案上传日不是历史公开日。"
+    },
+    {
+      "source_id": "wpc-ar-1972",
+      "path": "raw_data/primary/wpc-context/wpc-1972-annual-report.pdf",
+      "url": "https://assets.empirefinancialresearch.com/uploads/2020/02/The-Washington-Post-Company-1972-Annual-Report.pdf",
+      "official_archive_url": "https://ghco.gcs-web.com/static-files/14c26c12-4d86-4d2d-a5d8-5a9274bc52ed",
+      "http_status": 200,
+      "bytes": 6254419,
+      "pages": 26,
+      "sha256": "673e70c73139e5382cab92569562ef0280decda2fa36740f0b3bedafc14ccc82",
+      "document_date": "1973-03-17",
+      "public_at": null,
+      "visually_checked_pdf_pages": [3, 6, 14, 17, 18, 22],
+      "read_scope": "本次重核净利润、广播部门经营利润及占比、投票权、牌照表述、管理层信与会计师报告日期；此前核读范围另见案例底稿。",
+      "version_comparison": "与此前实际核读缓存 .cache/research/wp-1972.pdf 的 SHA-256 及全部字节一致；不是与官方版本的比对。",
+      "provenance_limit": "第三方保存的 26 页图像扫描。官方档案下载仍 403，未取得官方版本比较；管理层信落款不等于首次公开日，财务卡仍标为教学重建。"
+    }
+  ]
+}

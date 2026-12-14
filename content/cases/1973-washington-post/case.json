@@ -7,7 +7,7 @@
   "years": [1972, 1973, 1974, 1985], "primary_year": 1973,
   "tags": ["估值依据", "政策不确定性", "少数股东"], "reading_minutes": 16,
   "status": "reviewed",
-  "review": {"date": "2026-10-07", "reviewer": "Codex", "method": "核对原信回顾、1972 年报扫描、同期国会转载与行业栏目、后来董事公告；明确区分原始数字与估值判断", "independent_human_review": false, "scope": "所列事实、资料时序与教学取舍，不声称复现完整交易尽调或分部估值", "content_sha256": "d1afad0988e7a351061c8c265fc6e1cef51ba2b1cb4e5a429f9d2ef0a9cc5fbe"},
+  "review": {"date": "2026-12-14", "reviewer": "Codex", "method": "沿用 2026-10-07 核对基线；本次重读年报所引页面与 Broadcasting 第 9、16—18 页并目检，核对新增双方陈述与保存副本", "independent_human_review": false, "scope": "本次增量覆盖 E02—E04、E06、E07、E14、E15，I6、C2、对应正文和两条来源记录；其他证据沿用此前范围，不声称全案重新尽调、独立人工审阅或复现分部估值", "content_sha256": "941a7780c877f2818d00bf88dae5ef6284a234f9741f16a5088907b690862c72"},
   "decision_cutoff": "1973-06-30", "cutoff_label": "1973 年中 · 信息包以 6 月 30 日为教学上界",
   "role": "考察公开交易 B 类普通股、没有公司控制权的投资者",
   "decision_actor": "Berkshire Hathaway；Buffett 在后来股东信中回顾这笔投资",
@@ -23,6 +23,7 @@
     {"id": "I1", "kind": "reconstruction", "title": "先把报价与利润放在同一张纸上", "text": "情境采用整体股票市值约 1 亿美元的报价约数。公司 1972 年净利润为 973.2 万美元。前者不是企业价值 EV，后者不是自由现金流；二者的简单比值不能直接回答值多少钱。", "evidence_ids": ["E01", "E02"]},
     {"id": "I2", "kind": "reconstruction", "title": "被争议影响的，不是只有报纸声誉", "text": "1972 年广播部门经营利润为 592.4 万美元，占表列经营利润的 27%。这是整个广播部门，不能当作两家佛州电视台各自或合计的利润。", "evidence_ids": ["E03"]},
     {"id": "I3", "kind": "public", "title": "牌照争议在年初已经公开", "text": "1 月 11 日国会记录转载了电视牌照挑战的报道：有人担心政治报复，挑战者与白宫则否认政治指使。同期行业刊物还指出，当时拟议的续牌法案若获通过，可能保护现有持牌者。争议、否认与提案都不是最终裁决。", "evidence_ids": ["E05", "E06"]},
+    {"id": "I6", "kind": "public", "title": "挑战者和现有电视台各凭什么？", "text": "1 月 8 日行业报道记下另一组交锋：两名挑战者代表主张，本地所有权更能回应社区需要；现有电视台经理则称，各自表现达到或超过 FCC 曾考虑用于续牌的客观测试。这是双方主张，不是已查明的服务优劣，也不是 FCC 裁决。要判断风险，还需查双方举出的具体表现证据。", "evidence_ids": ["E14", "E15"]},
     {"id": "I4", "kind": "reconstruction", "title": "管理层的信心，需要与程序分开", "text": "年报称，程序待决时原牌照继续有效，并表示相信会获续牌。这说明当时并非已经停播；也不能证明未来风险为零。", "evidence_ids": ["E07"]},
     {"id": "I5", "kind": "reconstruction", "title": "买到经济权益，不等于买到控制权", "text": "年报列明：B 类股投票权有限，可选举 30% 的董事；A 类股选举其余董事。你不能仅凭买入 B 类股，就把整体资产出售价值当成随时可兑现的收入。", "evidence_ids": ["E04"]}
   ],
@@ -50,8 +51,8 @@
   },
   "limitations": [
     "缺少逐笔交易、真实报价日与完整分部估值；约 1 亿美元是事后回顾中的情境约数，不提供精确目标价。",
-    "1972 年报首次公开日未核实；使用已核页的第三方扫描件，未完成与官方受限下载的逐页比对。",
-    "独立行业材料实际核读到印刷页 9 栏目；后续下载与主报道访问受限，未用摘要填补。未完成截至 6 月的全部牌照与立法进展核查。",
+    "1972 年报首次公开日未核实；已保存第三方扫描件并核对引用页，未完成与官方受限下载的逐页比对。",
+    "Broadcasting 已保存社区档案扫描件，核读印刷页 9 栏目、16—17 主报道及 16—18 相关背景；未与访问受限的 World Radio History 文件比对字节。双方陈述不等于事实裁决，未完成截至 6 月的全部牌照与立法进展核查。",
     "没有完整 1973—1974 年经营表，Buffett 对价值增长的解释未被独立复算；不把后来的市值上涨当作检验通过。",
     "未重建整笔投资股息、赎回、税费和后续退出现金流，不计算 IRR，也不假定永久不变的持仓。",
     "原文核对不等于独立人工审阅，本案例尚待目标读者试读。"
@@ -69,11 +70,13 @@
     {"evidence_id": "E10", "source_id": "brk-letter-1985", "locator": "本地 PDF 第 19 页，Through 1973 and 1974 段", "event_date": "1974 年末", "availability": "retrospective", "statement": "信件记载持仓市值约 800 万美元，对比成本约 1,060 万美元，账面约亏 25%。", "nature": "participant_report", "confidence": "high", "unit": "USD", "value": 8000000, "scope": "1974 年末持仓市值约数", "boundary": "不是已实现损失或最大回撤；同段对经营和内在价值的判断仍是当事人回顾。"},
     {"evidence_id": "E11", "source_id": "wpc-buffett-board-2011", "locator": "公告正文首段", "event_date": "1974", "availability": "retrospective", "statement": "公司称 Buffett 自 1974 年起任董事，其间有八年中断。", "nature": "company_record", "confidence": "high", "boundary": "只核到任职起始年份，不等于 1973 年已有董事权利，也不是连续任职 37 年。"},
     {"evidence_id": "E12", "source_id": "brk-letter-1985", "locator": "本地 PDF 第 19 页，You know the happy outcome 段", "event_date": "1973—1985", "availability": "retrospective", "statement": "Buffett 把后来表现解释为业务价值增长、Graham 主导的回购和市场折价收窄共同作用。", "nature": "participant_explanation", "confidence": "high", "boundary": "管理层作用不能省略；没有独立分解三项的贡献率，也不假定相同机制必在其他公司重现。"},
-    {"evidence_id": "E13", "source_id": "brk-letter-1985", "locator": "本地 PDF 第 19 页，We hold all 段", "event_date": "1985 年末", "availability": "retrospective", "statement": "1985 年按比例赎回所得，加剩余持仓年末市值，合计 2.21 亿美元。", "nature": "participant_report", "confidence": "high", "unit": "USD", "value": 221000000, "scope": "该次赎回所得与年末剩余持仓市值之和", "boundary": "不是全部已实现利润；缺少完整股息、税费与日期，不能由此计算完整 IRR。"}
+    {"evidence_id": "E13", "source_id": "brk-letter-1985", "locator": "本地 PDF 第 19 页，We hold all 段", "event_date": "1985 年末", "availability": "retrospective", "statement": "1985 年按比例赎回所得，加剩余持仓年末市值，合计 2.21 亿美元。", "nature": "participant_report", "confidence": "high", "unit": "USD", "value": 221000000, "scope": "该次赎回所得与年末剩余持仓市值之和", "boundary": "不是全部已实现利润；缺少完整股息、税费与日期，不能由此计算完整 IRR。"},
+    {"evidence_id": "E14", "source_id": "broadcasting-19730108", "locator": "PDF 第 16 页／印刷第 16 页，Conservatives apply against ‘Post’ stations in Florida，中栏末至右栏开头 Champion 与 Anderson 陈述", "event_date": "1973-01-08", "availability": "public", "statement": "报道引述两名挑战者代表，主张由本地拥有的电视台更能回应社区需要；其中 Champion 还称有社区领袖认为 WJXT 回应不足。", "nature": "reported_participant_claim", "confidence": "high", "boundary": "高置信度仅指报道记录了这项主张；未取得节目与社区服务的独立比较，不能证明本地所有权必然更好，也不能据此排除或确认政治动机。"},
+    {"evidence_id": "E15", "source_id": "broadcasting-19730108", "locator": "PDF 第 16 页／印刷第 16 页，同篇左栏 The managers of the two stations 段", "event_date": "1973-01-08", "availability": "public", "statement": "报道记下 WJXT 与 WPLG 经理的回应：各自电视台达到或超过 FCC 曾考虑用来判断续牌的各项客观测试。", "nature": "reported_participant_claim", "confidence": "high", "boundary": "这是经理对自身表现的陈述，不是 FCC 已认定通过；原文是曾考虑使用的测试，不能改写成已经实施的续牌标准或胜诉保证。"}
   ],
   "claims": [
     {"claim_id": "C1", "text": "简单报价利润比不能独立验证业务价值。", "type": "inference", "evidence_ids": ["E01", "E02", "E09"], "confidence": "high", "limitation": "没有复现完整估值范围，不给目标价。"},
-    {"claim_id": "C2", "text": "牌照争议影响业务风险，但当时存在不同解释和政策方向。", "type": "inference", "evidence_ids": ["E03", "E05", "E06", "E07"], "confidence": "medium", "limitation": "不量化失败概率，也不证明任何单一股价归因。"},
+    {"claim_id": "C2", "text": "牌照争议影响业务风险，但当时存在不同解释和政策方向。", "type": "inference", "evidence_ids": ["E03", "E05", "E06", "E07", "E14", "E15"], "confidence": "medium", "limitation": "不量化失败概率，也不证明任何单一股价归因；双方关于服务与表现的主张仍需独立核实。"},
     {"claim_id": "C3", "text": "B 类股的经济权益与公司控制权、董事关系须分别处理。", "type": "inference", "evidence_ids": ["E04", "E11"], "confidence": "high", "limitation": "不能将后来关系倒灌到首次买入，也不将有限投票权写成零投票权。"},
     {"claim_id": "C4", "text": "1974 年末市值下降不能独自证明原估值正确或错误。", "type": "inference", "evidence_ids": ["E09", "E10"], "confidence": "high", "limitation": "需要独立经营证据，不能仅凭后来上涨判定。"},
     {"claim_id": "C5", "text": "截至 1985 年的结果包含公司管理层的资本配置作用与持仓调整。", "type": "participant_explanation", "evidence_ids": ["E12", "E13"], "confidence": "high", "limitation": "不分配主观贡献百分比，不把现金与市值合计称作最终利润。"},
