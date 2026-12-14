@@ -5,5 +5,29 @@
 .topbar nav{flex-wrap:wrap}.discovery-entry .queue{margin-top:0}.discovery-entry article{border-style:solid;background:var(--card);color:var(--ink);padding:27px}.discovery-entry h2{font-family:Georgia,"Songti SC",serif;font-size:25px;font-weight:500;line-height:1.5;margin:8px 0 14px}.discovery-entry .button{margin-top:8px}.research-counts{display:flex;gap:28px;flex-wrap:wrap;padding:16px 0;color:var(--muted);font-size:14px}.research-counts strong{font:32px Georgia,serif;color:var(--green);margin-right:8px}.reading-feature{border:1px solid var(--line);background:var(--card);padding:28px;margin:28px 0}.reading-feature h2{font-family:Georgia,"Songti SC",serif;font-weight:500;line-height:1.4}.discovery-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:20px 0 40px}.discovery-card{background:var(--card);border:1px solid var(--line);padding:26px;scroll-margin-top:24px;min-width:0}.discovery-card h3{font-family:Georgia,"Songti SC",serif;font-weight:500;font-size:24px;line-height:1.5;margin:10px 0}.discovery-card p,.discovery-card li{font-size:14px}.discovery-card b{font-weight:550;color:var(--green)}.discovery-card summary{cursor:pointer;border-top:1px solid var(--line);padding-top:13px;color:var(--green);font-size:14px}.discovery-card ol,.source-locators{padding-left:22px}.source-locators{overflow-wrap:anywhere}.prose table{table-layout:fixed}.prose td,.prose th{overflow-wrap:anywhere;vertical-align:top}
 @media(max-width:700px){.discovery-grid{grid-template-columns:1fr}.discovery-card,.discovery-entry article,.reading-feature{padding:21px}.research-counts{gap:18px}.research-counts strong{font-size:27px}.prose td,.prose th{padding:9px 7px;font-size:13px}}
 .case-heading h1{text-wrap:balance}.reading-feature .actions .button{flex:0 0 auto}
+.hero{grid-template-columns:1fr 1.1fr;gap:clamp(28px,5vw,70px);align-items:center}
+.hero .lede{max-width:23em;font-size:18px}
+.hero-links,.dispatch-links{display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap;font-size:14px}
+.hero-links{margin:26px 0 0}
+.dispatch{padding:clamp(24px,2.7vw,38px);background:var(--card);border:1px solid var(--line);border-top:4px solid var(--green);box-shadow:0 5px 0 -1px var(--paper),0 5px 0 var(--line)}
+.dispatch-head{display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:13px;font-size:13px;letter-spacing:1px}
+.dispatch-head time{font-family:Georgia,serif}
+.dispatch h2{font:500 clamp(24px,2.5vw,34px)/1.4 Georgia,"Songti SC",serif;margin:20px 0 10px;letter-spacing:-.03em}
+.dispatch p{margin:0 0 22px}
+.dispatch-links .button{font-size:16px}
+.hints{border-left:3px solid var(--green);background:var(--wash);padding:14px 18px;margin:20px 0}
+.hints summary{cursor:pointer;color:var(--green);font-size:15px}
+.hints h3{margin:16px 0 4px;font-size:16px}
+.hints p{margin:3px 0;font-size:15px}
+.hints .cost{color:#77412b}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding:0 0 20px}.hero .lede{max-width:100%}.dispatch{max-width:100%}}
+@media(max-width:560px){
+  .hero{gap:20px}.hero h1{font-size:35px;margin-bottom:10px}
+  .hero .lede{font-size:16px;margin:0}.hero-links{margin:12px 0 0}
+  .dispatch{padding:18px}.dispatch-head{font-size:12px;padding-bottom:8px}
+  .dispatch h2{margin:12px 0 8px;font-size:clamp(20px,6vw,26px)}
+  .dispatch p{font-size:15px;margin-bottom:14px}
+  .dispatch-links{gap:10px 16px}.dispatch-links .button{width:100%}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.topbar nav,form,button,.actions,.stepnav{display:none}body{background:#fff}.reading{max-width:none}main{padding:0}.info-card{break-inside:avoid}}

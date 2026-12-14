@@ -69,11 +69,47 @@
 // Available on both the practice page and the standalone, static review.
 (() => {
   const transfer = document.getElementById('transfer-form');
-  if (transfer) transfer.addEventListener('submit', event => {
-    event.preventDefault();
-    if (!transfer.reportValidity() || !transfer.elements.transfer.value.trim()) return;
-    document.getElementById('transfer-feedback').hidden = false;
-  });
+  if (transfer) {
+    const key = `dont-learn-buffett:transfer:v1:${transfer.dataset.case}`;
+    const field = transfer.elements.transfer;
+    const feedback = document.getElementById('transfer-feedback');
+    const status = document.getElementById('transfer-status');
+    try {
+      const answer = localStorage.getItem(key);
+      if (answer) {
+        field.value = answer;
+        status.textContent = '已恢复上次换条件后的回答。';
+      }
+    } catch { status.textContent = '本机存储不可用，仍可查看提示。'; }
+    function clearTransfer() {
+      field.value = '';
+      feedback.hidden = true;
+      try {
+        localStorage.removeItem(key);
+        status.textContent = '已清除换条件后的回答。';
+      } catch { status.textContent = '本次回答已清除，无法访问本机存储。'; }
+    }
+    document.getElementById('clear-transfer').addEventListener('click', clearTransfer);
+    document.getElementById('clear-judgment')?.addEventListener('click', clearTransfer);
+    field.addEventListener('input', () => {
+      feedback.hidden = true;
+      status.textContent = '查看提示时将更新本机记录。';
+    });
+    transfer.addEventListener('submit', event => {
+      event.preventDefault();
+      const answer = field.value.trim();
+      if (!answer) {
+        status.textContent = '请先写下你的新判断，空格不算回答。';
+        field.focus();
+        return;
+      }
+      try {
+        localStorage.setItem(key, answer);
+        status.textContent = '已保存到本机。';
+      } catch { status.textContent = '本次回答只在当前页面保留。'; }
+      feedback.hidden = false;
+    });
+  }
   // Following an evidence link opens its disclosure before positioning it.
   document.addEventListener('click', event => {
     const link = event.target.closest('a[href^="#evidence-"]');

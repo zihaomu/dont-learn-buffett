@@ -70,6 +70,27 @@ class EvidenceTests(unittest.TestCase):
         self.assertNotIn("纺织业务 · 研究中", output)
         self.assertIn("cases/1985-textile-exit.html", output)
 
+    def test_pages_entry_and_replay_follow_evidence_order(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            build_site(root)
+            self.assertTrue((root / ".nojekyll").exists())
+            home = (root / "index.html").read_text()
+            self.assertLess(home.index('href="cases/tesco-replay.html"'), home.index('id="cases"'))
+            self.assertLess(home.index('id="cases"'), home.index('class="discovery-entry"'))
+            replay = (root / "cases/tesco-replay.html").read_text()
+            sections = replay.split("<section data-step")[1:]
+            self.assertEqual(len(sections), 5)
+            self.assertIn('tesco-2014-09-22-trading-update.pdf', sections[0])
+            self.assertIn('tesco-2014-10-23-interim-results.pdf', sections[2])
+            self.assertIn('2014.pdf#page=17', sections[4])
+            for term in ('2.63 亿', '全年利润指引', 'interim-results.pdf'):
+                self.assertNotIn(term, ''.join(sections[:2]))
+            for term in ('写信时已退出', '卖得太慢', '0.2%', '2014.pdf#page=17'):
+                self.assertNotIn(term, ''.join(sections[:4]))
+            self.assertNotIn('raw_data/', replay)
+            self.assertNotIn('draft-cases', replay)
+
     def test_tesco_later_results_cannot_enter_public_information(self):
         cases, sources = load_content()
         case = copy.deepcopy(next(c for c in cases if c["case_id"] == "2014-tesco-reassessment"))

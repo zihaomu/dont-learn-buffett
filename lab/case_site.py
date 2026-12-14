@@ -19,6 +19,8 @@ from research_data import load_research, YEAR_STATUSES
 MD = MarkdownIt("commonmark", {"html": False}).enable("table")
 E = html.escape
 REPO = "https://github.com/zihaomu/dont-learn-buffett"
+TESCO = "2014-tesco-reassessment"
+REPLAY = "cases/tesco-replay.html"
 
 
 def shell(title: str, body: str, prefix: str = "", script: bool = False) -> str:
@@ -54,17 +56,24 @@ def index_page(cases: list[dict], discovery: dict | None = None) -> str:
     discovery = discovery if discovery is not None else load_discovery({c["case_id"] for c in cases})
     reading = discovery["reading"]
     expansion = f'''<section class="discovery-entry" aria-label="更多决策与深读"><div class="queue">
-<article><p class="eyebrow">决策地图 · {len(discovery['topics'])} 项待深入选题</p><h2>不只有买入，也有退出、换股和承担责任。</h2><p>1969 合伙企业收尾、Dexter 换股、GEICO 危机投资、USAir 优先股……每项列出原信定位、真实取舍与待补历史资料。已展开的 Tesco 已列入下方完整案例。</p><a class="button" href="research.html">查看全部决策点 →</a></article>
+<article><p class="eyebrow">决策地图 · {len(discovery['topics'])} 项待深入选题</p><h2>还有哪些决定值得研究？</h2><p>Dexter 的换股代价、GEICO 的危机投资、USAir 的优先股……每项列出原信位置、当时的取舍和仍缺的史料。</p><a class="button" href="research.html">查看全部决策点 →</a></article>
 <article><p class="eyebrow">跨案例深读 · 现可阅读</p><h2>{E(reading['title'])}</h2><p>{E(reading['summary'])}</p><a class="button secondary" href="readings/{reading['id']}.html">阅读对照文章 →</a><p class="meta">含后续结果，非事前练习。</p></article>
 </div></section>'''
     return shell("回到历史现场，形成自己的判断", f'''
-<section class="hero"><div><p class="eyebrow">A field guide to decisions</p>
-<h1>先回到当时，<br>再决定学什么。</h1><p class="lede">股东信记录了行动与解释。我们再去寻找当年的新闻、公司资料和不同意见，把一个决定放回它发生的世界。</p>
-<p>你会先看到信息与约束，写下自己的判断，再展开 Buffett 的行动和后果。</p></div>
-<aside class="hero-note"><p><strong>{count:02d}</strong> 个完整决策练习<br>{len(discovery['topics'])} 项待深入选题 · 1 篇对照深读</p><p>值得学习的，可能是一种判断方法；不能照搬的，可能是一份特殊合同、一种资金条件，也可能是一个错误。</p></aside></section>
+<section class="hero"><div><p class="eyebrow">历史决策练习 &nbsp; / &nbsp; 公开试读版</p>
+<h1>先回到当时，<br>再决定学什么。</h1>
+<p class="lede">先读当年的新闻与公告，写下什么会让你改主意。等新证据出现，再翻开巴菲特的股东信。</p>
+<p class="hero-links"><a href="#cases">浏览 {count} 个案例 ↓</a><a href="method.html">我们怎样核对史料</a></p></div>
+<article class="dispatch">
+<div class="dispatch-head"><span>两次公告之间</span><time datetime="2014-09-22">22 SEP 2014</time></div>
+<h2>Tesco 更正了利润预期。<br>你愿意再等一个月吗？</h2>
+<p>你已经持有这家英国零售商的股票。公司承诺下月更新调查进展，眼下还说不清影响有多大。</p>
+<div class="dispatch-links"><a class="button" href="{REPLAY}">开始 Tesco 分步练习 →</a>
+<a href="cases/{TESCO}-review.html">直接读复盘，含结局</a></div>
+</article></section>
+<section id="cases"><div class="section-head"><h2>完整案例</h2><span class="meta">不以猜中 Buffett 的选择评分</span></div>{case_cards(cases)}</section>
+<p class="meta">Tesco 分步练习和完整案例共用同一段历史。原文已按标注范围核对，独立人工审阅和目标读者试读仍待完成。</p>
 {expansion}
-<section id="cases"><div class="section-head"><h2>从一个具体问题开始</h2><span class="meta">不以猜中 Buffett 的选择评分</span></div>{case_cards(cases)}</section>
-<p class="meta">完整练习已完成本轮原文核对；独立人工审阅和目标读者试读仍待完成。新选题与深读文章分别计数，不充当更多已完成案例。</p>
 <section><div class="section-head"><h2>这次阅读会留下什么</h2></div><div class="reading-path">
 <div><strong>01</strong><h3>当时能知道什么</h3><p>给每条信息标明日期，保留未知。后来披露的解释，放到后来再读。</p></div>
 <div><strong>02</strong><h3>你的依据是什么</h3><p>一个选择、一项主要风险，以及会让你改变主意的新证据。</p></div>
@@ -155,8 +164,10 @@ def review_html(case: dict, sources: dict, prefix: str, standalone: bool = False
     limits = "".join(f'<li>{E(v)}</li>' for v in case["limitations"])
     rubric = "".join(f'<li>{E(v)}</li>' for v in case["transfer"]["rubric"])
     transfer = f'''<section id="transfer"><h2>换一个条件，再做一次判断</h2><p>{E(case['transfer']['prompt'])}</p>
-<form id="transfer-form"><label class="field"><span>你的新判断，以及改变的理由</span><textarea name="transfer" required maxlength="3000"></textarea></label>
-<button class="primary" type="submit">写好后，查看复盘提示</button></form>
+<form id="transfer-form" data-case="{E(case['case_id'])}"><label class="field"><span>你的新判断，以及改变的理由</span><textarea name="transfer" required maxlength="3000"></textarea></label>
+<div class="actions"><button class="primary" type="submit">写好后，查看复盘提示</button>
+<button type="button" class="secondary" id="clear-transfer">清除这道题的回答</button></div>
+<p class="meta" id="transfer-status" role="status">查看提示时将回答保存在本机浏览器。</p></form>
 <div id="transfer-feedback" class="feedback" hidden><h3>对照你的理由</h3><ul>{rubric}</ul></div>
 <noscript><div class="feedback"><h3>复盘提示</h3><ul>{rubric}</ul></div></noscript></section>'''
     return f'''<section id="review" {'class="reveal-heading" hidden' if not standalone else ''}>
@@ -177,13 +188,15 @@ def case_page(case: dict, sources: dict, standalone: bool = False) -> str:
     if standalone:
         body = f'''{heading}<div class="reading"><p class="review-direct-note">你正在直接阅读复盘，下面包含实际行动与后续结果。<a href="{case['case_id']}.html">返回决策练习</a></p>{review_html(case, sources, prefix, True)}</div>'''
         return shell(case["title"] + " · 复盘", body, prefix, True)
+    if case["case_id"] == TESCO:
+        heading += '<p><a href="tesco-replay.html">试试分步练习 · 等下一次公告到了，重看你的判断 →</a></p>'
     cards = []
     for info in case["information"]:
         kind = "当时公开的信息" if info["kind"] == "public" else "教学重建 · 情境资料"
         cls = "reconstruction" if info["kind"] == "reconstruction" else ""
         cards.append(f'<article class="info-card {cls}"><span class="info-kind">{kind}</span><h3>{E(info["title"])}</h3><p>{E(info["text"])}</p><span class="meta">依据 {E("、".join(info["evidence_ids"]))} · 原文在复盘层展开</span></article>')
-    options = "".join(f'''<label class="option"><input type="radio" name="choice" value="{E(o['id'])}" required><span class="label">{E(o['label'])}</span>
-<p>{E(o['reason'])}</p><p class="cost">需要承担：{E(o['cost'])}</p></label>''' for o in case["options"])
+    options = "".join(f'''<label class="option"><input type="radio" name="choice" value="{E(o['id'])}" required><span class="label">{E(o['label'])}</span></label>''' for o in case["options"])
+    hints = "".join(f'''<article><h3>{E(o['label'])}</h3><p>{E(o['reason'])}</p><p class="cost">代价是{E(o['cost'])}</p></article>''' for o in case["options"])
     fields = "".join(f'<label class="field"><span>{label}</span><textarea name="{name}" required maxlength="3000" placeholder="{placeholder}"></textarea></label>' for name, label, placeholder in [
         ("reason", "支持这个选择的主要依据", "哪条信息最影响你的判断？"), ("risk", "你最担心的风险", "如果判断错了，什么最可能造成损失？"), ("change", "什么会让你改变决定", "写一个可观察的新事实或条件变化。")])
     feedback = json.dumps({o["id"]: {"label": o["label"], "reflection": o["reflection"]} for o in case["options"]}, ensure_ascii=False).replace("<", "\\u003c")
@@ -193,7 +206,9 @@ def case_page(case: dict, sources: dict, standalone: bool = False) -> str:
 <section class="reading" id="scene"><p class="eyebrow">{E(case['cutoff_label'])}</p><h2>先把自己放在这个位置</h2><p>{E(case['scene'])}</p>
 <p><strong>你的角色：</strong>{E(case['role'])}</p><aside class="notice"><p>{E(case['reconstruction_notice'])}</p></aside></section>
 <div class="information">{''.join(cards)}</div><div class="reading"><section class="constraint"><h3>执行条件与未知</h3><ul>{constraints}</ul></section>
-<section id="judgment"><h2>轮到你来判断</h2><p>{E(case['question'])}</p><form id="decision-form"><fieldset><legend>你的行动</legend>{options}</fieldset>{fields}
+<section id="judgment"><h2>轮到你来判断</h2><p>{E(case['question'])}</p>
+<details class="hints"><summary>需要提示？展开比较各选项的理由与代价</summary>{hints}</details>
+<form id="decision-form"><fieldset><legend>你的行动</legend>{options}</fieldset>{fields}
 <div class="actions"><button class="primary" type="submit">保存我的判断</button><button class="secondary" id="clear-judgment" type="button">清除本机记录</button></div></form>
 <p id="save-status" class="save-status" role="status" aria-live="polite">判断只保存在这台设备的浏览器中，不上传。</p><div id="saved-summary" class="saved-summary" hidden></div>
 <div class="actions"><button class="primary" id="reveal-button" type="button" disabled>展开行动与复盘 →</button><button class="secondary" id="direct-review" type="button">跳过练习，直接阅读</button></div>
@@ -346,6 +361,10 @@ def build_site(destination: Path, draft_case_id: str | None = None) -> dict:
         target.write_text(text, encoding="utf-8")
     write("assets/site.css", (ROOT / "content/site.css").read_text())
     write("assets/case.js", (ROOT / "content/case.js").read_text())
+    write(".nojekyll", "")
+    if TESCO not in {case["case_id"] for case in ready}:
+        raise ValueError("The featured replay requires the reviewed Tesco case")
+    write(REPLAY, (ROOT / "content/tesco-replay.html").read_text())
     index = index_page(ready, discovery)
     if drafts:
         notice = f'<aside class="notice" data-draft-entry><b>本地草稿审阅区，不计入下方完整练习</b><p><a href="cases/{drafts[0]["case_id"]}.html">打开草稿练习：{E(drafts[0]["title"])}</a> · <a href="cases/{drafts[0]["case_id"]}-review.html">直接读草稿复盘（含结果）</a></p></aside>'

@@ -9,6 +9,44 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright, expect
 
 
+def check_tesco_replay(page, base):
+    page.goto(base + '/index.html')
+    page.get_by_role("link", name="开始 Tesco 分步练习").click()
+    expect(page.locator('nav [aria-current]')).to_have_text('01 判断')
+    assert "2.63 亿" not in page.locator("body").inner_text()
+    page.locator('[name="action"]').select_option(index=1)
+    page.locator('[name="basis"]').fill("等核查，承担继续损失的代价。")
+    page.locator('[name="condition"]').fill("如果不明确受影响的期间就减仓。")
+    page.locator('form:visible button').click()
+    page.locator('#premise').select_option('brand')
+    expect(page.locator('#question')).to_contain_text('品牌')
+    page.locator('#premise').select_option('schedule')
+    expect(page.locator('#question')).to_contain_text('公告准时')
+    page.locator('#model summary').click()
+    packet = page.locator('#packet').input_value()
+    assert '受影响的期间' in packet and '2.5 亿' in packet
+    assert all(v not in packet for v in ('2.63 亿', '2015', '全年利润指引', 'Buffett', '外部模型'))
+    page.locator('[name="reply"]').fill('最多等到更新，再核对。')
+    page.locator('form:visible button').click()
+    page.reload()
+    expect(page.locator('nav [aria-current]')).to_have_text('03 更新')
+    assert '2.63 亿' in page.locator("body").inner_text()
+    assert '写信时已退出' not in page.locator("body").inner_text()
+    page.locator('[name="met"]').select_option(index=2)
+    page.locator('[name="update"]').fill('有期间拆分，但仍缺全年指引。')
+    page.locator('form:visible button').click()
+    page.locator('[name="transfer"]').fill('改为先安排付款。')
+    page.locator('form:visible button').click()
+    page.reload()
+    for text in ('受影响的期间', '公告准时', '最多等到更新', '仍缺全年指引', '改为先安排付款', '写信时已退出'):
+        expect(page.locator('section:visible')).to_contain_text(text)
+    page.once('dialog', lambda dialog: dialog.accept())
+    page.locator('#reset').click()
+    page.reload()
+    expect(page.locator('[name="basis"]')).to_have_value('')
+    expect(page.locator('nav [aria-current]')).to_have_text('01 判断')
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--url", default="http://127.0.0.1:8765")
@@ -53,6 +91,8 @@ def main() -> None:
         if args.screenshots:
             args.screenshots.mkdir(parents=True, exist_ok=True)
             page.screenshot(path=str(args.screenshots / "home-desktop.png"), full_page=True)
+        check_tesco_replay(page, base)
+        page.goto(base + "/index.html")
         page.get_by_role("navigation", name="主导航").get_by_role("link", name="决策地图").click()
         discovery_response = page.request.get(base + "/data/discovery.json")
         assert discovery_response.ok, "missing research export"
@@ -351,12 +391,17 @@ def main() -> None:
         page.locator('[name="transfer"]').fill("普通股没有相同权利，支出日期明确后需要另作现金安排。")
         page.get_by_role("button", name="写好后，查看复盘提示").click()
         expect(page.locator("#transfer-feedback")).to_be_visible()
+        page.reload()
+        expect(page.locator('#review')).to_be_hidden()
+        page.locator("#reveal-button").click()
+        expect(page.locator('[name="transfer"]')).to_have_value("普通股没有相同权利，支出日期明确后需要另作现金安排。")
         page.get_by_role("button", name="清除本机记录").click()
         expect(page.locator("#review")).to_be_hidden()
         page.reload()
         expect(page.locator("#saved-summary")).to_be_hidden()
         page.get_by_role("button", name="跳过练习，直接阅读").click()
         expect(page.locator("#review")).to_be_visible()
+        expect(page.locator('[name="transfer"]')).to_have_value('')
         page.goto(base + "/cases/2008-goldman-capital-review.html")
         page.locator('[name="transfer"]').fill("变化的是资金期限与证券权利，不变的是需要核对风险。")
         page.get_by_role("button", name="写好后，查看复盘提示").click()
@@ -368,6 +413,7 @@ def main() -> None:
                 page.goto(route)
                 page.get_by_role("button", name="清除本机记录").click()
                 initial = page.locator("body").inner_text()
+                expect(page.locator('.hints article').first).to_be_hidden()
                 assert case["actual_action"]["text"] not in initial, "actual action visible before review"
                 for outcome in case["outcomes"]:
                     assert outcome["text"] not in initial, "future outcome visible before review"
@@ -413,7 +459,7 @@ def main() -> None:
         for width in (390, 768):
             page.set_viewport_size({"width": width, "height": 844})
             routes = ["index.html", "performance.html", "years.html", "sources.html", "research.html", "readings/patience-or-delay.html", "decisions/2013.html", "decisions/1958.html", "decisions/1961.html", "decisions/1962.html", "decisions/1963.html", "decisions/1964.html", "decisions/1965.html", "decisions/1966.html", "decisions/1967.html", "decisions/1989.html", "decisions/1993.html"]
-            routes += ['decisions/1968.html']
+            routes += ['decisions/1968.html', 'cases/tesco-replay.html']
             routes += [f'decisions/{year}.html' for year in (1987, 1991, 1992)]
             routes += [f'decisions/{year}.html' for year in range(1970, 1981)]
             routes += [f'decisions/{year}.html' for year in (2009, 2010)]
@@ -506,6 +552,9 @@ def main() -> None:
         expect(fallback.locator("#review")).to_be_visible()
         nojs = browser.new_context(java_script_enabled=False)
         static = nojs.new_page()
+        static.goto(base + '/cases/tesco-replay.html')
+        expect(static.locator('noscript a')).to_be_visible()
+        expect(static.locator('form').first).to_be_hidden()
         static.goto(case_url)
         static.get_by_role("link", name="进入完整静态复盘").click()
         expect(static.get_by_role("heading", name="行动、结果，以及判断的边界")).to_be_visible()
