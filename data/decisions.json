@@ -1,0 +1,6 @@
+{
+  "status": "retired",
+  "schema_version": 2,
+  "replacement": "cases.json",
+  "reason": "旧年度决策结构停止使用；新文件只包含完成本轮证据核对的案例，不兼容旧数组结构。"
+}

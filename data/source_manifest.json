@@ -1,0 +1,9 @@
+{
+  "schema_version": 2,
+  "scope": "1957—2024 档案与首版案例",
+  "sources": "sources.json",
+  "letter_inventory": "letter_inventory.json",
+  "cases": "cases.json",
+  "partnership_returns": "partnership-returns.json",
+  "note": "旧清单结构已退休；原有下载与加工记录保留在仓库 raw_data 中。"
+}

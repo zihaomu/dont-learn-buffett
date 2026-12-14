@@ -1,0 +1,3081 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-10-09",
+  "years": [
+    {
+      "year": 1957,
+      "scan_status": "partial",
+      "reading_ids": [
+        "early-1957",
+        "early-1958"
+      ],
+      "inherited_refs": [
+        "1958-commonwealth-exit",
+        "1957-general-workout-allocation"
+      ],
+      "gaps": [
+        "合伙人信汇编的原始版本与首次公开日期未完整核实；同期历史材料仍待系统补证。"
+      ],
+      "next_step": "补原件日期与完整版本；配置比例只作线索，继续找当时具体行动及机会集。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1958-commonwealth-exit"
+      ],
+      "unresolved_ids": [
+        "1957-general-workout-allocation"
+      ]
+    },
+    {
+      "year": 1958,
+      "scan_status": "partial",
+      "reading_ids": [
+        "early-1958",
+        "early-1960-first"
+      ],
+      "inherited_refs": [
+        "1958-commonwealth-exit",
+        "1960-sanborn-separation"
+      ],
+      "gaps": [
+        "合伙人信汇编的原始版本与首次公开日期未完整核实；同期历史材料仍待系统补证。"
+      ],
+      "next_step": "补 Commonwealth 交易和银行资料；核对 Sanborn 买入时间，不能只靠后来的回顾。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1958-commonwealth-exit",
+        "1960-sanborn-separation"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1959,
+      "scan_status": "partial",
+      "reading_ids": [
+        "early-1959",
+        "early-1960-first"
+      ],
+      "inherited_refs": [
+        "1960-sanborn-separation"
+      ],
+      "gaps": [
+        "合伙人信汇编的原始版本与首次公开日期未完整核实；同期历史材料仍待系统补证。"
+      ],
+      "next_step": "继续扫描后续回顾及同期资料；不能把匿名持仓比例上升当作新增决策。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1960-sanborn-separation"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1960,
+      "scan_status": "partial",
+      "reading_ids": [
+        "early-1960-first"
+      ],
+      "inherited_refs": [
+        "1960-sanborn-separation"
+      ],
+      "gaps": [
+        "合伙人信汇编的原始版本与首次公开日期未完整核实；同期历史材料仍待系统补证。"
+      ],
+      "next_step": "补 Sanborn 年报、股东方案与监管记录；本文件后段属于 1961 年。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1960-sanborn-separation"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1961,
+      "scan_status": "partial",
+      "reading_ids": [
+        "early-1961-july",
+        "early-1960-duplicate",
+        "bpl-annual-1962"
+      ],
+      "inherited_refs": [
+        "1961-partnership-merger-terms",
+        "1961-dempster-control"
+      ],
+      "gaps": [
+        "合伙人信汇编的原始版本与首次公开日期未完整核实；同期历史材料仍待系统补证。"
+      ],
+      "next_step": "补 Dempster 控股原要约、董事会记录及合伙协议；多数控制年份的外部史述冲突保留，年度仍未完审。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1961-partnership-merger-terms",
+        "1961-dempster-control"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1962,
+      "scan_status": "partial",
+      "reading_ids": [
+        "bpl-july-1962",
+        "bpl-july-1962-duplicate",
+        "bpl-november-1962",
+        "bpl-annual-1963",
+        "bpl-annual-1964"
+      ],
+      "inherited_refs": [
+        "1961-partnership-merger-terms",
+        "1962-dempster-management-change",
+        "1962-texas-national-workout",
+        "1962-partnership-workout-borrowing",
+        "1965-berkshire-control"
+      ],
+      "gaps": [
+        "合伙人信汇编的原始版本与首次公开日期未完整核实；同期历史材料仍待系统补证。"
+      ],
+      "next_step": "补 Dempster 任命与整改前信息、Texas National 公告及 IRS 文件；组合借款不自动归给某笔交易。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1961-partnership-merger-terms",
+        "1962-dempster-management-change",
+        "1962-texas-national-workout",
+        "1965-berkshire-control"
+      ],
+      "unresolved_ids": [
+        "1962-partnership-workout-borrowing"
+      ]
+    },
+    {
+      "year": 1963,
+      "scan_status": "partial",
+      "reading_ids": [
+        "bpl-july-1963",
+        "bpl-july-1963-duplicate",
+        "bpl-november-1963",
+        "bpl-annual-1964"
+      ],
+      "inherited_refs": [
+        "1963-dempster-operating-sale",
+        "1962-texas-national-workout",
+        "1961-partnership-merger-terms",
+        "1963-1964-unnamed-control-accumulation"
+      ],
+      "gaps": [
+        "合伙人信汇编的原始版本与首次公开日期未完整核实；同期历史材料仍待系统补证。"
+      ],
+      "next_step": "补 Dempster 买卖与融资原件、社区视角及 Texas National 尾款；同期记录不替代完整交割或分配审计。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1961-partnership-merger-terms",
+        "1963-dempster-operating-sale",
+        "1962-texas-national-workout"
+      ],
+      "unresolved_ids": [
+        "1963-1964-unnamed-control-accumulation"
+      ]
+    },
+    {
+      "year": 1964,
+      "scan_status": "partial",
+      "reading_ids": [
+        "bpl-annual-1964",
+        "bpl-july-1964",
+        "bpl-july-1964-duplicate",
+        "bpl-annual-1965"
+      ],
+      "inherited_refs": [
+        "1963-1964-unnamed-control-accumulation",
+        "1965-berkshire-control"
+      ],
+      "gaps": [
+        "合伙人信汇编的原始版本与首次公开日期未完整核实；同期历史材料仍待系统补证。",
+        "所引规则、审计与往来附件未齐；匿名行动身份、原始版本及同期交易文件仍待补证。"
+      ],
+      "next_step": "组合包正文与重复半年信已登记；补原始交易／规则附件与同期材料，处理匿名身份及版本冲突，不升级为整年完审。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1965-berkshire-control"
+      ],
+      "unresolved_ids": [
+        "1963-1964-unnamed-control-accumulation"
+      ]
+    },
+    {
+      "year": 1965,
+      "scan_status": "partial",
+      "reading_ids": [
+        "bpl-annual-1965",
+        "bpl-july-1965",
+        "bpl-july-1965-duplicate",
+        "bpl-november-1965",
+        "bpl-annual-1966"
+      ],
+      "inherited_refs": [
+        "1965-berkshire-control",
+        "1965-concentration-ground-rule",
+        "1961-partnership-merger-terms",
+        "1963-1964-unnamed-control-accumulation",
+        "1965-1966-unnamed-tender-exit",
+        "1965-unnamed-relative-value-loss"
+      ],
+      "gaps": [
+        "合伙人信汇编的原始版本与首次公开日期未完整核实；同期历史材料仍待系统补证。",
+        "所引规则、审计与往来附件未齐；匿名行动身份、原始版本及同期交易文件仍待补证。"
+      ],
+      "next_step": "组合包正文与重复半年信已登记；补原始交易／规则附件与同期材料，处理匿名身份及版本冲突，不升级为整年完审。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1961-partnership-merger-terms",
+        "1965-berkshire-control",
+        "1965-concentration-ground-rule"
+      ],
+      "unresolved_ids": [
+        "1963-1964-unnamed-control-accumulation",
+        "1965-1966-unnamed-tender-exit",
+        "1965-unnamed-relative-value-loss"
+      ]
+    },
+    {
+      "year": 1966,
+      "scan_status": "partial",
+      "reading_ids": [
+        "bpl-annual-1966",
+        "bpl-july-1966",
+        "bpl-july-1966-duplicate",
+        "bpl-annual-1967"
+      ],
+      "inherited_refs": [
+        "1966-partnership-new-partner-limit",
+        "1966-hochschild-kohn-purchase",
+        "1965-1966-unnamed-tender-exit",
+        "1966-unnamed-accumulation-interrupted"
+      ],
+      "gaps": [
+        "合伙人信汇编的原始版本与首次公开日期未完整核实；同期历史材料仍待系统补证。",
+        "所引规则、审计与往来附件未齐；匿名行动身份、原始版本及同期交易文件仍待补证。"
+      ],
+      "next_step": "组合包正文与重复半年信已登记；补原始交易／规则附件与同期材料，处理匿名身份及版本冲突，不升级为整年完审。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1966-partnership-new-partner-limit",
+        "1966-hochschild-kohn-purchase"
+      ],
+      "unresolved_ids": [
+        "1965-1966-unnamed-tender-exit",
+        "1966-unnamed-accumulation-interrupted"
+      ]
+    },
+    {
+      "year": 1967,
+      "scan_status": "partial",
+      "reading_ids": [
+        "bpl-goals-1967",
+        "bpl-annual-1968",
+        "bpl-annual-1967",
+        "bpl-july-1967",
+        "bpl-july-1967-duplicate",
+        "bpl-july-1968"
+      ],
+      "inherited_refs": [
+        "1969-partnership-wind-down"
+      ],
+      "gaps": [
+        "合伙人信汇编的原始版本与首次公开日期未完整核实；同期历史材料仍待系统补证。",
+        "所引规则、审计与往来附件未齐；匿名行动身份、原始版本及同期交易文件仍待补证。"
+      ],
+      "next_step": "可得正文已登记；保险收购与 DRC 发债已补原文定位候选，仍须原收购／债券合同和同期事前资料。另追 Associated 收购及缺失附件，不把报告年当作行动年。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [
+        "1969-partnership-wind-down"
+      ],
+      "topic_ids": [
+        "1967-national-indemnity-purchase",
+        "1967-drc-debenture-refinancing"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1968,
+      "scan_status": "partial",
+      "reading_ids": [
+        "bpl-annual-1968",
+        "bpl-annual-1969",
+        "bpl-july-1968",
+        "bpl-july-1968-duplicate"
+      ],
+      "inherited_refs": [
+        "1969-partnership-wind-down"
+      ],
+      "gaps": [
+        "合伙人信汇编的原始版本与首次公开日期未完整核实；同期历史材料仍待系统补证。",
+        "1968-07-11 所附首份 DRC 年报、Mr. May 文章及预告的十一月承诺信未取得；后一期 DRC 年报不能代替首份附件。"
+      ],
+      "next_step": "新增七月信全文与半年重复登记，可得正文已覆盖；补所引附件、承诺信和并购热潮同期证据。估值／业绩解释与新交易分开，不据市场警告反推当年已经决定收尾。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [
+        "1969-partnership-wind-down"
+      ],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1969,
+      "scan_status": "partial",
+      "reading_ids": [
+        "bpl-annual-1969",
+        "bpl-may-1969",
+        "bpl-may-1969-duplicate",
+        "bpl-october-1969",
+        "bpl-december5-1969",
+        "bpl-december26-1969"
+      ],
+      "inherited_refs": [
+        "1969-partnership-wind-down"
+      ],
+      "gaps": [
+        "合伙人信汇编的原始版本与首次公开日期未完整核实；同期历史材料仍待系统补证。"
+      ],
+      "next_step": "已完成五月截点练习；仍补缺失律师附件与实际分配记录，年度筛查尚未完成。",
+      "cutoff_case_ids": [
+        "1969-partnership-wind-down"
+      ],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1970,
+      "scan_status": "partial",
+      "reading_ids": [
+        "bpl-december26-1969",
+        "bpl-bonds-1970"
+      ],
+      "inherited_refs": [
+        "1969-partnership-wind-down"
+      ],
+      "gaps": [
+        "私人通信认证、实际债券成交与客户约束未核；Berkshire 年报只读指定范围，不能认定整年完成。"
+      ],
+      "next_step": "债券协助另成候选，与 1969 收尾去重；补实际执行与债券条款，年报保证保险限缩的执行期仍待核。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [
+        "1969-partnership-wind-down"
+      ],
+      "topic_ids": [
+        "1970-tax-exempt-bond-selection"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1971,
+      "scan_status": "partial",
+      "reading_ids": [
+        "berkshire-annual-1971"
+      ],
+      "inherited_refs": [],
+      "gaps": [
+        "Home & Auto 原合同、最早承诺日与事前财务仍缺；年报附注非全读，首次公开日未知。"
+      ],
+      "next_step": "收购方与 1971-09-30 完成日已定位；补原合同、分地区经营及扩张约束，不把后续问题塞入事前信息包。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1971-home-auto-acquisition"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1972,
+      "scan_status": "partial",
+      "reading_ids": [
+        "berkshire-annual-1971",
+        "berkshire-annual-1972"
+      ],
+      "inherited_refs": [
+        "1973-washington-post",
+        "1972-sees-purchase"
+      ],
+      "gaps": [
+        "银行存款占比存在 50%／60% 转录冲突；承保定价和损失发展待补。See’s 原合同及独立财务缺口仍在。"
+      ],
+      "next_step": "承保缩量与 1973 连为一项，保留同期行业乐观意见；融资实际属于 1973，不能按本年文件名登记。继续补独立业务资料。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [
+        "1973-washington-post"
+      ],
+      "topic_ids": [
+        "1971-home-auto-acquisition",
+        "1972-insurance-underwriting-discipline",
+        "1972-sees-purchase"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1973,
+      "scan_status": "partial",
+      "reading_ids": [
+        "berkshire-annual-1972",
+        "berkshire-annual-1973"
+      ],
+      "inherited_refs": [
+        "1973-washington-post"
+      ],
+      "gaps": [
+        "原票据协议与替代融资条件未取得；本地年信漏掉系统正在纠正一句，整改时点和效果未知；完整财报及独立背景未全核。"
+      ],
+      "next_step": "接入融资、承保和 Home & Auto 关联候选；DRC 拟合并与 Blue Chip 年后增持交 1974 批，组合贬值不等同 WPC 单项损失。",
+      "cutoff_case_ids": [
+        "1973-washington-post"
+      ],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1971-home-auto-acquisition",
+        "1972-insurance-underwriting-discipline",
+        "1973-berkshire-long-term-financing"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1974,
+      "scan_status": "partial",
+      "reading_ids": [
+        "berkshire-annual-1973",
+        "berkshire-annual-1974"
+      ],
+      "inherited_refs": [
+        "1973-washington-post"
+      ],
+      "gaps": [
+        "本地年信漏掉投资与银行正文，已对照年报扫描；撤出原记录、报告系统整改、Blue Chip 交易和 DRC 代理材料未齐。"
+      ],
+      "next_step": "已定位 Home & Auto Florida 撤出候选；补既有保单、准备金和监管记录，核信息系统纠正的实际效果。Blue Chip 增持保留行动线索，未按持股比例变化单独成篇。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [
+        "1973-washington-post"
+      ],
+      "topic_ids": [
+        "1974-home-auto-exit-repair",
+        "1972-insurance-underwriting-discipline"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1975,
+      "scan_status": "partial",
+      "reading_ids": [
+        "berkshire-annual-1974",
+        "berkshire-annual-1975"
+      ],
+      "inherited_refs": [],
+      "gaps": [
+        "本地缺段、扫描页序和未知落款已登记；Waumbec 合同及独立财报、DRC 终止理由和经营整改原件仍缺。"
+      ],
+      "next_step": "补 Waumbec 收购前价格、能力与现金需求；核 DRC 1975-01-28 终止条件。K&W 属 1976 期后事项，不计为本年收购；年信正文核读不等于全年资料审核。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1974-home-auto-exit-repair",
+        "1975-waumbec-acquisition",
+        "1972-insurance-underwriting-discipline"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1976,
+      "scan_status": "partial",
+      "reading_ids": [
+        "berkshire-annual-1975",
+        "berkshire-annual-1976"
+      ],
+      "inherited_refs": [
+        "1976-geico-rescue"
+      ],
+      "gaps": [
+        "K&W 原协议、Kaiser 分配方案和事前估值未取得；GEICO 原招股书、最终资格期限、认购前最新财务、决策前准备金与法定资本仍缺，申报日期差异及受限原页待核。经营与全部年报附注未全核。"
+      ],
+      "next_step": "K&W 与 Kaiser 沿原合同及分配方案补证，不能由下一年持仓表推定全部分配已执行。1977 扩张计划已回查 Kansas 开业；其他拟购未找到确定对应。GEICO 沿既有招股书线索补关键原件，不重做旧证据包。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1974-home-auto-exit-repair",
+        "1975-waumbec-acquisition",
+        "1976-kw-products-acquisition",
+        "1976-kaiser-distribution-investment",
+        "1972-insurance-underwriting-discipline",
+        "1976-geico-rescue"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1977,
+      "scan_status": "partial",
+      "reading_ids": [
+        "berkshire-annual-1976",
+        "berkshire-annual-1977"
+      ],
+      "inherited_refs": [],
+      "gaps": [
+        "已核年信正文及规范化官方对照；Cypress 原合同、Capital Cities 事前估值、Kansas 监管资料和附属公司报告仍缺。1976 拟议收购未强行匹配到后来交易。"
+      ],
+      "next_step": "已定位 Capital Cities 非控股投资和 Cypress 独立经营两项候选；补原件及独立背景。承保纪律和 Home & Auto 后续合并旧题，银行接班归实际报告时点而非文件名。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1977-capital-cities-noncontrol",
+        "1977-cypress-independent-operations",
+        "1974-home-auto-exit-repair",
+        "1972-insurance-underwriting-discipline"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1978,
+      "scan_status": "partial",
+      "reading_ids": [
+        "berkshire-annual-1977",
+        "berkshire-annual-1978"
+      ],
+      "inherited_refs": [
+        "1985-textile-exit"
+      ],
+      "gaps": [
+        "DRC 原合并协议、股东交换条件及全套附注未核；SAFECO 买入期间、California 工伤保险整改授权与银行接班资料仍缺，不能仅据持仓或赞誉成篇。"
+      ],
+      "next_step": "DRC 合并按 1978-12-30 定位，1977 是重述比较数。补独立治理与财务依据；Cypress 首年表现并入旧节点，SAFECO 先留对照，不按年末余额定买入日。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [
+        "1985-textile-exit"
+      ],
+      "topic_ids": [
+        "1977-cypress-independent-operations",
+        "1978-drc-merger",
+        "1974-home-auto-exit-repair",
+        "1972-insurance-underwriting-discipline"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1979,
+      "scan_status": "partial",
+      "reading_ids": [
+        "berkshire-annual-1978",
+        "berkshire-annual-1979"
+      ],
+      "inherited_refs": [],
+      "gaps": [
+        "保证再保险首份合同、承保法人及客户选择资料未取得；长期债券净变化的具体期间不明，Blue Chip／Wesco 年报和 Precision Steel 交易资料未全核。"
+      ],
+      "next_step": "年末保证再保险进入独立列候选；Waumbec 修正和承保组织承诺并入既有链。银行处置预案发生在次年报告时，不将出售研究当成交。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1977-cypress-independent-operations",
+        "1979-surety-reinsurance-entry",
+        "1974-home-auto-exit-repair",
+        "1975-waumbec-acquisition",
+        "1972-insurance-underwriting-discipline"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1980,
+      "scan_status": "partial",
+      "reading_ids": [
+        "berkshire-annual-1979",
+        "berkshire-annual-1980"
+      ],
+      "inherited_refs": [],
+      "gaps": [
+        "本地 PDF 11 截断，已用官方 HTML 补尾文；GEICO 交易与投票安排、Iowa 停写合并及银行交换要约未核。联储 H.2 是收到申请，不能代替批准；首次公开日未知。"
+      ],
+      "next_step": "已定位 GEICO 追加、Iowa 退出和 Rockford 银行处置三项候选；融资先作旧题对照，Waumbec 停产并入收购链。先深挖 BNSF，再接 1981—1984 年度包，不把候选当完整练习。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1977-cypress-independent-operations",
+        "1980-geico-additional-investment",
+        "1980-iowa-underwriting-exit",
+        "1980-rockford-bank-disposition",
+        "1974-home-auto-exit-repair",
+        "1975-waumbec-acquisition",
+        "1972-insurance-underwriting-discipline",
+        "1973-berkshire-long-term-financing"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1981,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1982,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1983,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "1983-nfm-control",
+        "1983-blue-chip-merger",
+        "1983-geico-proportional-tender"
+      ],
+      "gaps": [
+        "本地副本 raw_data/primary/warren_buffett_letters/1983.pdf 截断；已有官方局部核读不能替代全年筛查。"
+      ],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1983-nfm-control",
+        "1983-blue-chip-merger",
+        "1983-geico-proportional-tender"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1984,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "1985-textile-exit"
+      ],
+      "gaps": [
+        "本地副本 raw_data/primary/warren_buffett_letters/1984.pdf 截断；已有官方局部核读不能替代全年筛查。"
+      ],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [
+        "1985-textile-exit"
+      ],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1985,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "1973-washington-post",
+        "1985-textile-exit"
+      ],
+      "gaps": [
+        "本地副本 raw_data/primary/warren_buffett_letters/1985.pdf 截断；已有官方局部核读不能替代全年筛查。"
+      ],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [
+        "1985-textile-exit"
+      ],
+      "related_case_ids": [
+        "1973-washington-post"
+      ],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1986,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "1985-textile-exit"
+      ],
+      "gaps": [],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [
+        "1985-textile-exit"
+      ],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1987,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "1991-salomon-intervention"
+      ],
+      "gaps": [
+        "仅核官方年信 Salomon 投资相关段及落款，未完成全信或年度扫描；原合同和同期独立财务仍缺。"
+      ],
+      "next_step": "继续年度扫描；已有 1991 练习的投资前史不另计 1987 独立案例。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [
+        "1991-salomon-intervention"
+      ],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1988,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "1988-coca-cola-purchase"
+      ],
+      "gaps": [],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1988-coca-cola-purchase"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1989,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "1989-gillette-preferred",
+        "1989-champion-preferred",
+        "1989-berkshire-zero-coupon",
+        "1989-usair-preferred"
+      ],
+      "gaps": [],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1989-gillette-preferred",
+        "1989-champion-preferred",
+        "1989-berkshire-zero-coupon",
+        "1989-usair-preferred"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1990,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1991,
+      "scan_status": "partial",
+      "reading_ids": [
+        "salomon-letter-1991-role",
+        "salomon-letter-1991-tail"
+      ],
+      "inherited_refs": [
+        "1991-salomon-intervention"
+      ],
+      "gaps": [
+        "本地年信截断，仅核 1—2、14—15 页和官方指定段；完整年度扫描、原董事会记录、流动性及整改报告仍缺。"
+      ],
+      "next_step": "Salomon 已有接任提议练习，续查原始整改报告、薪酬与缩表；未认证转录不新增节点，继续其他年度行动扫描。",
+      "cutoff_case_ids": [
+        "1991-salomon-intervention"
+      ],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1992,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "1991-salomon-intervention"
+      ],
+      "gaps": [
+        "仅核官方年信 The Salomon Interlude、落款和 DOJ 和解公告；非整年审核，母子公司职位交接仍需分别追原件。"
+      ],
+      "next_step": "和解与结束临时任期只作 1991 练习后续；继续年度行动扫描，不另计完整案例。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [
+        "1991-salomon-intervention"
+      ],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1993,
+      "scan_status": "partial",
+      "reading_ids": [
+        "dexter-1993-excerpt"
+      ],
+      "inherited_refs": [
+        "1993-dexter-stock-payment"
+      ],
+      "gaps": [
+        "本地原信截断，官方 HTML 仅核所列段落，年度尚未全扫",
+        "Dexter 原合同、最初承诺日及收购前独立财务仍缺"
+      ],
+      "next_step": "补 Dexter 承诺时点、原合同与独立经营资料；对照官方全文补足截断部分，不能以行业数据代替企业财务。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1993-dexter-stock-payment"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1994,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "1989-usair-preferred"
+      ],
+      "gaps": [],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1989-usair-preferred"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1995,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "1995-geico-full-control"
+      ],
+      "gaps": [],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1995-geico-full-control"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1996,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "1995-geico-full-control"
+      ],
+      "gaps": [],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "1995-geico-full-control"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1997,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1998,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 1999,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2000,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2001,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2002,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "2002-genre-derivatives-runoff"
+      ],
+      "gaps": [],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "2002-genre-derivatives-runoff"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2003,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2004,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2005,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2006,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2007,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2008,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "2008-goldman-capital",
+        "2008-conocophillips-cycle"
+      ],
+      "gaps": [],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [
+        "2008-goldman-capital"
+      ],
+      "related_case_ids": [],
+      "topic_ids": [
+        "2008-conocophillips-cycle"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2009,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "2009-bnsf-cash-and-stock"
+      ],
+      "gaps": [
+        "BNSF 专题可行性通过，不代表全年完审；私人估值、当日资金压力表及其他行动仍未齐。"
+      ],
+      "next_step": "BNSF 草稿 v2 及作者逐卡自审问题清单已交，仍为 draft；下一步独立审阅及真实试读，不计第七篇，11-02 批准前重建与公众资料分层。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "2009-bnsf-cash-and-stock"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2010,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "2009-bnsf-cash-and-stock"
+      ],
+      "gaps": [
+        "只补 BNSF 交割与股东信解释，不计第二篇案例，也不替代 2010 年全量扫描。"
+      ],
+      "next_step": "BNSF 交割及现金口径接回 2009 决策链；2010-02-26 信件落款不代填首次公开日，继续保留年度其他行动缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "2009-bnsf-cash-and-stock"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2011,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "2008-goldman-capital"
+      ],
+      "gaps": [],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [
+        "2008-goldman-capital"
+      ],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2012,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2013,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "2008-goldman-capital",
+        "2014-tesco-reassessment"
+      ],
+      "gaps": [],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [
+        "2008-goldman-capital",
+        "2014-tesco-reassessment"
+      ],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2014,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "2014-tesco-reassessment"
+      ],
+      "gaps": [],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [
+        "2014-tesco-reassessment"
+      ],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2015,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "2014-tesco-reassessment"
+      ],
+      "gaps": [],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [
+        "2014-tesco-reassessment"
+      ],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2016,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "2016-pcc-normalized-earnings",
+        "2016-apple-position-evolution"
+      ],
+      "gaps": [],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "2016-pcc-normalized-earnings",
+        "2016-apple-position-evolution"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2017,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2018,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "2016-apple-position-evolution"
+      ],
+      "gaps": [],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "2016-apple-position-evolution"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2019,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2020,
+      "scan_status": "partial",
+      "reading_ids": [],
+      "inherited_refs": [
+        "2016-pcc-normalized-earnings",
+        "2016-apple-position-evolution",
+        "2020-berkshire-buybacks"
+      ],
+      "gaps": [],
+      "next_step": "继续年度全量扫描；已有相关段落不等于该年全部决策已核。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [
+        "2016-pcc-normalized-earnings",
+        "2016-apple-position-evolution",
+        "2020-berkshire-buybacks"
+      ],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2021,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2022,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2023,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    },
+    {
+      "year": 2024,
+      "scan_status": "not_scanned",
+      "reading_ids": [],
+      "inherited_refs": [],
+      "gaps": [],
+      "next_step": "核对该年及实际报告该年行为的信件，检索行动并记录无结果或资料缺口。",
+      "cutoff_case_ids": [],
+      "related_case_ids": [],
+      "topic_ids": [],
+      "unresolved_ids": []
+    }
+  ],
+  "readings": [
+    {
+      "id": "berkshire-annual-1977",
+      "local_path": "raw_data/primary/warren_buffett_letters/1977.pdf",
+      "pages": [
+        1,
+        6
+      ],
+      "document_date": "1978-03-14",
+      "date_locator": "PDF 6 落款及官方 HTML 末尾",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-09",
+      "reviewer": "Codex",
+      "scope": "全文文字与官方文本规范化对照；PDF 1、3—6 图像核读。定位 Capital Cities、Cypress、Kansas 开业与银行接班，旧承保和纺织解释按链去重。",
+      "limitations": "未全审财报和附件；Cypress 业务量不是收购价，银行接班为 1978 报告时行动。首次公开日、具体交易原件及独立事前资料仍缺。",
+      "source_sha256": "a3c8e9f4ffae842460f6949570c39753a9c8202da23b9dc891d647741aed983b"
+    },
+    {
+      "id": "berkshire-annual-1978",
+      "local_path": "raw_data/primary/warren_buffett_letters/1978.pdf",
+      "pages": [
+        1,
+        8
+      ],
+      "document_date": "1979-03-26",
+      "date_locator": "PDF 8 落款及官方 HTML 末尾",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-09",
+      "reviewer": "Codex",
+      "scope": "全文文字与官方文本规范化对照；PDF 1、4、7—8 图像核读。定位 1978-12-30 DRC 合并，SAFECO 首次交易日未定，不凭表格余额定位买入年。",
+      "limitations": "合并比较数字重述不等于 1977 已执行；银行分拆是未来预案。原协议、换股与治理资料、全套财报和首次公开日仍缺，年度未完审。",
+      "source_sha256": "0978b8608c5e60744fc1985cb7c90f505c64480b15e05f7add12d06c5e4045ce"
+    },
+    {
+      "id": "berkshire-annual-1979",
+      "local_path": "raw_data/primary/warren_buffett_letters/1979.pdf",
+      "pages": [
+        1,
+        12
+      ],
+      "document_date": "1980-03-03",
+      "date_locator": "PDF 12 落款及官方 HTML 末尾",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-09",
+      "reviewer": "Codex",
+      "scope": "全文文字与官方文本规范化对照；PDF 1、4—6、10、12 图像核读。保证再保险进入独立登记，Waumbec 修正与组织承保承诺并入旧题。",
+      "limitations": "银行出售仍是 1980 报告时的备选，不是成交；法案年份与 GAO 说明有差异。保证合同、具体债券行动、全套附件和首次公开时间未核。",
+      "source_sha256": "775023bbf686fa20a2fbd03b64692cdaa8bf120212e8189685ede6d9f6b8a11f"
+    },
+    {
+      "id": "berkshire-annual-1980",
+      "local_path": "raw_data/primary/warren_buffett_letters/1980.pdf",
+      "pages": [
+        1,
+        11
+      ],
+      "document_date": "1981-02-27",
+      "date_locator": "https://www.berkshirehathaway.com/letters/1980.html 末尾落款；本地缺失",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-09",
+      "reviewer": "Codex",
+      "scope": "可得全文文字及官方尾文核读；PDF 1、7—8、11 图像检查，规范化对照定位截断。GEICO、Iowa 和银行处置独立登记；融资与 Waumbec 后续去重。",
+      "limitations": "本地 PDF 11 句中截断，漏掉纺织、银行处置、融资及落款；相关事实取官方全文。联储只核收到申请，GAO 用官方 HTML 摘要；完整要约、个别命令和事前信息仍缺。",
+      "source_sha256": "420e49c96599cc83f611d3aae16d7be26a5822b843688e75dba3ce00ae1e889e"
+    },
+    {
+      "id": "berkshire-annual-1974",
+      "local_path": "raw_data/primary/warren_buffett_letters/1974.pdf",
+      "pages": [
+        1,
+        4
+      ],
+      "document_date": "1975-03-31",
+      "date_locator": "本地 PDF 4；年报扫描 PDF 4／印刷 5",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-09",
+      "reviewer": "Codex",
+      "scope": "四页正文及图像核读，对照年报扫描 PDF 3—4／印刷 2—5；提取 Florida 撤出、承保限制、Blue Chip 增持及 1975 DRC 终止。",
+      "limitations": "本地 PDF 3 漏掉投资与银行大段正文；扫描第三方托管，原始发布和首次公开日期未认证。报告时纺织低开工与 DRC 终止属 1975，不能误挂 1974；未全读年报。",
+      "source_sha256": "44f896ddce2ccf4035653cdee4f24f01a0adbdc73d294adada0dddcfefa0d900"
+    },
+    {
+      "id": "berkshire-annual-1975",
+      "local_path": "raw_data/primary/warren_buffett_letters/1975.pdf",
+      "pages": [
+        1,
+        5
+      ],
+      "document_date": null,
+      "date_locator": "本地 PDF 5 及扫描 PDF 9／印刷 6 均无落款日期；1976-03-31 是文内余额日期，不代填",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-09",
+      "reviewer": "Codex",
+      "scope": "全五页正文及图像；扫描 PDF 4—9 按印刷 2—6 对照。核 Waumbec、Home & Auto 管理变化、K&W 期后收购及 Blue Chip 年后增持。",
+      "limitations": "本地 PDF 4 漏掉银行余文、Blue Chip、所得税及 K&W 收购段；扫描 PDF 4、6 重复且 PDF 5 才是印刷 2。两版均未见落款，公开日期未知；K&W 为 1976-01-06，协议与事前财报未取得。",
+      "source_sha256": "6539f48bbad2e17f24760f8e507b087224f03458865f7ee2a1842d6c00f5d5f0"
+    },
+    {
+      "id": "berkshire-annual-1976",
+      "local_path": "raw_data/primary/warren_buffett_letters/1976.pdf",
+      "pages": [
+        1,
+        5
+      ],
+      "document_date": "1977-03-21",
+      "date_locator": "本地 PDF 5；年报扫描 PDF 7／印刷 5",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-09",
+      "reviewer": "Codex",
+      "scope": "五页正文及图像，对照扫描 PDF 3—7 的业务说明及信件；核 Kaiser 买入、保单调整、Waumbec 检验、Blue Chip 增持和下一年计划。",
+      "limitations": "只核年信，不是全套年报或年度完审。预计 1977 分配、拟收购和银行剥离设想不等于执行；GEICO 已有底稿不重复计候选，首次公开时间未知。",
+      "source_sha256": "c70a35b6a6fe278bc11821c5f44971ec5ed8b96727b1c0875fdbf93ee53a8033"
+    },
+    {
+      "id": "salomon-letter-1991-role",
+      "local_path": "raw_data/primary/warren_buffett_letters/1991.pdf",
+      "pages": [
+        1,
+        2
+      ],
+      "document_date": "1992-02-28",
+      "date_locator": "官方 HTML 末尾落款；本地副本没有落款",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-09",
+      "reviewer": "Codex",
+      "scope": "PDF 1—2 全页文本和图像；A Second Job 与官方 HTML 对照，核任职日、主体和组织条件的事后解释。",
+      "limitations": "不是全信审核；具体授权和私人尽调未取得；报告年、落款和公开时间分开。",
+      "source_sha256": "3384772b289533e0e5817d0cee89ee56ae97afff0dc9bab12bad68c94b1c1036"
+    },
+    {
+      "id": "salomon-letter-1991-tail",
+      "local_path": "raw_data/primary/warren_buffett_letters/1991.pdf",
+      "pages": [
+        14,
+        15
+      ],
+      "document_date": "1992-02-28",
+      "date_locator": "官方 HTML 末尾落款；本地 PDF 15 在 USAir 段截断",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-09",
+      "reviewer": "Codex",
+      "scope": "两页文本与整页图像、固定收益表及 Salomon 事后解释；与官方接续比对确认缺失余文和落款。",
+      "limitations": "第 3—13 页未作本轮逐页审核。表中作者估值不作交易回报；截断不能靠推断补齐。",
+      "source_sha256": "3384772b289533e0e5817d0cee89ee56ae97afff0dc9bab12bad68c94b1c1036"
+    },
+    {
+      "id": "bpl-bonds-1970",
+      "local_path": "raw_data/primary/warren_buffett_letters/1970.pdf",
+      "pages": [
+        1,
+        8
+      ],
+      "document_date": "1970-02-25",
+      "date_locator": "PDF 1／汇编 145 页首；PDF 8／汇编 152 署名",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-09",
+      "reviewer": "Codex",
+      "scope": "全八页正文与图像核对，区分协助政策、假设示例和拟购；不是 Berkshire 年报。",
+      "limitations": "私人通信原始版本及首次公开日未知；未核最终成交、具体债券及合伙人实际约束。另读年报与独立市场背景的范围见 research-b2-1970-1973.md。",
+      "source_sha256": "efec6ed28bf9feb2193bdeebed6d72f0037662771eb8f4628462087fd1a4734d"
+    },
+    {
+      "id": "berkshire-annual-1971",
+      "local_path": "raw_data/primary/warren_buffett_letters/1971.pdf",
+      "pages": [
+        1,
+        3
+      ],
+      "document_date": "1972-03-13",
+      "date_locator": "PDF 3 落款；年报扫描 PDF 5／印刷 3 对照",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-09",
+      "reviewer": "Codex",
+      "scope": "全三页正文与图像核对；与年报扫描信件对照，区分 1971 收购、年初融资及 1972 展望。",
+      "limitations": "首次公开日未知；收购协议及事前财务未取得。另核保险附注的完成日不等于最初承诺日，完整年报未全读。",
+      "source_sha256": "a473f820945fc720bc81fe3557eba6cdec51d04de4e07c1ee7c6bf5bd3e769f1"
+    },
+    {
+      "id": "berkshire-annual-1972",
+      "local_path": "raw_data/primary/warren_buffett_letters/1972.pdf",
+      "pages": [
+        1,
+        4
+      ],
+      "document_date": "1973-03-16",
+      "date_locator": "PDF 4 落款；年报扫描 PDF 5／印刷 3 对照",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-09",
+      "reviewer": "Codex",
+      "scope": "全四页正文与图像核对；承保、扩张展望、银行及融资逐项定位，另核年报附注 10。",
+      "limitations": "本地 PDF 3 银行定期存款占比 50%，扫描原页为 60%，保留版本冲突；借款是 1973-03-15 行动。首次公开日未知，原票据合同与完整年度材料仍缺。",
+      "source_sha256": "25f69edcdb4e4e3b7d236c0dba86ad2d455ff76b74014f28b65e42201b821477"
+    },
+    {
+      "id": "berkshire-annual-1973",
+      "local_path": "raw_data/primary/warren_buffett_letters/1973.pdf",
+      "pages": [
+        1,
+        4
+      ],
+      "document_date": "1974-03-29",
+      "date_locator": "PDF 4 落款；年报扫描 PDF 5／印刷 3 对照",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-09",
+      "reviewer": "Codex",
+      "scope": "全四页正文与图像核对；与原年报信及审计意见对照，区分过去行动、当前纠正和拟议合并。",
+      "limitations": "本地 PDF 2 漏掉 Home & Auto 系统正在纠正一句，须看原年报 PDF 4；首次公开日未知，整改完成与成效未核。1973 年末之后的事项不倒填 1973。",
+      "source_sha256": "2402c087d972d31f8b0956fab6e362bfd1ab95f16bb36e15357d942a07300c3d"
+    },
+    {
+      "id": "early-1957",
+      "local_path": "raw_data/primary/warren_buffett_letters/1957.pdf",
+      "pages": [
+        1,
+        3
+      ],
+      "document_date": null,
+      "date_locator": "本副本未见日期落款",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "三页提取全文已读，含活动、收益说明与尾段。",
+      "limitations": "汇编副本未与原始通信版本比对；日期与公众可得性未知。",
+      "source_sha256": "014e074727c3c544b38f5fb828c963298d1eb22f567d84f09b0551f98f9c56d7"
+    },
+    {
+      "id": "early-1958",
+      "local_path": "raw_data/primary/warren_buffett_letters/1958.pdf",
+      "pages": [
+        1,
+        3
+      ],
+      "document_date": "1959-02-11",
+      "date_locator": "PDF 3／汇编 6 落款",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "三页提取全文已读；PDF 2—3 已目检，定位 Commonwealth 的退出。",
+      "limitations": "银行估值与动作解释为当事人回顾；交易记录、同期独立材料待补。",
+      "source_sha256": "e4336b9225e54a5776395ca9e12bd60f0c9716afcfb7af9f7b9f9b34489b1b1e"
+    },
+    {
+      "id": "early-1959",
+      "local_path": "raw_data/primary/warren_buffett_letters/1959.pdf",
+      "pages": [
+        1,
+        2
+      ],
+      "document_date": "1960-02-20",
+      "date_locator": "PDF 2／汇编 8 落款",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "两页提取全文已读，定位匿名大持仓与账户差异。",
+      "limitations": "没有从持仓占比变动推断实际增持量；1959 年度及上下文尚未全量筛查。",
+      "source_sha256": "edc9e834285a9902f1def26b994d0dbbe30175c88422700158aa79ff1819600d"
+    },
+    {
+      "id": "early-1960-first",
+      "local_path": "raw_data/primary/warren_buffett_letters/1960.pdf",
+      "pages": [
+        1,
+        5
+      ],
+      "document_date": "1961-01-30",
+      "date_locator": "PDF 5／汇编 13 落款",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "首封五页提取全文已读；PDF 4 目检，Sanborn 讨论为 PDF 3—5。",
+      "limitations": "原信对监管和公平性的描述尚无原始文件独立核实；不得用本文替代 1960 年公众信息。",
+      "source_sha256": "cc8039f5759f4b1a2d57e6d7535d9160b4aec8f2e33df68df874658c0e7e3cc3"
+    },
+    {
+      "id": "early-1961-july",
+      "local_path": "raw_data/primary/warren_buffett_letters/1961-h1.pdf",
+      "pages": [
+        1,
+        3
+      ],
+      "document_date": "1961-07-22",
+      "date_locator": "PDF 3／汇编 16 落款",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "三页提取全文已读；拟议合并条款 A—F，后续协议另核。",
+      "limitations": "页首汇编误标 1960 Letter，正文与落款为 1961；私人通信首次公开日期未知。",
+      "source_sha256": "19bdaaf52eedd17164658acd8dc03af90e8106bca6754a50ab59614d00413a14"
+    },
+    {
+      "id": "early-1960-duplicate",
+      "local_path": "raw_data/primary/warren_buffett_letters/1960.pdf",
+      "pages": [
+        6,
+        8
+      ],
+      "document_date": "1961-07-22",
+      "date_locator": "PDF 8／汇编 16 落款",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "三页提取全文已读；PDF 6、8 目检，与 1961-h1.pdf 同一信件。",
+      "limitations": "重复副本不得当成独立佐证，也不能因为文件名挂为 1960 决策。",
+      "source_sha256": "cc8039f5759f4b1a2d57e6d7535d9160b4aec8f2e33df68df874658c0e7e3cc3",
+      "duplicate_of": "early-1961-july",
+      "duplicate_basis": "逐页提取文本与 1961-h1.pdf 的 1—3 页完全相同；1960.pdf 第 6、8 页图像核对正文月份及落款。"
+    },
+    {
+      "id": "bpl-goals-1967",
+      "local_path": "raw_data/primary/warren_buffett_letters/1966.pdf",
+      "pages": [
+        12,
+        15
+      ],
+      "document_date": "1967-10-09",
+      "date_locator": "PDF 12／汇编 111 页首",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "目标调整四页文本已读；12 页日期目检。",
+      "limitations": "本记录只覆盖 12—15 页；1—11 页现已分别登记为 bpl-annual-1967 与 bpl-july-1967，不重复计作本记录核读。 原始通信版本认证与首次公众可得日期未知。",
+      "source_sha256": "b9fbfbeb9ddbf9cf3e1e1c80013fd04bd54db6fb349f19ef76354bca9e270e8a"
+    },
+    {
+      "id": "bpl-annual-1968",
+      "local_path": "raw_data/primary/warren_buffett_letters/1967.pdf",
+      "pages": [
+        1,
+        5
+      ],
+      "document_date": "1968-01-24",
+      "date_locator": "PDF 1／汇编 115 页首",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "首封五页文本已读；workout 定义在 3，否认退出意向在 4，4 页目检；2026-10-09 复读 2—3 并目检 3 的两项收购，不重计为新增覆盖。",
+      "limitations": "本记录只覆盖第一封；6—8 页已另登记 bpl-july-1968。信件日期与报告年份不同，原始通信版本认证与首次公众可得日期未知。",
+      "source_sha256": "88cb9eab462da84c1a358b13488687f27dce8e3755b30dfce70fa462a76e2b97"
+    },
+    {
+      "id": "bpl-annual-1969",
+      "local_path": "raw_data/primary/warren_buffett_letters/1968.pdf",
+      "pages": [
+        1,
+        6
+      ],
+      "document_date": "1969-01-22",
+      "date_locator": "PDF 1／汇编 123 页首",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "六页文本已读；1 页收益三列、脚注与日期目检，5 页机会讨论。",
+      "limitations": "全文读取不等于全部账户与估值独立审计；随信审计不在本副本。 原始通信版本认证与首次公众可得日期未知。",
+      "source_sha256": "509539fd01f59c8fac6b09c3208683d78f8367fab493d0a90f86d3f13b5edb74"
+    },
+    {
+      "id": "bpl-may-1969",
+      "local_path": "raw_data/primary/warren_buffett_letters/1969-midyear.pdf",
+      "pages": [
+        1,
+        3
+      ],
+      "document_date": "1969-05-29",
+      "date_locator": "PDF 1／汇编 129 页首",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "三页文本已读；1 页日期、资产约数目检；确认末页署名。",
+      "limitations": "仅核信中宣布与设想，不证明兑付机制可行或后来全部执行。 原始通信版本认证与首次公众可得日期未知。",
+      "source_sha256": "c090c2f8cf1f7c4a412af045cbac7ce7bb2dce63462e4a3342f9a6406557635c"
+    },
+    {
+      "id": "bpl-may-1969-duplicate",
+      "local_path": "raw_data/primary/warren_buffett_letters/1969.pdf",
+      "pages": [
+        1,
+        3
+      ],
+      "document_date": "1969-05-29",
+      "date_locator": "PDF 1／汇编 129 页首",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "三页文本与 1969-midyear.pdf 逐页相同，不增加独立来源。",
+      "limitations": "汇编重复收录，不得把文件数量当作来源数量。 原始通信版本认证与首次公众可得日期未知。",
+      "source_sha256": "2dd960a4d761983c631609af4dff005045d7542d9ba7098eb71665008101e209",
+      "duplicate_of": "bpl-may-1969",
+      "duplicate_basis": "pypdf 提取前三页与 1969-midyear.pdf 逐页比较相同。"
+    },
+    {
+      "id": "bpl-october-1969",
+      "local_path": "raw_data/primary/warren_buffett_letters/1969.pdf",
+      "pages": [
+        4,
+        8
+      ],
+      "document_date": "1969-10-09",
+      "date_locator": "PDF 4／汇编 132 页首",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "五页文本已读；分期分配、同等信息、推荐经理和有限期协助。",
+      "limitations": "不采用未独立核验的替代经理收益数字；预计事项不等于发生。 原始通信版本认证与首次公众可得日期未知。",
+      "source_sha256": "2dd960a4d761983c631609af4dff005045d7542d9ba7098eb71665008101e209"
+    },
+    {
+      "id": "bpl-december5-1969",
+      "local_path": "raw_data/primary/warren_buffett_letters/1969.pdf",
+      "pages": [
+        9,
+        12
+      ],
+      "document_date": "1969-12-05",
+      "date_locator": "PDF 9／汇编 137 页首",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "四页文本已读，9、11 页目检；12 页只是附件清单续页。",
+      "limitations": "律师意见、审计及其他附件正文不在文件中，不能据此重建全部处分规则。 原始通信版本认证与首次公众可得日期未知。",
+      "source_sha256": "2dd960a4d761983c631609af4dff005045d7542d9ba7098eb71665008101e209"
+    },
+    {
+      "id": "bpl-december26-1969",
+      "local_path": "raw_data/primary/warren_buffett_letters/1969.pdf",
+      "pages": [
+        13,
+        16
+      ],
+      "document_date": "1969-12-26",
+      "date_locator": "PDF 13／汇编 141 页首",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "四页文本已读；13 页约 64% 分配基数及 Blue Chip 出售撤回目检；问答 9—11 核读。",
+      "limitations": "1970 年初付款是计划，最终回款、注销及个别账户未知。 原始通信版本认证与首次公众可得日期未知。",
+      "source_sha256": "2dd960a4d761983c631609af4dff005045d7542d9ba7098eb71665008101e209"
+    },
+    {
+      "id": "bpl-annual-1962",
+      "local_path": "raw_data/primary/warren_buffett_letters/1961.pdf",
+      "pages": [
+        1,
+        9
+      ],
+      "document_date": "1962-01-24",
+      "date_locator": "PDF 1 页首；汇编 17",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "九页提取全文已读；1、5 页目检，Dempster 控股与年末估值；9 为附表。",
+      "limitations": "Dow 历史回报与后续表有版本差异；估值系经理判断，非交易价格。 汇编转录身份已定位，未与原始通信认证；首次公众可得日期未知。",
+      "source_sha256": "e2c0a3647ffb60c2272227263a4966f49b632c17bccaa55a53d0481b7899adf5"
+    },
+    {
+      "id": "bpl-july-1962",
+      "local_path": "raw_data/primary/warren_buffett_letters/1961.pdf",
+      "pages": [
+        10,
+        13
+      ],
+      "document_date": "1962-07-06",
+      "date_locator": "PDF 10 页首；汇编 26",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "四页提取全文及附表已读；10 页日期目检；对照 1962-h1 全文。",
+      "limitations": "表内有疑似日期与符号误排；不以半年度结果生成新投资行动。 汇编转录身份已定位，未与原始通信认证；首次公众可得日期未知。",
+      "source_sha256": "e2c0a3647ffb60c2272227263a4966f49b632c17bccaa55a53d0481b7899adf5"
+    },
+    {
+      "id": "bpl-november-1962",
+      "local_path": "raw_data/primary/warren_buffett_letters/1961.pdf",
+      "pages": [
+        14,
+        15
+      ],
+      "document_date": "1962-11-01",
+      "date_locator": "PDF 14 页首；汇编 30",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "两页提取全文已读；14 页日期、无实质条款变化与 Dempster 预测目检。",
+      "limitations": "预计年末数字不是已实现结果；信中所附协议和承诺书不在此副本。 汇编转录身份已定位，未与原始通信认证；首次公众可得日期未知。",
+      "source_sha256": "e2c0a3647ffb60c2272227263a4966f49b632c17bccaa55a53d0481b7899adf5"
+    },
+    {
+      "id": "bpl-annual-1963",
+      "local_path": "raw_data/primary/warren_buffett_letters/1962.pdf",
+      "pages": [
+        1,
+        10
+      ],
+      "document_date": "1963-01-18",
+      "date_locator": "PDF 1 页首；汇编 32",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "十页提取全文已读；1、6、7 页目检，Dempster 任命、资产变现及借款另辨。",
+      "limitations": "未附底层审计和任命合同；整改成效及原因主要为当事人回顾。 汇编转录身份已定位，未与原始通信认证；首次公众可得日期未知。",
+      "source_sha256": "add9a682863c975c664750a4a479a8d32d143d11d1f732f257d145b74d6095c7"
+    },
+    {
+      "id": "bpl-july-1963",
+      "local_path": "raw_data/primary/warren_buffett_letters/1962.pdf",
+      "pages": [
+        11,
+        17
+      ],
+      "document_date": "1963-07-10",
+      "date_locator": "PDF 11 页首；汇编 42",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "七页提取全文已读；11、15 页目检；与 1963-h1 全文比对。",
+      "limitations": "15 页表头 November 30, 1963 与七月信及正文 June 30 冲突，不能静默改正；不将证券市值当现金。 汇编转录身份已定位，未与原始通信认证；首次公众可得日期未知。",
+      "source_sha256": "add9a682863c975c664750a4a479a8d32d143d11d1f732f257d145b74d6095c7"
+    },
+    {
+      "id": "bpl-november-1963",
+      "local_path": "raw_data/primary/warren_buffett_letters/1962.pdf",
+      "pages": [
+        18,
+        19
+      ],
+      "document_date": "1963-11-06",
+      "date_locator": "PDF 18 页首；汇编 49",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "两页提取全文已读；18 页日期与约一个月前出售经营资产的表述目检。",
+      "limitations": "约一个月前不是精确交割日；合伙协议附件未包含。 汇编转录身份已定位，未与原始通信认证；首次公众可得日期未知。",
+      "source_sha256": "add9a682863c975c664750a4a479a8d32d143d11d1f732f257d145b74d6095c7"
+    },
+    {
+      "id": "bpl-annual-1964",
+      "local_path": "raw_data/primary/warren_buffett_letters/1963.pdf",
+      "pages": [
+        1,
+        12
+      ],
+      "document_date": "1964-01-18",
+      "date_locator": "PDF 1 页首；汇编 51",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "十二页提取全文已读，含 8—12 页附录；1、8—11 页目检，Texas National 及 Dempster 逐段定位。",
+      "limitations": "电话反馈和估算分配须与公开资料分开；Dempster 证券资产与经营资产价款不可混算。 汇编转录身份已定位，未与原始通信认证；首次公众可得日期未知。",
+      "source_sha256": "7d15b9be4a8381983fce31745c15eb67726bcffd9edf966f2c3d70902d9f29d0"
+    },
+    {
+      "id": "bpl-july-1964",
+      "local_path": "raw_data/primary/warren_buffett_letters/1963.pdf",
+      "pages": [
+        13,
+        16
+      ],
+      "document_date": "1964-07-08",
+      "date_locator": "PDF 13 页首；汇编 63",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "四页提取全文已读；13 页日期、提前起草说明与表格目检；匿名买入在 14 页。",
+      "limitations": "正文称 6 月 18 日起草、后由 Bill 填入期末数字，不能把整封信当成 6 月 18 日已知；匿名公司不猜名。 汇编转录身份已定位，未与原始通信认证；首次公众可得日期未知。",
+      "source_sha256": "7d15b9be4a8381983fce31745c15eb67726bcffd9edf966f2c3d70902d9f29d0"
+    },
+    {
+      "id": "bpl-july-1962-duplicate",
+      "local_path": "raw_data/primary/warren_buffett_letters/1962-h1.pdf",
+      "pages": [
+        1,
+        4
+      ],
+      "document_date": "1962-07-06",
+      "date_locator": "PDF 1 页首；与组合包同封信",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "逐页提取文本与所指组合包页段完全相同；正文核读及图像核对使用组合包。",
+      "limitations": "重复副本不算独立证据；首次公开未知，继承原信的转录与内容限制。",
+      "source_sha256": "eab8d171066df3093d446d68993a0ec12b59e0a76449f47704e41caeec9a6f05",
+      "duplicate_of": "bpl-july-1962",
+      "duplicate_basis": "pypdf 逐页完整提取文本与 raw_data/primary/warren_buffett_letters/1961.pdf PDF 10—13 完全相同；组合包首面日期已目检。"
+    },
+    {
+      "id": "bpl-july-1963-duplicate",
+      "local_path": "raw_data/primary/warren_buffett_letters/1963-h1.pdf",
+      "pages": [
+        1,
+        7
+      ],
+      "document_date": "1963-07-10",
+      "date_locator": "PDF 1 页首；与组合包同封信",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "逐页提取文本与所指组合包页段完全相同；正文核读及图像核对使用组合包。",
+      "limitations": "重复副本不算独立证据；首次公开未知，继承原信的转录与内容限制。",
+      "source_sha256": "69de5fed7d4693a566649083a07233f78263b3d6b04e1d197dec6a4cc92483b4",
+      "duplicate_of": "bpl-july-1963",
+      "duplicate_basis": "pypdf 逐页完整提取文本与 raw_data/primary/warren_buffett_letters/1962.pdf PDF 11—17 完全相同；组合包首面日期已目检。"
+    },
+    {
+      "id": "bpl-july-1964-duplicate",
+      "local_path": "raw_data/primary/warren_buffett_letters/1964-h1.pdf",
+      "pages": [
+        1,
+        4
+      ],
+      "document_date": "1964-07-08",
+      "date_locator": "PDF 1 页首；与组合包同封信",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "逐页提取文本与所指组合包页段完全相同；正文核读及图像核对使用组合包。",
+      "limitations": "重复副本不算独立证据；首次公开未知，继承原信的转录与内容限制。",
+      "source_sha256": "17acea37bbae41b5decedafade3cb32fec1c7092ff8ad7c4e05830ddfa205a61",
+      "duplicate_of": "bpl-july-1964",
+      "duplicate_basis": "pypdf 逐页完整提取文本与 raw_data/primary/warren_buffett_letters/1963.pdf PDF 13—16 完全相同；组合包首面日期已目检。"
+    },
+    {
+      "id": "bpl-annual-1965",
+      "local_path": "raw_data/primary/warren_buffett_letters/1964.pdf",
+      "pages": [
+        1,
+        12
+      ],
+      "document_date": "1965-01-18",
+      "date_locator": "PDF 1 页首",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "十二页全文含附表已读；1 页日期目检，既有收益表核对不重计为新发现。",
+      "limitations": "匿名持仓、未披露降风险方法及收益预测不作确定事实；附件、原始通信认证与首次公开待核。 原始通信版本认证与首次公众可得日期未知。",
+      "source_sha256": "c86261cb4615c0150f5384c2545008459c2bea1bed12232e7e4669a802c32327"
+    },
+    {
+      "id": "bpl-july-1965",
+      "local_path": "raw_data/primary/warren_buffett_letters/1964.pdf",
+      "pages": [
+        13,
+        16
+      ],
+      "document_date": "1965-07-09",
+      "date_locator": "PDF 13 页首",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "四页全文已读；13 页日期目检，控制权与提前资金安排已定位。",
+      "limitations": "控制权标的此信未具名，须与后续信回查；不把私人通信当公众信息。 原始通信版本认证与首次公众可得日期未知。",
+      "source_sha256": "c86261cb4615c0150f5384c2545008459c2bea1bed12232e7e4669a802c32327"
+    },
+    {
+      "id": "bpl-november-1965",
+      "local_path": "raw_data/primary/warren_buffett_letters/1964.pdf",
+      "pages": [
+        17,
+        18
+      ],
+      "document_date": "1965-11-01",
+      "date_locator": "PDF 17 页首",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "两页全文已读；17 页目检，Berkshire 估值与新增规则说明。",
+      "limitations": "规则及承诺书附件未附；估值公平是管理人意见，原协议与参与人反馈待补。 原始通信版本认证与首次公众可得日期未知。",
+      "source_sha256": "c86261cb4615c0150f5384c2545008459c2bea1bed12232e7e4669a802c32327"
+    },
+    {
+      "id": "bpl-annual-1966",
+      "local_path": "raw_data/primary/warren_buffett_letters/1965.pdf",
+      "pages": [
+        1,
+        10
+      ],
+      "document_date": "1966-01-20",
+      "date_locator": "PDF 1 页首",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "十页全文含附表已读；1、5—7 页目检，限制纳新、接管与集中规则已定位。",
+      "limitations": "三项动作不代表已形成事前信息包；Berkshire 起始月份／价格与多年后回顾有差异；收益表不替代既有核准数据。 原始通信版本认证与首次公众可得日期未知。",
+      "source_sha256": "7a879ca9d42bcbcbbfdd7b1d7501adca465570fc5d4177b0b1d19e96b6a8cd6c"
+    },
+    {
+      "id": "bpl-july-1966",
+      "local_path": "raw_data/primary/warren_buffett_letters/1965.pdf",
+      "pages": [
+        11,
+        15
+      ],
+      "document_date": "1966-07-12",
+      "date_locator": "PDF 11 页首",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "五页全文已读；11、13 页目检，Hochschild Kohn 收购、主体与净投入口径已定位。",
+      "limitations": "未附交易合同或财报；不等同 Berkshire 直接收购，公开时间未知。 原始通信版本认证与首次公众可得日期未知。",
+      "source_sha256": "7a879ca9d42bcbcbbfdd7b1d7501adca465570fc5d4177b0b1d19e96b6a8cd6c"
+    },
+    {
+      "id": "bpl-annual-1967",
+      "local_path": "raw_data/primary/warren_buffett_letters/1966.pdf",
+      "pages": [
+        1,
+        8
+      ],
+      "document_date": "1967-01-25",
+      "date_locator": "PDF 1 页首",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "八页全文含附表已读；1—2、5 页目检，分类口径、匿名行动与来源数值冲突已记录。",
+      "limitations": "PDF 1—2 累计及复合率行与表内年度／期间不一致；4 表与 5 正文控制类别收益相差 244 美元，未裁定原始值；11 月附件未附。 原始通信版本认证与首次公众可得日期未知。",
+      "source_sha256": "b9fbfbeb9ddbf9cf3e1e1c80013fd04bd54db6fb349f19ef76354bca9e270e8a"
+    },
+    {
+      "id": "bpl-july-1967",
+      "local_path": "raw_data/primary/warren_buffett_letters/1966.pdf",
+      "pages": [
+        9,
+        11
+      ],
+      "document_date": "1967-07-12",
+      "date_locator": "PDF 9 页首",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "三页全文已读；9 页日期目检，DRC 80% 持有关系、纺织困境与预告规则变更。",
+      "limitations": "信称晚六月先起草、留空待补数字；不能把完整信当成六月已知；税务与委员会事项只是历史记录。 原始通信版本认证与首次公众可得日期未知。",
+      "source_sha256": "b9fbfbeb9ddbf9cf3e1e1c80013fd04bd54db6fb349f19ef76354bca9e270e8a"
+    },
+    {
+      "id": "bpl-july-1965-duplicate",
+      "local_path": "raw_data/primary/warren_buffett_letters/1965-h1.pdf",
+      "pages": [
+        1,
+        4
+      ],
+      "document_date": "1965-07-09",
+      "date_locator": "PDF 1 页首；与组合包同封信",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "逐页提取文本与所指组合包页段完全相同；正文与日期目检使用组合包。",
+      "limitations": "重复副本不算独立证据；首次公开未知，继承原信的转录与内容限制。",
+      "source_sha256": "0f96acc6113ffdcc464d374f2efbddc0f8625052556db3433e15960c89724f9b",
+      "duplicate_of": "bpl-july-1965",
+      "duplicate_basis": "pypdf 逐页完整提取文本与 raw_data/primary/warren_buffett_letters/1964.pdf PDF 13—16 完全相同；组合包日期已目检。"
+    },
+    {
+      "id": "bpl-july-1966-duplicate",
+      "local_path": "raw_data/primary/warren_buffett_letters/1966-h1.pdf",
+      "pages": [
+        1,
+        5
+      ],
+      "document_date": "1966-07-12",
+      "date_locator": "PDF 1 页首；与组合包同封信",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "逐页提取文本与所指组合包页段完全相同；正文与日期目检使用组合包。",
+      "limitations": "重复副本不算独立证据；首次公开未知，继承原信的转录与内容限制。",
+      "source_sha256": "601d26b208f2fb54bad9fbde9bb61431d408394d1250e45629a97edc66c53a62",
+      "duplicate_of": "bpl-july-1966",
+      "duplicate_basis": "pypdf 逐页完整提取文本与 raw_data/primary/warren_buffett_letters/1965.pdf PDF 11—15 完全相同；组合包日期已目检。"
+    },
+    {
+      "id": "bpl-july-1967-duplicate",
+      "local_path": "raw_data/primary/warren_buffett_letters/1967-h1.pdf",
+      "pages": [
+        1,
+        3
+      ],
+      "document_date": "1967-07-12",
+      "date_locator": "PDF 1 页首；与组合包同封信",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "逐页提取文本与所指组合包页段完全相同；正文与日期目检使用组合包。",
+      "limitations": "重复副本不算独立证据；首次公开未知，继承原信的转录与内容限制。",
+      "source_sha256": "8f7483345ec6cf8c4e67545568df0885764a38931caf6edc42ad7f1025922c7c",
+      "duplicate_of": "bpl-july-1967",
+      "duplicate_basis": "pypdf 逐页完整提取文本与 raw_data/primary/warren_buffett_letters/1966.pdf PDF 9—11 完全相同；组合包日期已目检。"
+    },
+    {
+      "id": "bpl-july-1968",
+      "local_path": "raw_data/primary/warren_buffett_letters/1967.pdf",
+      "pages": [
+        6,
+        8
+      ],
+      "document_date": "1968-07-11",
+      "date_locator": "PDF 6／汇编 120 页首；PDF 8 署名",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-09",
+      "reviewer": "Codex",
+      "scope": "三页正文、表格及脚注全文读取并逐页目检：集中与估值口径、DRC 发债及股权、并购热潮的间接受益和税务估计。",
+      "limitations": "信中所附 DRC 首份年报和 Mr. May 文章不在本副本；本轮另取得的是后一期 DRC 年报，不能代替缺失附件。收益表未独立重算；私人通信的原始版本及首次公开日期未知。",
+      "source_sha256": "88cb9eab462da84c1a358b13488687f27dce8e3755b30dfce70fa462a76e2b97"
+    },
+    {
+      "id": "bpl-july-1968-duplicate",
+      "local_path": "raw_data/primary/warren_buffett_letters/1968-h1.pdf",
+      "pages": [
+        1,
+        3
+      ],
+      "document_date": "1968-07-11",
+      "date_locator": "PDF 1 页首；日期目检使用相同正文的组合包 PDF 6",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-09",
+      "reviewer": "Codex",
+      "scope": "pypdf 逐页提取的三页完整文本与 1967.pdf PDF 6—8 完全相同；正文、表格和署名目检使用组合包。",
+      "limitations": "重复副本不算独立证据，沿用主记录的缺失附件、版本与公开时间限制。",
+      "source_sha256": "5d6115f278a53f623b35d685b65fa9a1b279285cbf39821828251546cc945f9e",
+      "duplicate_of": "bpl-july-1968",
+      "duplicate_basis": "pypdf 对 1968-h1.pdf 全三页与 1967.pdf PDF 6—8 完整提取文本逐页相等；组合包三页已目检。"
+    },
+    {
+      "id": "dexter-1993-excerpt",
+      "local_path": "raw_data/primary/warren_buffett_letters/1993.pdf",
+      "pages": [
+        2,
+        5
+      ],
+      "document_date": "1994-03-01",
+      "date_locator": "https://www.berkshirehathaway.com/letters/1993.html 末尾落款；本地副本无落款，已对照 Dexter 段与收益表接续",
+      "public_at": null,
+      "public_at_status": "unknown",
+      "reviewed_at": "2026-10-08",
+      "reviewer": "Codex",
+      "scope": "PDF 2—5 文本及 3—5 图像已核，包含股票发行、Dexter 收购及卖方偏好；官方对应段落与末尾落款已对照，未审核全信。",
+      "limitations": "本地第 5 页在 Kirby 行截断，完整正文须查官方 HTML。1994 年回顾不等于 1993 年事前资料；原合同、最初承诺日、独立财务及首次公开时间仍缺。",
+      "source_sha256": "6720bf552ead3ea3ba051a8fbb9a4754dc90211eb3999382059c1282df364c92"
+    }
+  ],
+  "entries": [
+    {
+      "id": "1977-capital-cities-noncontrol",
+      "kind": "topic",
+      "chain_id": "capital-cities",
+      "split_reason": "非控股权益购买与控制权的用途形成明确取舍，区别于 WPC 的买价和波动题；1985 以后交易不倒灌此节点。需补独立估值和事前财务后才能成篇。",
+      "title": "喜欢一家企业，为什么不必把它买下来自己管？",
+      "years": [
+        1977
+      ],
+      "status": "source_located",
+      "gaps": "缺分笔交易日、事前财报、市场价格、可比资产交易及治理记录。信中约两倍的成本比较是当事方估计；1978-03-14 落款不是 1977 年公众已知，亦不同于后来 Capital Cities／ABC 交易。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1977-cypress-independent-operations",
+      "kind": "topic",
+      "chain_id": "cypress-integration",
+      "split_reason": "新收购后的不合并安排，与 National Indemnity 既有 California 团队整改不是同一动作；1978—1980 表现作为后续检验，不另计三题。",
+      "title": "收购了同类业务，为什么还让两个团队分开经营？",
+      "years": [
+        1977,
+        1978,
+        1979,
+        1980
+      ],
+      "status": "source_located",
+      "gaps": "缺原收购协议、实际买方层级、购买价、收购前准备金与资本资料、两种营销渠道及授权安排。原文约 1,250 万美元是 1977 年业务量，不是收购价；具体承诺日未知。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1978-drc-merger",
+      "kind": "topic",
+      "chain_id": "berkshire-ownership-structure",
+      "split_reason": "1978-12-30 的 DRC 合并是独立交易，不能与早先拟议、1975 终止或 1983 Blue Chip 合并混同；比较报表重述不把行动提前到 1977。",
+      "title": "把关联企业合在一起，怎样判断股东真正得到了什么？",
+      "years": [
+        1978
+      ],
+      "status": "source_located",
+      "gaps": "缺原合并协议、换股比率与估值、董事会和股东材料、少数股东视角。此前拟合并和 1975 终止不能直接当作本次方案；完成日不是最初决策或公众获知日。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1979-surety-reinsurance-entry",
+      "kind": "topic",
+      "chain_id": "surety-reinsurance",
+      "split_reason": "明确的 1979 年末新领域进入与客户筛选问题，区别于既有业务缩量；1969 保证业务失败不自动证明同产品或直接纠错因果。",
+      "title": "进入一个相邻业务，怎样限制自己还不了解的风险？",
+      "years": [
+        1979
+      ],
+      "status": "source_located",
+      "gaps": "缺再保险合同、承保主体、责任限额、定价和当年客户记录。1977 信曾回顾 1969 保证业务失误，但未证明两者为同一产品、同一团队或有直接纠错因果。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1980-geico-additional-investment",
+      "kind": "topic",
+      "chain_id": "geico",
+      "split_reason": "信件明确记载当年追加投入，不只依据持股比例推断；危机后追加的价格、权利与经理依赖不同于 1976 救助、1983 交售或 1995 控股。尚缺独立截点和事前信息包。",
+      "title": "企业走出危机后，继续加仓需要重新证明什么？",
+      "years": [
+        1980
+      ],
+      "status": "source_located",
+      "gaps": "缺逐笔价格、交易日、追加前最新财务、保险监管特别命令与投票安排。约 4,700 万美元是累计成本，不是 1980 单年投入；盈利能力数字是管理层估计，不是可分配现金或保证收益。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1980-iowa-underwriting-exit",
+      "kind": "topic",
+      "chain_id": "homestate-insurance",
+      "split_reason": "单点停写、公司合并与保留其他 homestate 单位形成模式检验问题；与 Home & Auto 的 Miami 扩张、存量责任相关但不同主体及经营模式，原监管记录仍待补。",
+      "title": "同一经营模式有成有败，应该退出到哪一层？",
+      "years": [
+        1980
+      ],
+      "status": "source_located",
+      "gaps": "缺停写及合并的监管文件、存量保单和准备金、各州单位可比数据与备选整改方案。信中多年亏损为当事方概述，具体执行主体、日期和责任转移须另核。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1980-rockford-bank-disposition",
+      "kind": "topic",
+      "chain_id": "rockford-bank",
+      "split_reason": "1980 有处置方案演变及实际换股完成；重点是监管期限下的退出方式与股东选择，不是因业务差而卖出。早先分拆计划、申请受理及完成不重复计数。",
+      "title": "必须退出一项好业务时，怎样选择对股东的交付方式？",
+      "years": [
+        1980
+      ],
+      "status": "source_located",
+      "gaps": "缺交换要约、完整招股书、具体监管命令和可执行出售报价。年信对董事交叉任职限制的解释尚未独立核准；1979 信把法案年份写为 1969，GAO 官方摘要对应 1970 修正案，保留差异而不改原件。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1974-home-auto-exit-repair",
+      "kind": "topic",
+      "chain_id": "home-auto",
+      "split_reason": "区别于 1971 收购与复制扩张：已出现实际撤出、保单尾部义务和新的纠错责任。1975—1980 换经理、合同及业务结构调整先并为后续检验，不按年计新题；独立事前信息包仍待补。",
+      "title": "停止扩张之后，为什么损失还会继续？",
+      "years": [
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980
+      ],
+      "status": "source_located",
+      "gaps": "缺撤出决定原件、监管与保单条款、分地区准备金及整改前资料。管理层对失误和修复效果的解释未独立证实；不能由退出后继续亏损推断退出无效。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1975-waumbec-acquisition",
+      "kind": "topic",
+      "chain_id": "berkshire-textile",
+      "split_reason": "检验 1975 年收购时继续配置资源的依据，与 1985 关闭剩余纺织业务不同；1976 整合问题、1979 自我修正和 1980 Waumbec 停产作为后续反证，不各计新篇。",
+      "title": "产能闲置时买下工厂，怎样判断自己能把它用好？",
+      "years": [
+        1975,
+        1976,
+        1979,
+        1980
+      ],
+      "status": "source_located",
+      "gaps": "缺原收购协议、承诺日、价格与收购前独立财务、工人及卖方视角。同期宏观资料不代表 Waumbec；次年经营问题不能塞入收购前信息包。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1976-kw-products-acquisition",
+      "kind": "topic",
+      "chain_id": "kw-products",
+      "split_reason": "独立资产收购，检验经营价值与集团附加条件是否被混同；行动发生在 1976-01-06，不能按披露所载年报归入 1975。原协议缺失，仍只是定位候选。",
+      "title": "一项收购对集团有额外好处，就说明业务值得买吗？",
+      "years": [
+        1976
+      ],
+      "status": "source_located",
+      "gaps": "原协议、现金／票据构成、价格、标的独立盈利与替代机会未取得；尚不具备练习的完整事前信息包。本地 1975 副本恰好漏掉该收购段，须读扫描原页。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1976-kaiser-distribution-investment",
+      "kind": "topic",
+      "chain_id": "kaiser-distribution",
+      "split_reason": "新的发行人和资产分配安排，投资者承受证券分配、剩余义务与时间风险；与 Texas National 可对照但不是同一交易。预计次年分配不计成第二个已执行节点。",
+      "title": "公司宣布分配资产后买入，还需要判断哪些风险？",
+      "years": [
+        1976
+      ],
+      "status": "source_located",
+      "gaps": "缺 Kaiser 原分配方案、代理材料、权利与剩余义务、交易日价格和实际分配。Berkeley 检索入口访问受限，未将搜索摘要当原件；不把预计 1977 分配写成已兑现。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1970-tax-exempt-bond-selection",
+      "kind": "topic",
+      "chain_id": "partnership-exit",
+      "split_reason": "区别于 1969 是否结束代客管理；新问题是收款合伙人的期限、现金需求与合同选择。只确认购债协助政策，不把计划当成交。",
+      "title": "拿到清算款，能否照着买同样的长期债券？",
+      "years": [
+        1970
+      ],
+      "status": "source_located",
+      "gaps": "私人通信原始版本与首次公开日未知；缺合伙人实际约束、债券原条款及成交记录。纽约联储月刊只支持同期市场变化，具体出版日待核，不默认在通信日前可得。与 1969 结束代客管理是不同取舍。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1971-home-auto-acquisition",
+      "kind": "topic",
+      "chain_id": "home-auto",
+      "split_reason": "收购、补资本、初期区域扩张及信息系统问题先合为一条经营复制链；1974 实际撤出另定位为退出责任题，后续换经理与合同调整仍不按年拆篇。两个候选均须另补事前信息包。",
+      "title": "买到一个好经营者，业务就能复制到其他城市吗？",
+      "years": [
+        1971,
+        1972,
+        1973
+      ],
+      "status": "source_located",
+      "gaps": "缺原合同、最早承诺时点、收购前法定财报及分地区记录；备选方案仍待核。1973 本地转载漏掉系统正在纠正一句，须看原年报 PDF 4；整改完成日及效果未知。三年先研究为一条链，不算三篇。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1972-insurance-underwriting-discipline",
+      "kind": "topic",
+      "chain_id": "national-indemnity-underwriting",
+      "split_reason": "1972—1980 缩量、提价、合同变化、业务回升与对经理的组织承诺合为连续承保取舍，不按年重复计数；与 1967 控股收购、特定公司或市场退出不同。",
+      "title": "利润很好时，为什么可能需要少做生意？",
+      "years": [
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980
+      ],
+      "status": "source_located",
+      "gaps": "缺分险种定价、损失发展与监管报表，管理层对价格不足的解释尚未独立验证。1972 年 10 月问卷报道反映受访预期，不代表全行业或实际后果，也不能用于更早截点。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1973-berkshire-long-term-financing",
+      "kind": "topic",
+      "chain_id": "berkshire-parent-financing",
+      "split_reason": "1972 年报记载的是 1973 期后融资，不能挂 1972；与 1967 DRC 不同主体和契约。1980 是另一笔发行，当前先作相同提前备资问题的对照，不增加同质候选。",
+      "title": "提前备好长期资金，要付出哪些灵活性代价？",
+      "years": [
+        1973,
+        1980
+      ],
+      "status": "source_located",
+      "gaps": "缺原票据协议、同期现金安排、资本约束和可执行替代报价。附注摘要不是完整合同；不能把资金专指 Washington Post，更不能按文件名误记为 1972 借款。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1973-washington-post",
+      "kind": "case",
+      "chain_id": "1973-washington-post",
+      "split_reason": "既有完整练习；独立截点与相关年份由案例原始字段读取，不重复维护。",
+      "title": "报价低，是否就值得买？",
+      "years": [
+        1972,
+        1973,
+        1974,
+        1985
+      ],
+      "status": "case_available",
+      "gaps": "缺少逐笔交易、真实报价日与完整分部估值；约 1 亿美元是事后回顾中的情境约数，不提供精确目标价。；1972 年报首次公开日未核实；已保存第三方扫描件并核对引用页，未完成与官方受限下载的逐页比对。；Broadcasting 已保存社区档案扫描件，核读印刷页 9 栏目、16—17 主报道及 16—18 相关背景；未与访问受限的 World Radio History 文件比对字节。双方陈述不等于事实裁决，未完成截至 6 月的全部牌照与立法进展核查。；没有完整 1973—1974 年经营表，Buffett 对价值增长的解释未被独立复算；不把后来的市值上涨当作检验通过。；未重建整笔投资股息、赎回、税费和后续退出现金流，不计算 IRR，也不假定永久不变的持仓。；原文核对不等于独立人工审阅，本案例尚待目标读者试读。",
+      "cutoff_year": 1973
+    },
+    {
+      "id": "1985-textile-exit",
+      "kind": "case",
+      "chain_id": "berkshire-textile",
+      "split_reason": "既有完整练习；独立截点与相关年份由案例原始字段读取，不重复维护。",
+      "title": "一门生意，还值得继续吗？",
+      "years": [
+        1978,
+        1984,
+        1985,
+        1986
+      ],
+      "status": "case_available",
+      "gaps": "缺少完整逐年经营现金流、内部资本预算、全部买家接洽和员工安置档案，不给出最优退出日或节省金额。；股东信中的归因属于 Buffett 的解释，不能证明低工资进口是唯一原因；同期评论提供另一种政策与责任视角，不构成因果定论。；1978、1984 年信件的首次公开日期未确认，所以相关卡片明示为教学重建资料。；本地 1984、1985 年 PDF 不完整，已保留原件并登记；本案相关章节对照官方 HTML 使用。；原文核对不等于独立人工审阅，本案例尚待目标读者试读。",
+      "cutoff_year": 1985
+    },
+    {
+      "id": "2008-goldman-capital",
+      "kind": "case",
+      "chain_id": "2008-goldman-capital",
+      "split_reason": "既有完整练习；独立截点与相关年份由案例原始字段读取，不重复维护。",
+      "title": "一份危机中的融资邀约",
+      "years": [
+        2008,
+        2011,
+        2013
+      ],
+      "status": "case_available",
+      "gaps": "没有公开的完整私人尽调档案，不能重现 Buffett 当日所知全部信息。；未建立逐笔含税现金流和认股权证最终退出模型，因此不发布整笔交易 IRR 或可复制年化收益。；案例中未成交的选择只有取舍讨论，没有假造收益轨迹。；本案例经过原文与时序核对，尚未经过独立人工审阅和目标读者试读。",
+      "cutoff_year": 2008
+    },
+    {
+      "id": "2014-tesco-reassessment",
+      "kind": "case",
+      "chain_id": "tesco",
+      "split_reason": "既有完整练习；独立截点与相关年份由案例原始字段读取，不重复维护。",
+      "title": "Tesco：持有的依据变了，要不要退出？",
+      "years": [
+        2013,
+        2014,
+        2015
+      ],
+      "status": "case_available",
+      "gaps": "本案例只完成 2014 更正公告后的教学时点；2013 年的管理信心变化仍缺完整同期信息包，不冒充第二个完成案例。；没有逐笔交易、9 月剩余股数、当天成交报价及完整估值；不认定 Buffett 当日采取哪个选项，不提供最优仓位或卖点。；原信只证实写信时已退出，最后一笔日期未知；未核全部股息、税费、汇率和买卖现金流，不计算 IRR。；Kantar 正文可核，但当期面板微观数据与完整方法附件未取得；份额、市场金额、公司利润和现金流不等同。；公司中期结果标注 unaudited，核查情况为公司转述；后续仍有修订，未取得 Deloitte 内部报告或完成全套财务、法律分析。；六份来源经过本轮指定范围核读；独立人工审阅与真实读者试读尚未完成。",
+      "cutoff_year": 2014
+    },
+    {
+      "id": "1958-commonwealth-exit",
+      "kind": "topic",
+      "chain_id": "1958-commonwealth-exit",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。",
+      "title": "仍看好一家银行，为什么把整块持仓卖给别人？",
+      "years": [
+        1957,
+        1958
+      ],
+      "status": "source_located",
+      "gaps": "补银行原始经营资料、买卖与新机会记录；估值为当事人判断。信末为 1959-02-11，首次公开日未知，不能作 1958 年公众信息。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1960-sanborn-separation",
+      "kind": "topic",
+      "chain_id": "1960-sanborn-separation",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。",
+      "title": "资产看起来便宜，怎样才能让价值兑现？",
+      "years": [
+        1958,
+        1959,
+        1960
+      ],
+      "status": "source_located",
+      "gaps": "补年报、股东文件、监管原文及管理层视角；原信对方案公平和争议的陈述尚未独立核验。1960.pdf 含两封不同日期的信，不整体视为当年已公开。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1961-partnership-merger-terms",
+      "kind": "topic",
+      "chain_id": "partnership",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。",
+      "title": "把不同合伙企业合为一体，条款怎样对不同出资人公平？",
+      "years": [
+        1961,
+        1962,
+        1963,
+        1965
+      ],
+      "status": "source_located",
+      "gaps": "补原协议、同意程序、实际生效与合伙人反馈。此信为私人通信，公开时间未知；1960.pdf 的重复页不算第二来源，不能把提案直接说成已完成。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1983-nfm-control",
+      "kind": "topic",
+      "chain_id": "1983-nfm-control",
+      "split_reason": "2026-10-09 独立性审查：保留独立研究；收购与留任管理先合为同一控制权／授权选择，不拆两篇。缺原协议、卖方及独立经营资料；角色和承诺日未定，不批准互动写作。见 doc/research-multi-decision-1983-1989.md。",
+      "title": "取得多数权益之后，为什么保留原管理团队？",
+      "years": [
+        1983
+      ],
+      "status": "source_located",
+      "gaps": "补购买协议、价格与同期经营、卖方及家族治理资料。原信是买方自述；未单独核公开时间。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1983-blue-chip-merger",
+      "kind": "topic",
+      "chain_id": "1983-blue-chip-merger",
+      "split_reason": "2026-10-09 独立性审查：保留关联交易公平的独立研究，暂缓互动；须先固定一方股东／董事角色，补代理材料、换股依据和实际权利，不由集团收益或投票支持推定本方公平。见 doc/research-multi-decision-1983-1989.md。",
+      "title": "关联企业合并，谁来判断换股安排是否公平？",
+      "years": [
+        1983
+      ],
+      "status": "source_located",
+      "gaps": "补合并协议、换股定价、独立意见及异议渠道；不能从投票结果反推公平。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1983-geico-proportional-tender",
+      "kind": "topic",
+      "chain_id": "geico",
+      "split_reason": "2026-10-09 独立性审查：保留公司股东参与要约的独立研究，区别于危机投资和控制权收购；先核资格、价格、权益变化与当期公司条件，不能给个人投资者假设相同权利。见 doc/research-multi-decision-1983-1989.md；未批准写作。",
+      "title": "卖掉一部分股票，为什么持股比例可以不变？",
+      "years": [
+        1983
+      ],
+      "status": "source_located",
+      "gaps": "补要约文件、定价、当时税务和资本安排，明确本节点不同于危机买入或取得全资控制。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1989-gillette-preferred",
+      "kind": "topic",
+      "chain_id": "negotiated-preferred",
+      "split_reason": "2026-10-09 独立性审查：先作与 USAir 的证券选择／机会成本对照，不承诺独立成篇；保留候选，不把两笔交易合成一笔。取得同期估值、普通股替代可得性及独立条款后再裁定教学增量。见 doc/research-multi-decision-1983-1989.md。",
+      "title": "看好一家企业，应该买普通股还是谈判取得另一种证券？",
+      "years": [
+        1989
+      ],
+      "status": "source_located",
+      "gaps": "补原合同、同期经营、估值与谈判条件；不能将当事人的回报预期写成已保证结果。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1989-champion-preferred",
+      "kind": "topic",
+      "chain_id": "negotiated-preferred",
+      "split_reason": "2026-10-09 独立性审查：先作与 USAir 的周期／支付能力对照，不承诺独立成篇；原候选保留。须补纸业同期压力和原条款，只有行业名不同不算教学增量；未批准互动写作。见 doc/research-multi-decision-1983-1989.md。",
+      "title": "相似的优先股条款，能应付不同的经营风险吗？",
+      "years": [
+        1989
+      ],
+      "status": "source_located",
+      "gaps": "补纸业周期、同期财报与原合同；若独立学习问题不足，则合并为对照阅读，不重复计数。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1989-berkshire-zero-coupon",
+      "kind": "topic",
+      "chain_id": "1989-berkshire-zero-coupon",
+      "split_reason": "2026-10-09 独立性审查：保留发行人融资的独立研究，与三笔优先股投资者视角分开；回售、赎回、稀释和现金利息分别检验，不推定发债专用于某笔投资。缺原发行文件和融资备选，未批准写作。见 doc/research-multi-decision-1983-1989.md。",
+      "title": "现在不付现金利息，是否意味着融资便宜？",
+      "years": [
+        1989
+      ],
+      "status": "source_located",
+      "gaps": "补发行文件、融资替代方案与偿付约束；税务描述限于历史，不作当前建议。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1969-partnership-wind-down",
+      "kind": "case",
+      "chain_id": "partnership",
+      "split_reason": "以 1969-05-29 管理人提出下一阶段方案为独立截点；后续分配与先前目标调整是同案前后检验，不拆成多篇。",
+      "title": "还能按原来的承诺继续管理吗？",
+      "years": [
+        1967,
+        1968,
+        1969,
+        1970
+      ],
+      "status": "case_available",
+      "gaps": "私人信件为用户汇编副本，署名与日期按所读范围核对；原始通信版本认证及首次公众可得时间仍未完成。；未取得律师意见、个别协议条款、审计与账户流水；不提供历史或现行法律税务结论，不宣称每一过渡承诺都已兑现。；没有 workout 具体头寸和监管因果证据；FTC 只用于复盘背景，不能证明某项措施造成 BPL 损失。；不计算继续管理、提前收尾或改换策略的反事实收益；64% 是拟议初次分配基数，不是回报率。；终结日期、全部实际付款和每位合伙人的选择未知；Berkshire 后来的结果不作为选择受限股份的事前证明。；本轮核读不等于独立人工审阅或真实读者试读。",
+      "cutoff_year": 1969
+    },
+    {
+      "id": "1972-sees-purchase",
+      "kind": "topic",
+      "chain_id": "1972-sees-purchase",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。",
+      "title": "为品牌付出高于有形资产的价格，依据是什么？",
+      "years": [
+        1972
+      ],
+      "status": "source_located",
+      "gaps": "首次可行性检查已完成，尚非完整案例。已定位协议目录，但收购及贷款合同正文、See’s 收购前独立财报、同期行业反证仍缺；不把交割日当作最初承诺日，不把次年抵押条款或几十年后现金流前移。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1976-geico-rescue",
+      "kind": "topic",
+      "chain_id": "geico",
+      "split_reason": "分别研究危机投资、回购要约或控制权收购，权利与问题不同；完整案例仍须独立补证。",
+      "title": "接近失败的保险公司，还能保有竞争优势吗？",
+      "years": [
+        1976
+      ],
+      "status": "source_located",
+      "gaps": "已有 1975 年财务基线，尚非完整案例。仍缺秋季原招股书全文、最终资格／期限与认购前最新财务；馆藏目录不是招股书正文。申报日期记载不同，SEC 条目仅文本核读、原页目检受限。1976 年报次年披露；私人信首次公开时间未知且原件链待核，其他出资方及保户视角仍缺。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1988-coca-cola-purchase",
+      "kind": "topic",
+      "chain_id": "1988-coca-cola-purchase",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。",
+      "title": "想长期持有一家好公司，买入时还要判断什么？",
+      "years": [
+        1988
+      ],
+      "status": "source_located",
+      "gaps": "补当年公司经营、装瓶体系、竞争与价格窗口；持有期中的估值变化另设时点。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1989-usair-preferred",
+      "kind": "topic",
+      "chain_id": "negotiated-preferred",
+      "split_reason": "2026-10-09 独立性审查见 doc/research-multi-decision-1983-1989.md；作为三笔优先股比较主案。首次可行性包 doc/research-1989-usair.md 已补发行人 1988 年报节选、合同附件路径及同期背景；仍缺原合同、最新财务与承诺时信息边界，暂缓承诺前互动写作。后续停息、失败出售尝试及恢复支付不另计新篇，下一深度题为 BNSF。",
+      "title": "优先股的保护，能覆盖哪些经营风险？",
+      "years": [
+        1989,
+        1994
+      ],
+      "status": "source_located",
+      "gaps": "首次可行性包已交，暂缓承诺前互动写作，尚非完整案例。1988 年报只是节选，不是 1989 最新财务；合同目录不是合同正文，仍缺原条款、承诺／交割与首次公开时间、可执行替代条件。回收预期不是保本承诺，1994 减值不是最终归零；最终退出和精确现金流未核。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1991-salomon-intervention",
+      "kind": "case",
+      "chain_id": "1991-salomon-intervention",
+      "split_reason": "已形成接任提议的教学重建练习；接任意向、正式任职、限制调整分阶段复盘。1987 投资与 1992 和解、交接只是关联，不拆多篇；薪酬及缩表仍待原件补证。",
+      "title": "要不要从投资人变成危机管理者？",
+      "years": [
+        1987,
+        1991,
+        1992
+      ],
+      "status": "case_available",
+      "gaps": "接任前情境为明确标示的教学重建，未取得全部内部材料；8 月 15 日不是声称发现的一次真实会议或私人决定时刻。；没有董事会原始授权、完整来函或潜在替代经理承诺；选项为附条件提议，不是法律操作或事实上的表决记录。；没有逐日流动性、客户变化和完整财务资料；不计算拯救概率、投资回报、最优等待时间或反事实破产损失。；年信是当事人解释；政府也是事件参与者。不同机构材料中的公司自述不能重复计作独立证据。；本地 1991 年信在第 15 页截断；已核相关段落以官方 HTML 对照，未使用缺失内容作无来源判断。；不把未经认证的薪酬、缩表报告转录纳入已核结论；母公司与证券子公司的任期不混用。；独立人工史料审阅与目标读者试读尚未开展。",
+      "cutoff_year": 1991
+    },
+    {
+      "id": "1993-dexter-stock-payment",
+      "kind": "topic",
+      "chain_id": "1993-dexter-stock-payment",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。",
+      "title": "Dexter：看好一家制鞋企业，是否值得用自己的股权去换？",
+      "years": [
+        1993
+      ],
+      "status": "source_located",
+      "gaps": "暂缓成篇：仍缺最初承诺日期、原合同及收购前独立财务。卖方信两页日期不同，公开时间未核；劳工条目不是完整裁定，FTC 等待期终止也不是签约日。本地 1993 PDF 截断。保留候选，下一篇先评估 GEICO。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1995-geico-full-control",
+      "kind": "topic",
+      "chain_id": "geico",
+      "split_reason": "分别研究危机投资、回购要约或控制权收购，权利与问题不同；完整案例仍须独立补证。",
+      "title": "已经拥有大量股权，为什么还要购买剩余部分？",
+      "years": [
+        1995,
+        1996
+      ],
+      "status": "source_located",
+      "gaps": "补公告、交割日、少数股东条件、监管资本和承保计划，不能只把浮存金称为免费资金。",
+      "cutoff_year": null
+    },
+    {
+      "id": "2002-genre-derivatives-runoff",
+      "kind": "topic",
+      "chain_id": "2002-genre-derivatives-runoff",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。",
+      "title": "不想继续的业务，为什么不能立刻关掉？",
+      "years": [
+        2002
+      ],
+      "status": "source_located",
+      "gaps": "补出售尝试、合约期限、担保、抵押和实际退出现金流；分别核查母公司和子公司的风险。",
+      "cutoff_year": null
+    },
+    {
+      "id": "2008-conocophillips-cycle",
+      "kind": "topic",
+      "chain_id": "2008-conocophillips-cycle",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。",
+      "title": "长期看好能源，为什么仍可能在买价上犯错？",
+      "years": [
+        2008
+      ],
+      "status": "source_located",
+      "gaps": "补交易窗口、当时能源曲线、公司资产与成本；不用全年价格反推某日可知信息。",
+      "cutoff_year": null
+    },
+    {
+      "id": "2009-bnsf-cash-and-stock",
+      "kind": "topic",
+      "chain_id": "2009-bnsf-cash-and-stock",
+      "split_reason": "2026-10-09 可行性裁定通过，正文与互动草稿 v2 已写入 content/cases/2009-bnsf-cash-and-stock/，状态 draft。2009-11-02 董事会批准前教学重建与同期公众资料分层，排除未共享预测；2010 交割只作后续，不另计案例。作者逐卡自审已交问题清单与修订，仍为候选；独立审阅与试读待完成，不生成审核回执。",
+      "title": "看好一家铁路，现金与换股的代价该怎样算？",
+      "years": [
+        2009,
+        2010
+      ],
+      "status": "source_located",
+      "gaps": "作者自审已纠正引用页、付款时态及迁移题偏向；独立审阅与试读仍未完成，未生成审核回执。私人估值和当日资金压力表未取得，不给唯一正确买价或保证回报。BNSF 四套内部预测未提供给 Berkshire，不放入事前卡；Berkshire 三季报 11-06 才发布，不能倒灌到 11-02。签署后不能无条件退出；不把全现金假设当现成选项。",
+      "cutoff_year": null
+    },
+    {
+      "id": "2016-pcc-normalized-earnings",
+      "kind": "topic",
+      "chain_id": "2016-pcc-normalized-earnings",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。",
+      "title": "企业和经理都很好，为什么收购仍可能付贵了？",
+      "years": [
+        2016,
+        2020
+      ],
+      "status": "source_located",
+      "gaps": "补 2015—2016 交易及航空产业预期，再看后续冲击；不让疫情成为唯一归因。",
+      "cutoff_year": null
+    },
+    {
+      "id": "2016-apple-position-evolution",
+      "kind": "topic",
+      "chain_id": "2016-apple-position-evolution",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。",
+      "title": "同一个股票代码，是否代表同一个人的同一笔决定？",
+      "years": [
+        2016,
+        2018,
+        2020
+      ],
+      "status": "source_located",
+      "gaps": "补各阶段决策主体、披露日期、价格和经营判断；不能将仓位变化自动解释成看空。",
+      "cutoff_year": null
+    },
+    {
+      "id": "2020-berkshire-buybacks",
+      "kind": "topic",
+      "chain_id": "2020-berkshire-buybacks",
+      "split_reason": "已有动作与学习问题定位；是否独立成篇仍取决于事前信息与替代行动补证。",
+      "title": "买自己的股票，还是保留资金给其他机会？",
+      "years": [
+        2020
+      ],
+      "status": "source_located",
+      "gaps": "补逐期回购价格、授权、当时业务风险与现金要求；不能以年末结果证明每笔回购都合理。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1957-general-workout-allocation",
+      "kind": "unresolved",
+      "chain_id": "partnership-allocation",
+      "split_reason": "暂未确定可以独立还原的单一决策时点，不拆成年度完成案例。",
+      "title": "市场下跌后调整一般低估证券与特殊情境配置",
+      "years": [
+        1957
+      ],
+      "record": "1957 文件回顾两类配置比例变化，但没有列明全部标的、交易时点与现金流。",
+      "actor": "Buffett 管理的早期合伙企业；各账户动作待核",
+      "decision_period": "1957 年回顾，具体调整日期未知",
+      "date_precision": "year",
+      "gaps": "缺当时逐项机会集、买卖与申赎归因；比例变化不自动等于一次主动交易。",
+      "reason": "有配置叙述，但尚不能建立独立事前信息包；留作内部线索，不进入候选卡或完整案例数。",
+      "sources": [
+        {
+          "local_path": "raw_data/primary/warren_buffett_letters/1957.pdf",
+          "locator": "PDF 1，Our Activities in 1957；PDF 2，Interpretation of results"
+        }
+      ],
+      "status": "lead",
+      "cutoff_year": null
+    },
+    {
+      "id": "1961-dempster-control",
+      "kind": "topic",
+      "chain_id": "dempster",
+      "split_reason": "新动作是从被动持仓取得控制；与后来的经理更换和资产出售所需权利、备选路径不同。",
+      "title": "资产便宜，是否值得从小股东变成经营控制者？",
+      "years": [
+        1961
+      ],
+      "status": "source_located",
+      "gaps": "补原要约、董事会与资产资料及当地视角；平均持仓成本不是单笔成交价。汇编未经原始通信认证，私人信息与首次公开时间未知；NPS 后来史述的控制年份与信件不一致，不能静默合并。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1962-dempster-management-change",
+      "kind": "topic",
+      "chain_id": "dempster",
+      "split_reason": "取得控制后的新治理行动；检验原团队失效后任命新经理的条件，不用后来整改结果代替事前依据。",
+      "title": "已经取得控制权，原团队没有改善，什么时候该换人？",
+      "years": [
+        1962
+      ],
+      "status": "source_located",
+      "gaps": "补任命与激励合同、原管理层反馈、整改前预算和员工记录；改善主要来自事后自述，不证明换人时成功可预知，也不把库存减少全写成销售回款。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1963-dempster-operating-sale",
+      "kind": "topic",
+      "chain_id": "dempster",
+      "split_reason": "经营改善后的出售与组织形式取舍；不是简单重复当初买入，保留证券资产与经营资产主体须分清。",
+      "title": "业务恢复盈利后，为什么还要考虑卖掉经营资产？",
+      "years": [
+        1963
+      ],
+      "status": "source_located",
+      "gaps": "补买卖协议、实际交割、税务原件与当地就业安排；约每股 80 美元的回顾包括证券组合，不是纯经营资产成交价或已收现金。SEC 登记摘要可补买方主体与拟融资，不能证明融资完成。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1962-texas-national-workout",
+      "kind": "topic",
+      "chain_id": "texas-national",
+      "split_reason": "独立标的与交易时间风险；三种证券及分次支付合为同一候选，不拆为三个案例。",
+      "title": "收购已宣布却迟迟不交割，还值得继续等吗？",
+      "years": [
+        1962,
+        1963
+      ],
+      "status": "source_located",
+      "gaps": "补当时公告、委托书、IRS 裁定、逐笔价格及现金流；电话反馈的可得性须单列。同期法院与监管记录属后续检验，不能据此推定买入时已知、原告主张成立或交易整体违法。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1962-partnership-workout-borrowing",
+      "kind": "unresolved",
+      "chain_id": "partnership-financing",
+      "split_reason": "确有年度借款描述，但具体融资节点与投资组合对应关系未厘清，暂不成篇。",
+      "title": "为特殊情境投资使用借款，借款期限是否匹配？",
+      "years": [
+        1962
+      ],
+      "record": "1963-01-18 信记载上一年向银行与经纪商支付利息，并称贷款用于对应 workout 组合；同页还提及未具名交易的卖空。",
+      "actor": "Buffett Partnership, Ltd.；各笔授权与交易责任待核",
+      "decision_period": "1962 年，逐笔日期未核",
+      "date_precision": "year",
+      "gaps": "缺借款合同、期限、抵押要求及对应标的；不能把组合融资自动分摊到 Texas National 或认定卖空对应它。",
+      "reason": "融资确有行动记录，但不能由年度利息反推出某笔交易的杠杆和风险；留内部检索。",
+      "sources": [
+        {
+          "title": "1963-01-18 合伙人信",
+          "local_path": "raw_data/primary/warren_buffett_letters/1962.pdf",
+          "page": 5,
+          "locator": "PDF 5／汇编 36；work-outs、借款及卖空段"
+        }
+      ],
+      "status": "lead",
+      "cutoff_year": null
+    },
+    {
+      "id": "1963-1964-unnamed-control-accumulation",
+      "kind": "unresolved",
+      "chain_id": "partnership-unidentified",
+      "split_reason": "未具名的三家持仓作为一条待辨识线索，不能先拆成三项或猜成知名企业。",
+      "title": "持续买入直至可能取得控制的未具名持仓",
+      "years": [
+        1963,
+        1964,
+        1965
+      ],
+      "record": "1964-07-08 信称 BPL 是三家一般低估持仓的最大单一股东，分别已买入约一年至一年半，并继续买入；未披露公司名。 1965 年 1 月信称仍扩大三项持仓；1966 年 1 月信回顾其中年末最大一项已在 1965 年响应要约出售，但仍匿名。",
+      "actor": "Buffett Partnership, Ltd.；具体执行人未核",
+      "decision_period": "约 1963 年起至 1964 年上半年，起点为信中相对时间",
+      "date_precision": "range",
+      "gaps": "缺标的身份、实际交易及是否后来取得控制的证据；不能直接认作 Berkshire 或其他已知投资。 后续 Berkshire 控股已另有具名候选；尚不能将原三项逐一对应或把另一个匿名要约退出算成具名新题。",
+      "reason": "匿名行动仍需后续信与外部记录交叉识别，暂不进入公开候选卡。",
+      "sources": [
+        {
+          "title": "1964-07-08 半年合伙人信",
+          "local_path": "raw_data/primary/warren_buffett_letters/1963.pdf",
+          "page": 14,
+          "locator": "PDF 14／汇编 64；Buying activities 段，日期及提前起草说明在 PDF 13"
+        },
+        {
+          "title": "1965-01-18 与 1966-01-20 后续信",
+          "local_path": "raw_data/primary/warren_buffett_letters/1964.pdf",
+          "page": 7,
+          "locator": "PDF 7／汇编 73，三项继续积累；匿名出售另见 1965.pdf PDF 5／汇编 89"
+        },
+        {
+          "title": "1966-01-20 合伙人信",
+          "local_path": "raw_data/primary/warren_buffett_letters/1965.pdf",
+          "page": 5,
+          "locator": "PDF 5／汇编 89：原三项中最大持仓在 1965 年响应要约出售，仍未具名"
+        }
+      ],
+      "status": "lead",
+      "cutoff_year": null
+    },
+    {
+      "id": "1965-berkshire-control",
+      "kind": "topic",
+      "chain_id": "berkshire-textile",
+      "split_reason": "取得控制权与 1985 年关停的权利、时点和选项不同；买入、拒绝回购与接管先作一条形成链，不拆成多个成稿。",
+      "title": "从等待回购到接管企业，资产折价足够吗？",
+      "years": [
+        1962,
+        1964,
+        1965
+      ],
+      "status": "source_located",
+      "gaps": "补回购原件、董事会记录、接管前经营资料及反方意见。早期信与 2014 回顾对首次买入月份／价格有差异，暂不裁定；不能用年末营运资本证明春季已知，更不能虚构完整私人动机。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1965-concentration-ground-rule",
+      "kind": "topic",
+      "chain_id": "partnership",
+      "split_reason": "新增集中规则是明确的风险授权变化，区别于 1961 合并及流动性安排；不是根据后来仓位反推的新决策。",
+      "title": "把集中投资写进规则，怎样让出资人理解风险？",
+      "years": [
+        1965
+      ],
+      "status": "source_located",
+      "gaps": "补 1965 年规则附件、合伙人反应、具体持仓及相关风险暴露。规则允许值不是实际仓位，年度业绩不是策略因果证明；1967 信虽解释缘由但未具名标的，不猜成 American Express。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1966-partnership-new-partner-limit",
+      "kind": "topic",
+      "chain_id": "partnership",
+      "split_reason": "1966 限制纳新但继续投资、允许既有追加，与 1969 收尾的角色承诺及可行选择不同。",
+      "title": "还在赚钱，为什么限制新合伙人加入？",
+      "years": [
+        1966
+      ],
+      "status": "source_located",
+      "gaps": "补当时机会容量、实际进出款、新合伙人接受记录与例外执行；此信表达政策意向，不能证明之后完全没有新增伙伴。与 1969 结束代客管理不同，不用后来收尾倒推早已决定退出。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1966-hochschild-kohn-purchase",
+      "kind": "topic",
+      "chain_id": "diversified-retailing",
+      "split_reason": "共同平台收购整家零售企业与既有纺织或证券投资的经营、治理和资金结构不同；1967 后续融资现另有独立候选，区分买哪项业务与怎样置换两项收购后的借款，均不计成稿。",
+      "title": "价格有吸引力、团队也不错，就值得买下百货店吗？",
+      "years": [
+        1966
+      ],
+      "status": "source_located",
+      "gaps": "补收购协议、1965—1966 财务、门店竞争与卖方视角。不能记成 Berkshire 直接收购；1967 拟发债是后续融资记录，不证明 1966 已按该条款融资，也不证明后来发行成功。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1967-national-indemnity-purchase",
+      "kind": "topic",
+      "chain_id": "berkshire-insurance",
+      "split_reason": "从旧 1967 保险事件补证为候选，不是第二笔同名交易；纺织公司进入承保业务的能力与资本边界，区别于 1965 接管纺织、1976 GEICO 危机投资及后来全资控股。",
+      "title": "纺织业务承压时，进入保险业需要补上什么判断？",
+      "years": [
+        1967
+      ],
+      "status": "source_located",
+      "gaps": "补原收购协议、承诺日、支付与融资来源、收购前法定报表、准备金及卖方资料。年报信由 Malcolm G. Chace, Jr. 与 Kenneth V. Chace 署名，不称为 Buffett 亲笔股东信；首次公开时间未知。旧事件入口已存在，本次是补证进入候选，不是发现第二笔同名交易。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1967-drc-debenture-refinancing",
+      "kind": "topic",
+      "chain_id": "diversified-retailing",
+      "split_reason": "1966 HK 收购后的融资不是同一买入动作的另一标题：DRC 为两项收购置换临时借款，涉及新债权人、条款与持续义务；原合同未齐，只建立独立候选，不算完成练习。",
+      "title": "把短期借款换成长债，风险就变小了吗？",
+      "years": [
+        1967
+      ],
+      "status": "source_located",
+      "gaps": "缺 1967-12-18 招股书、修订稿、信托契约和原银行借款协议；不能用 1969 财务倒推发行前偿付能力，也不能从两版数字推测改价原因。与 HK 收购同链，但本题是 DRC 对两项收购后的融资安排，不把全部借款算成 HK 买价。",
+      "cutoff_year": null
+    },
+    {
+      "id": "1965-1966-unnamed-tender-exit",
+      "title": "积累未完成便遇到要约，选择提前退出的匿名投资",
+      "years": [
+        1965,
+        1966
+      ],
+      "record": "1967 年 1 月信回顾 1965 年中开始买入，1966 年 2 月因另一方要约而决定出售；公司未具名。",
+      "actor": "Buffett Partnership, Ltd.；信中由 Buffett 解释出售选择",
+      "decision_period": "1965 年中买入至 1966 年 2 月出售",
+      "sources": [
+        {
+          "title": "1967-01-25 合伙人信",
+          "local_path": "raw_data/primary/warren_buffett_letters/1966.pdf",
+          "page": 5,
+          "locator": "PDF 5—6／汇编 104—105，Generals—Private Owner；两年利润口径分开"
+        }
+      ],
+      "gaps": "缺标的身份、要约文件、交易价格及其他可行方案；不能猜名，也不能用已实现收益证明提前退出最优。",
+      "kind": "unresolved",
+      "chain_id": "partnership-unidentified",
+      "split_reason": "匿名行动与已有具名候选未建立可靠对应，单独保留检索记录而不公开为案例。",
+      "date_precision": "range",
+      "reason": "待原始交易与身份补证；不进入公开候选卡或完成案例数量。",
+      "status": "lead",
+      "cutoff_year": null
+    },
+    {
+      "id": "1965-unnamed-relative-value-loss",
+      "title": "好年份中一次最差单项经历，标的与过程仍未明",
+      "years": [
+        1965
+      ],
+      "record": "1966 年 1 月信在相对低估类别中承认，1965 年有 BPL 历史上最差的单项投资经历；未披露公司或证券结构。",
+      "actor": "Buffett Partnership, Ltd.；具体交易执行人未核",
+      "decision_period": "1965 年；确切时点与动作待辨识",
+      "sources": [
+        {
+          "title": "1966-01-20 合伙人信",
+          "local_path": "raw_data/primary/warren_buffett_letters/1965.pdf",
+          "page": 6,
+          "locator": "PDF 6 末段／汇编 90；不是 Berkshire 段落的亏损结论"
+        }
+      ],
+      "gaps": "缺买入／退出、损失额、证券结构和失败机制；不能把类别内这次失败归到邻近段落提到的 Berkshire。",
+      "kind": "unresolved",
+      "chain_id": "partnership-unidentified",
+      "split_reason": "匿名行动与已有具名候选未建立可靠对应，单独保留检索记录而不公开为案例。",
+      "date_precision": "range",
+      "reason": "待原始交易与身份补证；不进入公开候选卡或完成案例数量。",
+      "status": "lead",
+      "cutoff_year": null
+    },
+    {
+      "id": "1966-unnamed-accumulation-interrupted",
+      "title": "买入尚未完成，价格已失去相对吸引力的匿名持仓",
+      "years": [
+        1966
+      ],
+      "record": "1967 年 1 月信称 1966 年晚春开始购买一项相对低估证券，积累到约 160 万美元时外部条件推高价格；未具名，也未明确说已全部出售。",
+      "actor": "Buffett Partnership, Ltd.；具体执行人未核",
+      "decision_period": "1966 年晚春起；停止积累的精确日期未知",
+      "sources": [
+        {
+          "title": "1967-01-25 合伙人信",
+          "local_path": "raw_data/primary/warren_buffett_letters/1966.pdf",
+          "page": 7,
+          "locator": "PDF 7／汇编 106，Generals—Relatively Undervalued 末段"
+        }
+      ],
+      "gaps": "缺证券身份、价格、外部事件与后续处置；不能把整体 gain 当作已实现现金，不能据传记联想直接命名。",
+      "kind": "unresolved",
+      "chain_id": "partnership-unidentified",
+      "split_reason": "匿名行动与已有具名候选未建立可靠对应，单独保留检索记录而不公开为案例。",
+      "date_precision": "range",
+      "reason": "待原始交易与身份补证；不进入公开候选卡或完成案例数量。",
+      "status": "lead",
+      "cutoff_year": null
+    }
+  ],
+  "counts": {
+    "cases": 6,
+    "topics": 46,
+    "unresolved": 6,
+    "year_statuses": {
+      "partial": 48,
+      "not_scanned": 20
+    }
+  }
+}
