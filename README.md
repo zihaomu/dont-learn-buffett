@@ -1,5 +1,7 @@
 # Don't Learn Buffett
 
+[打开 GitHub Pages 公开试读版](https://zihaomu.github.io/dont-learn-buffett/) · [开始 Tesco 分步练习](https://zihaomu.github.io/dont-learn-buffett/cases/tesco-replay.html)
+
 先回到历史现场，再决定学什么。
 
 从 Buffett 的合伙人信、股东信和年报提出问题，再用同期公告、政策文件、统计和不同立场的材料还原决策。让读者先写下自己的选择、依据、风险和改变主意的条件，再阅读实际行动与后果。
@@ -8,7 +10,9 @@
 
 ## 当前状态
 
-首版建设中，六案例本地预览已形成，**尚未宣告公开发布 ready 或部署**。方向见 [项目方向](doc/project-direction.md)，实际进度见 [落地进度](doc/progress.md)，通过项与待办见 [验收记录](doc/release-readiness.md)。
+**六个案例已在 GitHub Pages 开放试读。** 独立人工史料审阅和 3–5 位读者试读仍待完成。研究方向见 [项目方向](doc/project-direction.md) 和 [产品复评](doc/project-reassessment.md)，进度见 [落地进度](doc/progress.md) 和 [验收记录](doc/release-readiness.md)。
+
+首页从 Tesco 的两次公告开始。写下自己的判断，回应反方问题，再拿下个月的披露对照原话。页面提供编辑预写的追问，也可以手动复制当时的材料和自己的判断到模型新对话。无需 API 密钥，网站不会代发回答。分步练习按标签页保留进度，完成后可以打印记录。它和原版 Tesco 共计一个案例。
 
 最新完成 **[1991 Salomon 治理练习](html/invest/cases/1991-salomon-intervention.html)**：当被投企业发生信息与报告失灵，要不要亲自承担执行责任？七份来源、15 条证据连接原有信任、权限、团队、持续监督和交接问题。五张事前卡均标为教学重建；接任安排、限制调整与后续和解只在复盘出现，不虚构私人会议或其他路线的结果。
 
@@ -134,4 +138,20 @@ doc/                 方向、方法、模板、进度与审计
 - 股东信是参与者记录，不是所有因果关系的最终裁判。公司自述、独立统计、劳工或媒体评论按各自能证明的范围使用。
 - 历史教育材料，不提供实时交易、荐股或收益保证。完整方法见 [研究方法](doc/research-method.md)。
 
-`lab/build_dataset.py` 保留为旧加工数据的追溯工具，正常构建不必运行；修改或重新抓取历史数据后，应重新核对口径及原始出处。部署前仍须通过项目方向中的 ready 清单，并确认实际托管路径；本轮没有发布到外部站点。
+`lab/build_dataset.py` 保留为旧加工数据的追溯工具，正常构建不必运行。修改或重新抓取历史数据后，应重新核对口径及原始出处。
+
+## 更新 GitHub Pages 试读版
+
+源码在 `zihaomu/geoduck`，GitHub Pages 读取 `gh-pages` 分支根目录。开发分支的推送不会自动改动线上内容。仅发布已验证的默认构建 `html/invest/`，不用草稿预览、仓库根目录或 `html/invest-hub/`。正式版仍须完成首版验收。
+
+先按上文构建和测试，提交源码及生成文件并推送开发分支。获得本次发布授权后，在该提交上执行以下命令更新展示分支。遇到远端变动时先检查差异，保留已有发布历史。
+
+```bash
+git fetch origin gh-pages
+git diff --stat origin/gh-pages^{tree} HEAD:html/invest
+pages_commit=$(git commit-tree HEAD:html/invest -p origin/gh-pages -m "Publish preview from $(git rev-parse --short HEAD)")
+git push origin "${pages_commit}:refs/heads/gh-pages"
+gh api repos/zihaomu/dont-learn-buffett/pages/builds/latest --jq '{status,commit,error}'
+```
+
+确认构建成功且提交号与 `pages_commit` 一致，再打开公开地址核对首页、练习与 PDF 链接。

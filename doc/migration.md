@@ -13,4 +13,4 @@
 
 原始 PDF、旧加工数据和研究记录没有删除。构建会先验证暂存目录，再替换站点；上一版站点保留在 `.cache/build-backups/` 或预览目录旁的 `dlb-previous-*` 中。备份不属于正式发布内容，不应用作新页面的数据源。
 
-本次未修改外部托管配置，也未部署。`html/invest-hub/` 是另一个既有入口，实际生产站点应以用户确认的托管目录和路由为准。
+2026-12-14 起，[公开试读版](https://zihaomu.github.io/dont-learn-buffett/)由 `gh-pages` 根目录提供。站点根路径对应默认构建的 `html/invest/`，路径中不再加 `html/invest/`。`html/invest-hub/` 是另一个既有入口，未改动。原版 Tesco 保留，新增 [分步练习](https://zihaomu.github.io/dont-learn-buffett/cases/tesco-replay.html)。
