@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>股东信与股票买卖 · Don't Learn Buffett</title>
+<meta name="description" content="从股东信与同期资料出发，回到决策当时，辨别可以学习的方法与不能照搬的条件。">
+<link rel="stylesheet" href="assets/site.css"></head><body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar"><a class="brand" href="index.html"><i>DLB</i>Don't Learn Buffett</a>
+<nav aria-label="主导航"><a href="index.html#cases">案例</a><a href="trades.html">股东信与买卖</a><a href="research.html">决策地图</a><a href="years.html">年份</a><a href="sources.html">资料</a><a href="method.html">方法</a></nav></header>
+<main id="main"><header class="stock-head"><p class="eyebrow">股东信里的股票买卖 · 事后复盘</p>
+<h1>从一封信，读到一笔交易。</h1>
+<p>19 封信，20 组投资，47 条买卖记录。选一封信逐条对照，或沿着一家公司跨年追踪。</p>
+<p class="meta">精选记录，含后续结果。一条记录可能包含多次成交，信件落款与交易时间分列。<a href="index.html#cases">先做练习，避开结局 →</a></p></header>
+<div id="stock-search">
+<noscript>当前显示全部记录。启用 JavaScript 后可按年份和动作筛选。</noscript>
+<form id="stock-filter" hidden>
+<label>公司<input name="q" type="search" placeholder="如 苹果、Tesco、石油" maxlength="60"></label>
+<label>交易发生年<select name="year"><option value="">所有年份</option><option value="2020">2020 年</option><option value="2019">2019 年</option><option value="2018">2018 年</option><option value="2017">2017 年</option><option value="2016">2016 年</option><option value="2014">2014 年</option><option value="2013">2013 年</option><option value="2012">2012 年</option><option value="2011">2011 年</option><option value="2009">2009 年</option><option value="2008">2008 年</option><option value="2007">2007 年</option><option value="2003">2003 年</option><option value="2002">2002 年</option><option value="2000">2000 年</option><option value="1998">1998 年</option><option value="1995">1995 年</option><option value="1994">1994 年</option><option value="1990">1990 年</option><option value="1989">1989 年</option><option value="1988">1988 年</option><option value="1983">1983 年</option><option value="1980">1980 年</option><option value="1976">1976 年</option><option value="1973">1973 年</option><option value="1952">1952 年</option><option value="1951">1951 年</option></select></label>
+<label>股东信年度<select name="letter"><option value="">所有信件</option><option value="2024">2024 年</option><option value="2022">2022 年</option><option value="2020">2020 年</option><option value="2014">2014 年</option><option value="2013">2013 年</option><option value="2012">2012 年</option><option value="2011">2011 年</option><option value="2009">2009 年</option><option value="2008">2008 年</option><option value="2007">2007 年</option><option value="2003">2003 年</option><option value="2000">2000 年</option><option value="1998">1998 年</option><option value="1995">1995 年</option><option value="1990">1990 年</option><option value="1988">1988 年</option><option value="1985">1985 年</option><option value="1983">1983 年</option><option value="1980">1980 年</option></select></label>
+<label>动作<select name="side"><option value="">全部动作</option><option value="in">买入、增持或收购</option><option value="out">减持、卖出或换出</option></select></label>
+<button type="reset" class="secondary">清空筛选</button>
+<label class="stock-who"><input type="checkbox" name="who" value="buffett">只看巴菲特明确自述的买卖</label></form>
+<details class="stock-note"><summary>怎样区分巴菲特本人和伯克希尔的交易？</summary>
+<p>“巴菲特自述”指他在信中明确用第一人称讲述自己为伯克希尔做的买卖。早年的个人账户单列。筛选会保留这两类。其他记录只标明公司或账户，不能由此断定谁下的决定。</p>
+<p>巴菲特在<a href="data/letters/2012.pdf#page=14" target="_blank" rel="noopener">2012 年信第 14 页</a>解释，从该年起，持仓表也会列出由 Todd Combs 或 Ted Weschler 管理且达到披露门槛的投资。</p></details>
+<div class="stock-bar"><span id="stock-count" role="status"></span>
+<details><summary>按公司跳转</summary><div class="stock-directory"><a href="trades.html#tesco">Tesco · 乐购</a><a href="trades.html#petrochina">中国石油 · PetroChina</a><a href="trades.html#conoco">康菲石油 · ConocoPhillips</a><a href="trades.html#goldman">高盛 · Goldman Sachs</a><a href="trades.html#jnj">强生 · Johnson &amp; Johnson</a><a href="trades.html#pg">宝洁 · Procter &amp; Gamble</a><a href="trades.html#moodys">穆迪 · Moody’s</a><a href="trades.html#irish-banks">两家爱尔兰银行</a><a href="trades.html#apple">苹果 · Apple</a><a href="trades.html#geico">GEICO · 政府雇员保险</a><a href="trades.html#wpc">华盛顿邮报公司 · Graham Holdings</a><a href="trades.html#coke">可口可乐 · Coca-Cola</a><a href="trades.html#wells">富国银行 · Wells Fargo</a><a href="trades.html#ibm">IBM · 国际商业机器</a><a href="trades.html#amex">美国运通 · American Express</a><a href="trades.html#mcd">麦当劳 · McDonald’s</a><a href="trades.html#rjr">RJR Nabisco · 纳贝斯克</a><a href="trades.html#freddie">房地美 · Freddie Mac</a><a href="trades.html#bofa">美国银行 · Bank of America</a><a href="trades.html#japan">日本五大商社</a></div></details></div>
+<p class="stock-examples">试试　<a href="trades.html?letter=2008">2008 年信中的买卖</a>　<a href="trades.html#geico">巴菲特个人与公司账户</a>　<a href="trades.html#petrochina">中石油的买与卖</a></p>
+</div>
+<div id="stock-list"><section class="stock-company" id="tesco" data-name="Tesco · 乐购 ">
+<h2>Tesco · 乐购</h2><p class="stock-question">从加仓到退出，哪条持有依据先变了？</p>
+<article id="tesco-2012" class="stock-row" data-years="2012" data-letters="2012" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#tesco">Tesco · 乐购 ↑</a>
+<a class="stock-period" href="trades.html#tesco-2012">2012 年 1 月</a>
+<b>增持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">Tesco 发布盈利预警后，同期报道披露伯克希尔的持股比例由 3.21% 升至 5.08%。2012 年信的年末表另列 415,510,889 股、5.2%。</p><p class="stock-limit">增持时间据同期报道。股东信只给年末持仓，不能把两种时点的比例混用，也不能据此锁定每笔成交日。</p>
+<p class="stock-related"><a href="https://www.theguardian.com/business/2012/jan/19/warren-buffett-tesco-stake" target="_blank" rel="noopener">2012 年 1 月 19 日《卫报》 ↗</a> · <a href="https://www.tescoplc.com/media/754704/tesco_annual_report_2012.pdf#page=52" target="_blank" rel="noopener">Tesco 年报第 52 页 · 5.08% ↗</a></p></div>
+<div><div class="letter-ref"><a data-letter="2012" href="data/letters/2012.pdf#page=14" target="_blank" rel="noopener">2012 年信 · PDF 第 14 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2012ltr.pdf#page=14" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2013-03-01 · 查找 <span lang="en">415,510,889 Tesco plc</span></div>
+<a class="meta" href="trades.html?letter=2012">按这封信查看</a> · <a class="meta" href="decisions/2012.html">年份资料</a></div></div></article><article id="tesco-2013" class="stock-row" data-years="2013" data-letters="2013 2014" data-side="out" data-who="buffett">
+<div class="stock-date"><a class="stock-context" href="trades.html#tesco">Tesco · 乐购 ↑</a>
+<a class="stock-period" href="trades.html#tesco-2013">2013 年</a>
+<b>减持</b><span>伯克希尔 · 巴菲特自述</span></div>
+<div><p class="stock-fact">巴菲特回顾，对当时管理层的信心减弱后，他卖了约 1.14 亿股，获利 4,300 万美元。2013 年末仍有 301,046,076 股。</p><p class="stock-limit">这部分出售本身有盈利。卖出理由见次年信，年末表没有给出动机。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2013" href="data/letters/2013.pdf#page=15" target="_blank" rel="noopener">2013 年信 · PDF 第 15 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2013ltr.pdf#page=15" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2014-02-28 · 查找 <span lang="en">301,046,076 Tesco plc</span></div>
+<a class="meta" href="trades.html?letter=2013">按这封信查看</a> · <a class="meta" href="decisions/2013.html">年份资料</a></div><div class="letter-ref"><a data-letter="2014" href="data/primary/2014.pdf#page=17" target="_blank" rel="noopener">2014 年信 · PDF 第 17 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2014ltr.pdf#page=17" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2015-02-27 · 查找 <span lang="en">I soured somewhat</span></div>
+<a class="meta" href="trades.html?letter=2014">按这封信查看</a> · <a class="meta" href="decisions/2014.html">年份资料</a></div></div></article><article id="tesco-2014" class="stock-row" data-years="2014" data-letters="2014" data-side="out" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#tesco">Tesco · 乐购 ↑</a>
+<a class="stock-period" href="trades.html#tesco-2014">2014 年持续出售</a>
+<b>退出</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">经营和会计问题陆续暴露。信中说这一年一直在卖，写信时已无持仓。巴菲特反省自己卖得太慢。</p><p class="stock-limit">最后一笔交易日期未披露。9 月 22 日是练习选取的公告日，不能认作清仓日。</p>
+<p class="stock-related"><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2014/0922/ltn20140922506.pdf" target="_blank" rel="noopener">9 月更正公告 ↗</a> · <a href="https://www.tescoplc.com/media/hm2hnfbe/interim_2014-15_results_statement.pdf#page=3" target="_blank" rel="noopener">10 月中报第 3 页 ↗</a></p></div>
+<div><div class="letter-ref"><a data-letter="2014" href="data/primary/2014.pdf#page=17" target="_blank" rel="noopener">2014 年信 · PDF 第 17 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2014ltr.pdf#page=17" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2015-02-27 · 查找 <span lang="en">We sold Tesco shares throughout the year</span></div>
+<a class="meta" href="trades.html?letter=2014">按这封信查看</a> · <a class="meta" href="decisions/2014.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　先写出对管理层的信任来自什么，再分别检查竞争力和账目可靠性。用 2014 年披露的会计问题解释 2013 年的减持，会把因果顺序倒过来。</div>
+<p class="stock-links"><a href="trades.html#tesco">看这家公司的全部记录（3）</a> · <a href="cases/2014-tesco-reassessment.html">进入决策练习</a> · <a href="cases/2014-tesco-reassessment-review.html">读完整复盘</a> · <a href="cases/tesco-replay.html">用两次公告重新判断</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="petrochina" data-name="中国石油 · PetroChina 中石油">
+<h2>中国石油 · PetroChina</h2><p class="stock-question">企业还在变好，为什么也会卖完？</p>
+<article id="petrochina-buy" class="stock-row" data-years="2002 2003" data-letters="2007" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#petrochina">中国石油 · PetroChina ↑</a>
+<a class="stock-period" href="trades.html#petrochina-buy">2002—2003 年</a>
+<b>买入</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">两年合计投入 4.88 亿美元取得约 1.3% 股份。按成交成本推算，整家公司约值 370 亿美元。巴菲特回顾，他和芒格当时的估值约为 1,000 亿美元。</p><p class="stock-limit">两个金额分别是交易隐含市值与当事人估值。没有逐笔价格，也没有独立复算当年的储量价值。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2007" href="data/discovery-primary/2007.pdf#page=15" target="_blank" rel="noopener">2007 年信 · PDF 第 15 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2007ltr.pdf#page=15" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2008-02 · 查找 <span lang="en">Berkshire bought 1.3% of PetroChina</span></div>
+<a class="meta" href="trades.html?letter=2007">按这封信查看</a> · <a class="meta" href="decisions/2007.html">年份资料</a></div></div></article><article id="petrochina-sale" class="stock-row" data-years="2007" data-letters="2007" data-side="out" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#petrochina">中国石油 · PetroChina ↑</a>
+<a class="stock-period" href="trades.html#petrochina-sale">2007 年</a>
+<b>退出</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">油价和储量变化后，公司市值一度约 2,750 亿美元。巴菲特说，这接近他们参照其他大油企所做的估值。伯克希尔卖完持股，收回约 40 亿美元。</p><p class="stock-limit">40 亿是售股所得，未扣成本和税。信中没有声称能预判油价最高点。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2007" href="data/discovery-primary/2007.pdf#page=15" target="_blank" rel="noopener">2007 年信 · PDF 第 15 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2007ltr.pdf#page=15" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2008-02 · 查找 <span lang="en">we sold our holdings</span></div>
+<a class="meta" href="trades.html?letter=2007">按这封信查看</a> · <a class="meta" href="decisions/2007.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　把买入和卖出时的估值分开重做。期间油价和储量都变了，沿用第一次估值会漏掉这些变化。信里两次估值都来自当事人，普通读者仍须独立估算。</div>
+<p class="stock-links"><a href="trades.html#petrochina">看这家公司的全部记录（2）</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="conoco" data-name="康菲石油 · ConocoPhillips ">
+<h2>康菲石油 · ConocoPhillips</h2><p class="stock-question">同年买入又卖出，到底是哪一步出了问题？</p>
+<article id="conoco-buy" class="stock-row" data-years="2008" data-letters="2008" data-side="in" data-who="buffett">
+<div class="stock-date"><a class="stock-context" href="trades.html#conoco">康菲石油 · ConocoPhillips ↑</a>
+<a class="stock-period" href="trades.html#conoco-buy">2008 年</a>
+<b>买入</b><span>伯克希尔 · 巴菲特自述</span></div>
+<div><p class="stock-fact">巴菲特明确写道，自己在油气价格接近高点时大量买入，没料到下半年能源价格急跌。他仍看好更长期的油价，却承认买入时机代价高昂。</p><p class="stock-limit">这是大额买入记录，无法据此判定首次建仓日。年末表的成本也不能当作这一年新增投入。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2008" href="data/primary/2008.pdf#page=15" target="_blank" rel="noopener">2008 年信 · PDF 第 15 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2008ltr.pdf#page=15" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2009-02-27 · 查找 <span lang="en">large amount of ConocoPhillips</span></div>
+<a class="meta" href="trades.html?letter=2008">按这封信查看</a> · <a class="meta" href="decisions/2008.html">年份资料</a></div></div></article><article id="conoco-funding" class="stock-row" data-years="2008" data-letters="2008" data-side="out" data-who="buffett">
+<div class="stock-date"><a class="stock-context" href="trades.html#conoco">康菲石油 · ConocoPhillips ↑</a>
+<a class="stock-period" href="trades.html#conoco-funding">2008 年</a>
+<b>减持</b><span>伯克希尔 · 巴菲特自述</span></div>
+<div><p class="stock-fact">为箭牌、高盛和通用电气的投资筹资，巴菲特出售了部分原本想保留的股票，主要涉及康菲、强生和宝洁。他同时强调要留足现金。</p><p class="stock-limit">原信没有把每笔卖款指定给某一项投资，也没有披露本年每笔买卖的先后。</p>
+<p class="stock-related"><a href="trades.html#goldman-buy">关联交易 · 高盛 · Goldman Sachs 买入 →</a></p></div>
+<div><div class="letter-ref"><a data-letter="2008" href="data/primary/2008.pdf#page=15" target="_blank" rel="noopener">2008 年信 · PDF 第 15 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2008ltr.pdf#page=15" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2009-02-27 · 查找 <span lang="en">fund these large purchases</span></div>
+<a class="meta" href="trades.html?letter=2008">按这封信查看</a> · <a class="meta" href="decisions/2008.html">年份资料</a></div></div></article><article id="conoco-2009" class="stock-row" data-years="2009" data-letters="2009" data-side="out" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#conoco">康菲石油 · ConocoPhillips ↑</a>
+<a class="stock-period" href="trades.html#conoco-2009">2009 年</a>
+<b>减持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">康菲再度列入当年主要卖出标的。年末仍持有 37,711,330 股。信中同时说巴菲特和芒格认为这些股票未来可能更贵。</p><p class="stock-limit">信里提到有些出售是为了筹款，没有逐一分配康菲卖款的用途。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2009" href="data/discovery-primary/2009.pdf#page=13" target="_blank" rel="noopener">2009 年信 · PDF 第 13 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2009ltr.pdf#page=13" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2010-02-26 · 查找 <span lang="en">our largest sales were in ConocoPhillips</span></div>
+<a class="meta" href="trades.html?letter=2009">按这封信查看</a> · <a class="meta" href="decisions/2009.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　先用不同的油价假设检验买价，再看资金被其他机会占用时要卖什么。买点判断失误和筹集现金是两个问题，信里没有把每一笔卖出都归因于看空油价。</div>
+<p class="stock-links"><a href="trades.html#conoco">看这家公司的全部记录（3）</a> · <a href="research.html#2008-conocophillips-cycle">研究问题与资料缺口</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="goldman" data-name="高盛 · Goldman Sachs ">
+<h2>高盛 · Goldman Sachs</h2><p class="stock-question">假如只能买普通股，这笔交易还成立吗？</p>
+<article id="goldman-buy" class="stock-row" data-years="2008" data-letters="2008" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#goldman">高盛 · Goldman Sachs ↑</a>
+<a class="stock-period" href="trades.html#goldman-buy">2008 年 9 月公布</a>
+<b>买入</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">投入 50 亿美元，获得永续优先股及认股权证。高盛公告列明优先股年股息率 10%。巴菲特在信里把高盛列入需要卖出旧仓来筹资的三项投资。</p><p class="stock-limit">金额和条款来自交易公告。三项合计投入不能全算作高盛投资，10% 也不是普通股回报。</p>
+<p class="stock-related"><a href="https://www.goldmansachs.com/pressroom/press-releases/2008/berkshire-hathaway-invest" target="_blank" rel="noopener">高盛 9 月 23 日公告 ↗</a> · <a href="trades.html#conoco-funding">关联交易 · 康菲石油 · ConocoPhillips 减持 →</a></p></div>
+<div><div class="letter-ref"><a data-letter="2008" href="data/primary/2008.pdf#page=15" target="_blank" rel="noopener">2008 年信 · PDF 第 15 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2008ltr.pdf#page=15" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2009-02-27 · 查找 <span lang="en">Wrigley, Goldman Sachs</span></div>
+<a class="meta" href="trades.html?letter=2008">按这封信查看</a> · <a class="meta" href="decisions/2008.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　把优先顺位、股息和认股权分开定价，再核对资金来自哪里。买到同一家公司的普通股，也拿不到这套合同。</div>
+<p class="stock-links"><a href="trades.html#goldman">看这家公司的全部记录（1）</a> · <a href="cases/2008-goldman-capital.html">进入决策练习</a> · <a href="cases/2008-goldman-capital-review.html">读完整复盘</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="jnj" data-name="强生 · Johnson &amp; Johnson JNJ">
+<h2>强生 · Johnson &amp; Johnson</h2><p class="stock-question">为何看好一家公司，仍在一年内先加后卖？</p>
+<article id="jnj-2008" class="stock-row" data-years="2008" data-letters="2008" data-side="out" data-who="buffett">
+<div class="stock-date"><a class="stock-context" href="trades.html#jnj">强生 · Johnson &amp; Johnson ↑</a>
+<a class="stock-period" href="trades.html#jnj-2008">2008 年</a>
+<b>减持</b><span>伯克希尔 · 巴菲特自述</span></div>
+<div><p class="stock-fact">信里把强生列为筹集现金时卖掉的主要股票之一。巴菲特表示本来愿意保留这些持仓。</p><p class="stock-limit">不能仅凭这次减持断言他对强生的经营判断转差。</p>
+<p class="stock-related"><a href="trades.html#goldman-buy">关联交易 · 高盛 · Goldman Sachs 买入 →</a></p></div>
+<div><div class="letter-ref"><a data-letter="2008" href="data/primary/2008.pdf#page=15" target="_blank" rel="noopener">2008 年信 · PDF 第 15 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2008ltr.pdf#page=15" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2009-02-27 · 查找 <span lang="en">Johnson &amp; Johnson</span></div>
+<a class="meta" href="trades.html?letter=2008">按这封信查看</a> · <a class="meta" href="decisions/2008.html">年份资料</a></div></div></article><article id="jnj-add" class="stock-row" data-years="2009" data-letters="2009" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#jnj">强生 · Johnson &amp; Johnson ↑</a>
+<a class="stock-period" href="trades.html#jnj-add">2009 年较早时</a>
+<b>增持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">巴菲特在列举当年卖出标的时，特意补充强生在年内先有加仓。</p><p class="stock-limit">原文没有给出这次加仓的数量、月份或买价。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2009" href="data/discovery-primary/2009.pdf#page=13" target="_blank" rel="noopener">2009 年信 · PDF 第 13 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2009ltr.pdf#page=13" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2010-02-26 · 查找 <span lang="en">built our position earlier</span></div>
+<a class="meta" href="trades.html?letter=2009">按这封信查看</a> · <a class="meta" href="decisions/2009.html">年份资料</a></div></div></article><article id="jnj-sale" class="stock-row" data-years="2009" data-letters="2009" data-side="out" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#jnj">强生 · Johnson &amp; Johnson ↑</a>
+<a class="stock-period" href="trades.html#jnj-sale">2009 年加仓后</a>
+<b>减持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">年内加仓之后又卖出部分强生，年末仍有 28,530,467 股。</p><p class="stock-limit">信中提到为新投资备款，没有把这笔出售与单个项目配对。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2009" href="data/discovery-primary/2009.pdf#page=13" target="_blank" rel="noopener">2009 年信 · PDF 第 13 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2009ltr.pdf#page=13" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2010-02-26 · 查找 <span lang="en">sales of the latter</span></div>
+<a class="meta" href="trades.html?letter=2009">按这封信查看</a> · <a class="meta" href="decisions/2009.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　先核实交易先后，再追问机会成本。年末一张持仓表会抹去中间那次加仓。</div>
+<p class="stock-links"><a href="trades.html#jnj">看这家公司的全部记录（3）</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="pg" data-name="宝洁 · Procter &amp; Gamble PG P&amp;G">
+<h2>宝洁 · Procter &amp; Gamble</h2><p class="stock-question">连续两年卖出，能否推断他不再看好这家公司？</p>
+<article id="pg-2008" class="stock-row" data-years="2008" data-letters="2008" data-side="out" data-who="buffett">
+<div class="stock-date"><a class="stock-context" href="trades.html#pg">宝洁 · Procter &amp; Gamble ↑</a>
+<a class="stock-period" href="trades.html#pg-2008">2008 年</a>
+<b>减持</b><span>伯克希尔 · 巴菲特自述</span></div>
+<div><p class="stock-fact">为三笔新投资筹款时，巴菲特卖出了一部分原本希望继续持有的宝洁股票。同段还列出强生和康菲。</p><p class="stock-limit">信中提到要保持充足现金，未逐项给出卖出数量和成交价。</p>
+<p class="stock-related"><a href="trades.html#goldman-buy">关联交易 · 高盛 · Goldman Sachs 买入 →</a></p></div>
+<div><div class="letter-ref"><a data-letter="2008" href="data/primary/2008.pdf#page=15" target="_blank" rel="noopener">2008 年信 · PDF 第 15 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2008ltr.pdf#page=15" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2009-02-27 · 查找 <span lang="en">Procter &amp; Gamble</span></div>
+<a class="meta" href="trades.html?letter=2008">按这封信查看</a> · <a class="meta" href="decisions/2008.html">年份资料</a></div></div></article><article id="pg-2009" class="stock-row" data-years="2009" data-letters="2009" data-side="out" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#pg">宝洁 · Procter &amp; Gamble ↑</a>
+<a class="stock-period" href="trades.html#pg-2009">2009 年</a>
+<b>减持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">宝洁又被列为这一年主要卖出的股票之一。年末持仓表仍列有 83,128,411 股。</p><p class="stock-limit">信中同时提到年初和年末的资金需求，未说明宝洁分别在哪一段出售。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2009" href="data/discovery-primary/2009.pdf#page=13" target="_blank" rel="noopener">2009 年信 · PDF 第 13 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2009ltr.pdf#page=13" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2010-02-26 · 查找 <span lang="en">Moody’s, Procter &amp; Gamble</span></div>
+<a class="meta" href="trades.html?letter=2009">按这封信查看</a> · <a class="meta" href="decisions/2009.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　先区分筹款、替换投资和看坏业务。能确认出售与现金需求同时存在，仍不足以判断每一笔卖款的去向。</div>
+<p class="stock-links"><a href="trades.html#pg">看这家公司的全部记录（2）</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="moodys" data-name="穆迪 · Moody’s MCO">
+<h2>穆迪 · Moody’s</h2><p class="stock-question">持股比例超过 20%，能否说明伯克希尔刚刚增持？</p>
+<article id="moodys-2009" class="stock-row" data-years="2009" data-letters="2009" data-side="out" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#moodys">穆迪 · Moody’s ↑</a>
+<a class="stock-period" href="trades.html#moodys-2009">2009 年</a>
+<b>卖出</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">穆迪进入年度主要卖出名单。巴菲特和芒格同时表示，他们认为这些股票未来很可能以更高价格交易。</p><p class="stock-limit">这段没有说是否清仓。上年信中持股比例越过 20% 则是穆迪自身回购所致，伯克希尔没有为此买入。</p>
+<p class="stock-related"><a href="https://www.berkshirehathaway.com/letters/2008ltr.pdf#page=14" target="_blank" rel="noopener">对照 2008 年信第 14 页 · 穆迪回购 ↗</a></p></div>
+<div><div class="letter-ref"><a data-letter="2009" href="data/discovery-primary/2009.pdf#page=13" target="_blank" rel="noopener">2009 年信 · PDF 第 13 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2009ltr.pdf#page=13" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2010-02-26 · 查找 <span lang="en">ConocoPhillips, Moody’s</span></div>
+<a class="meta" href="trades.html?letter=2009">按这封信查看</a> · <a class="meta" href="decisions/2009.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　追踪股本变化，再解释仓位。被投公司回购可能改变持股比例和会计处理。随后主动卖出的判断要单独看。</div>
+<p class="stock-links"><a href="trades.html#moodys">看这家公司的全部记录（1）</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="irish-banks" data-name="两家爱尔兰银行 Irish banks">
+<h2>两家爱尔兰银行</h2><p class="stock-question">说一家银行便宜，依据的净资产还能承受多少坏账？</p>
+<article id="irish-banks-2008" class="stock-row" data-years="2008" data-letters="2008" data-side="in" data-who="buffett">
+<div class="stock-date"><a class="stock-context" href="trades.html#irish-banks">两家爱尔兰银行 ↑</a>
+<a class="stock-period" href="trades.html#irish-banks-2008">2008 年</a>
+<b>买入</b><span>伯克希尔 · 巴菲特自述</span></div>
+<div><p class="stock-fact">巴菲特说自己花了 2.44 亿美元买入两家看起来便宜的爱尔兰银行股票。年末按市价把这笔持仓减记至 2,700 万美元，损失约 89%。</p><p class="stock-limit">这是年末减记，没有披露卖出。这一段也没有列出两家银行各自的名称、成本和损失。</p>
+<p class="stock-related"><a href="trades.html#conoco-buy">关联交易 · 康菲石油 · ConocoPhillips 买入 →</a></p></div>
+<div><div class="letter-ref"><a data-letter="2008" href="data/primary/2008.pdf#page=15" target="_blank" rel="noopener">2008 年信 · PDF 第 15 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2008ltr.pdf#page=15" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2009-02-27 · 查找 <span lang="en">two Irish banks</span></div>
+<a class="meta" href="trades.html?letter=2008">按这封信查看</a> · <a class="meta" href="decisions/2008.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　先写下贷款损失和补充资本的压力情景，看看便宜的判断还能不能成立。信中披露了损失，没给出当时的贷款分析，不能替作者补写他漏查了什么。</div>
+<p class="stock-links"><a href="trades.html#irish-banks">看这家公司的全部记录（1）</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="apple" data-name="苹果 · Apple AAPL">
+<h2>苹果 · Apple</h2><p class="stock-question">卖了一部分，为什么持股比例反而增加？</p>
+<article id="apple-buy" class="stock-row" data-years="2016 2017 2018" data-letters="2020" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#apple">苹果 · Apple ↑</a>
+<a class="stock-period" href="trades.html#apple-buy">2016 年末至 2018 年中</a>
+<b>买入</b><span>伯克希尔一般账户</span></div>
+<div><p class="stock-fact">一般账户从 2016 年末开始买入。到 2018 年中，这轮投入成本 360 亿美元，约占苹果 5.2% 的股份。</p><p class="stock-limit">这段回顾排除了另一笔独立管理的小额持仓。不能据此断言整个集团何时买了第一股。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2020" href="data/discovery-primary/2020.pdf#page=5" target="_blank" rel="noopener">2020 年信 · PDF 第 5 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2020ltr.pdf#page=5" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2021-02-27 · 查找 <span lang="en">We began buying Apple stock</span></div>
+<a class="meta" href="trades.html?letter=2020">按这封信查看</a> · <a class="meta" href="decisions/2020.html">年份资料</a></div></div></article><article id="apple-sale" class="stock-row" data-years="2020" data-letters="2020" data-side="out" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#apple">苹果 · Apple ↑</a>
+<a class="stock-period" href="trades.html#apple-sale">2020 年</a>
+<b>减持</b><span>伯克希尔一般账户</span></div>
+<div><p class="stock-fact">卖掉一小部分，收回约 110 亿美元。尽管售股，信中报告的持股比例已达 5.4%，超过本轮买入结束时的 5.2%。苹果持续回购缩小了总股数。</p><p class="stock-limit">110 亿是出售所得。5.2% 和 5.4% 对应不同时间，不能解读成出售当天增加了 0.2 个百分点。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2020" href="data/discovery-primary/2020.pdf#page=5" target="_blank" rel="noopener">2020 年信 · PDF 第 5 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2020ltr.pdf#page=5" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2021-02-27 · 查找 <span lang="en">selling a small portion of our position</span></div>
+<a class="meta" href="trades.html?letter=2020">按这封信查看</a> · <a class="meta" href="decisions/2020.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　分别追踪账户持股数和公司在外股数。分母缩小也会提高比例，不能据比例上升推断巴菲特刚刚加仓。</div>
+<p class="stock-links"><a href="trades.html#apple">看这家公司的全部记录（2）</a> · <a href="research.html#2016-apple-position-evolution">研究问题与资料缺口</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="geico" data-name="GEICO · 政府雇员保险 ">
+<h2>GEICO · 政府雇员保险</h2><p class="stock-question">同一家公司，个人买卖和后来取得控制权差在哪？</p>
+<article id="geico-1951" class="stock-row" data-years="1951" data-letters="1995" data-side="in" data-who="buffett">
+<div class="stock-date"><a class="stock-context" href="trades.html#geico">GEICO · 政府雇员保险 ↑</a>
+<a class="stock-period" href="trades.html#geico-1951">1951 年</a>
+<b>买入</b><span>巴菲特个人账户</span></div>
+<div><p class="stock-fact">巴菲特回顾，了解直接销售带来的成本优势后，他当年分四次买入共 350 股，投入 10,282 美元。</p><p class="stock-limit">这是他个人早年的经历，发生在本站年度档案起点之前。</p>
+</div>
+<div><div class="letter-ref"><a href="https://www.berkshirehathaway.com/letters/1995.html#:~:text=I%20purchased%20GEICO%20shares%20on%20four%20occasions" target="_blank" rel="noopener">1995 年信 · 官网段落 ↗</a> <span class="meta">本地副本缺此段</span>
+<div class="meta">落款 1996-03-01 · 查找 <span lang="en">I purchased GEICO shares on four occasions</span></div>
+<a class="meta" href="trades.html?letter=1995">按这封信查看</a> · <a class="meta" href="decisions/1995.html">年份资料</a></div></div></article><article id="geico-1952" class="stock-row" data-years="1952" data-letters="1995" data-side="out" data-who="buffett">
+<div class="stock-date"><a class="stock-context" href="trades.html#geico">GEICO · 政府雇员保险 ↑</a>
+<a class="stock-period" href="trades.html#geico-1952">1952 年</a>
+<b>退出</b><span>巴菲特个人账户</span></div>
+<div><p class="stock-fact">以 15,259 美元卖完个人持仓，主要为了转投 Western Insurance Securities。巴菲特回忆，后者当时的价格只比当期盈利的一倍略高。</p><p class="stock-limit">收回的总金额不能当作盈利。要评价换仓还需比较替代投资和两家公司盈利的持续性。</p>
+</div>
+<div><div class="letter-ref"><a href="https://www.berkshirehathaway.com/letters/1995.html#:~:text=I%20sold%20my%20entire%20GEICO%20position" target="_blank" rel="noopener">1995 年信 · 官网段落 ↗</a> <span class="meta">本地副本缺此段</span>
+<div class="meta">落款 1996-03-01 · 查找 <span lang="en">I sold my entire GEICO position</span></div>
+<a class="meta" href="trades.html?letter=1995">按这封信查看</a> · <a class="meta" href="decisions/1995.html">年份资料</a></div></div></article><article id="geico-1976" class="stock-row" data-years="1976" data-letters="1995" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#geico">GEICO · 政府雇员保险 ↑</a>
+<a class="stock-period" href="trades.html#geico-1976">1976 年下半年</a>
+<b>买入</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">GEICO 因低估赔付成本陷入险境。巴菲特回顾，他信任新掌舵人 Jack Byrne，也认为原有竞争优势仍在，因此伯克希尔买入大笔股权。</p><p class="stock-limit">个人账户早已退出。这次判断还必须考虑资本是否足够支撑修复。</p>
+<p class="stock-related"><a href="research.html#1976-geico-rescue">研究问题与资料缺口 →</a></p></div>
+<div><div class="letter-ref"><a href="https://www.berkshirehathaway.com/letters/1995.html#:~:text=Berkshire%20purchased%20a%20large%20interest" target="_blank" rel="noopener">1995 年信 · 官网段落 ↗</a> <span class="meta">本地副本缺此段</span>
+<div class="meta">落款 1996-03-01 · 查找 <span lang="en">Berkshire purchased a large interest</span></div>
+<a class="meta" href="trades.html?letter=1995">按这封信查看</a> · <a class="meta" href="decisions/1995.html">年份资料</a></div></div></article><article id="geico-1980" class="stock-row" data-years="1980" data-letters="1980" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#geico">GEICO · 政府雇员保险 ↑</a>
+<a class="stock-period" href="trades.html#geico-1980">1980 年</a>
+<b>增持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">信中将累计投资约一半归于 1976 年，其余大部分在 1980 年投入。当时持股约三分之一，投票权交由独立方行使。</p><p class="stock-limit">没有给出当年逐笔价格。经济权益与实际能行使的权利须分开判断。</p>
+<p class="stock-related"><a href="research.html#1980-geico-additional-investment">研究问题与资料缺口 →</a></p></div>
+<div><div class="letter-ref"><a data-letter="1980" href="data/discovery-primary/1980.pdf#page=7" target="_blank" rel="noopener">1980 年信 · PDF 第 7 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/1980.html#:~:text=most%20of%20the%20remainder%20invested%20in%201980" target="_blank" rel="noopener">官网全文 · 本地副本缺页 ↗</a>
+<div class="meta">落款 1981-02-27 · 查找 <span lang="en">most of the remainder invested in 1980</span></div>
+<a class="meta" href="trades.html?letter=1980">按这封信查看</a> · <a class="meta" href="decisions/1980.html">年份资料</a></div></div></article><article id="geico-1983" class="stock-row" data-years="1983" data-letters="1983" data-side="out" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#geico">GEICO · 政府雇员保险 ↑</a>
+<a class="stock-period" href="trades.html#geico-1983">1983 年</a>
+<b>减持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">GEICO 向股东回购部分股票。应其要求，伯克希尔按比例交售，交易前后的持股比例保持不变。</p><p class="stock-limit">此处减持指股数下降。公司股东对所得款的税务处理也不能直接套给个人。</p>
+<p class="stock-related"><a href="research.html#1983-geico-proportional-tender">研究问题与资料缺口 →</a></p></div>
+<div><div class="letter-ref"><a data-letter="1983" href="data/letters/1983.pdf#page=7" target="_blank" rel="noopener">1983 年信 · PDF 第 7 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/1983.html#:~:text=we%20tendered%20a%20quantity%20of%20shares" target="_blank" rel="noopener">官网全文 · 本地副本缺页 ↗</a>
+<div class="meta">落款 1984-03-14 · 查找 <span lang="en">we tendered a quantity of shares</span></div>
+<a class="meta" href="trades.html?letter=1983">按这封信查看</a> · <a class="meta" href="decisions/1983.html">年份资料</a></div></div></article><article id="geico-1995" class="stock-row" data-years="1995" data-letters="1995" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#geico">GEICO · 政府雇员保险 ↑</a>
+<a class="stock-period" href="trades.html#geico-1995">1995 年达成协议</a>
+<b>收购</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">同意以 23 亿美元买下尚未持有的约一半股份。此前 GEICO 的回购已经提高了伯克希尔的持股比例。</p><p class="stock-limit">协议在 1995 年达成，年后完成。控制权交易还改变了经营和资本配置责任。</p>
+<p class="stock-related"><a href="research.html#1995-geico-full-control">研究问题与资料缺口 →</a></p></div>
+<div><div class="letter-ref"><a href="https://www.berkshirehathaway.com/letters/1995.html#:~:text=we%20agreed%20to%20pay%20%242.3%20billion" target="_blank" rel="noopener">1995 年信 · 官网段落 ↗</a> <span class="meta">本地副本缺此段</span>
+<div class="meta">落款 1996-03-01 · 查找 <span lang="en">we agreed to pay $2.3 billion</span></div>
+<a class="meta" href="trades.html?letter=1995">按这封信查看</a> · <a class="meta" href="decisions/1995.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　先辨认谁在投资。年轻时的个人账户、保险公司的少数股权和全资经营，面对的资金来源、投票权与责任各不相同。</div>
+<p class="stock-links"><a href="trades.html#geico">看这家公司的全部记录（6）</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="wpc" data-name="华盛顿邮报公司 · Graham Holdings Washington Post WPC 格雷厄姆">
+<h2>华盛顿邮报公司 · Graham Holdings</h2><p class="stock-question">从买少数股权到换回一家电视台，哪些条件变了？</p>
+<article id="wpc-buy" class="stock-row" data-years="1973" data-letters="1985" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#wpc">华盛顿邮报公司 · Graham Holdings ↑</a>
+<a class="stock-period" href="trades.html#wpc-buy">1973 年中</a>
+<b>买入</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">巴菲特在 1985 年信中回顾，当时股票总市值约 1 亿美元，他们估计业务价值在 4 亿至 5 亿美元之间，于年中买入。</p><p class="stock-limit">信里给的是整家公司估值，不是伯克希尔的投入额。电视频道牌照当年还有争议。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="1985" href="data/primary/1985.pdf#page=19" target="_blank" rel="noopener">1985 年信 · PDF 第 19 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/1985.html#:~:text=We%20bought%20all%20of%20our%20WPC%20holdings" target="_blank" rel="noopener">官网全文 · 本地副本缺页 ↗</a>
+<div class="meta">落款 1986-03-04 · 查找 <span lang="en">We bought all of our WPC holdings</span></div>
+<a class="meta" href="trades.html?letter=1985">按这封信查看</a> · <a class="meta" href="decisions/1985.html">年份资料</a></div></div></article><article id="wpc-exchange" class="stock-row" data-years="2014" data-letters="2014" data-side="out" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#wpc">华盛顿邮报公司 · Graham Holdings ↑</a>
+<a class="stock-period" href="trades.html#wpc-exchange">2014 年</a>
+<b>换出</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">以约 162 万股 Graham Holdings B 类股，换得一家持有迈阿密 WPLG 电视台、现金和伯克希尔股票的子公司。Graham Holdings 是原华盛顿邮报公司更名后的主体。</p><p class="stock-limit">这是股票与资产的交换。不能写成在市场卖光股票，也不能与报纸业务的出售混为一谈。</p>
+<p class="stock-related"><a href="https://www.berkshirehathaway.com/news/jul0114.pdf" target="_blank" rel="noopener">双方 7 月 1 日完成公告 ↗</a> · <a href="https://www.sec.gov/Archives/edgar/data/104889/000095015714000741/sc13da.htm" target="_blank" rel="noopener">13D 修订文件 · 公司旧名 ↗</a></p></div>
+<div><div class="letter-ref"><a data-letter="2014" href="data/primary/2014.pdf#page=7" target="_blank" rel="noopener">2014 年信 · PDF 第 7 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2014ltr.pdf#page=7" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2015-02-27 · 查找 <span lang="en">Graham Holdings stock</span></div>
+<a class="meta" href="trades.html?letter=2014">按这封信查看</a> · <a class="meta" href="decisions/2014.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　买入时估算资产价值，还要说明股东靠什么兑现它。几十年后的协商交易不能当成小股东在 1973 年就拥有的退出权。</div>
+<p class="stock-links"><a href="trades.html#wpc">看这家公司的全部记录（2）</a> · <a href="cases/1973-washington-post.html">进入决策练习</a> · <a href="cases/1973-washington-post-review.html">读完整复盘</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="coke" data-name="可口可乐 · Coca-Cola KO Coke">
+<h2>可口可乐 · Coca-Cola</h2><p class="stock-question">说想长期持有，就可以忽略下一笔的买价吗？</p>
+<article id="coke-1988" class="stock-row" data-years="1988" data-letters="1988" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#coke">可口可乐 · Coca-Cola ↑</a>
+<a class="stock-period" href="trades.html#coke-1988">1988 年</a>
+<b>买入</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">可口可乐和房地美优先股同时被列为当年的重大买入。信里谈长期持有时，前提是优秀的企业和管理层。</p><p class="stock-limit">1988 年信能确认大额购买和持有意愿，不能证明当时已经为未来每一次买入定好了价格。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="1988" href="data/discovery-primary/1988.pdf#page=12" target="_blank" rel="noopener">1988 年信 · PDF 第 12 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/1988.html#:~:text=In%201988%20we%20made%20major%20purchases" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 1989-02-28 · 查找 <span lang="en">In 1988 we made major purchases</span></div>
+<a class="meta" href="trades.html?letter=1988">按这封信查看</a> · <a class="meta" href="decisions/1988.html">年份资料</a></div></div></article><article id="coke-1994" class="stock-row" data-years="1994" data-letters="2022 2003" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#coke">可口可乐 · Coca-Cola ↑</a>
+<a class="stock-period" href="trades.html#coke-1994">1994 年 8 月</a>
+<b>增持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">巴菲特后来回顾，这轮持续七年的买入于当月完成。累计成本约 13 亿美元，按 2022 年信的股数口径为 4 亿股。</p><p class="stock-limit">这里记的是完成这一阶段买入的时间。不能把七年累计成本写成 1994 年 8 月一笔交易的金额。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2022" href="data/letters/2022.pdf#page=3" target="_blank" rel="noopener">2022 年信 · PDF 第 3 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2022ltr.pdf#page=3" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2023-02-25 · 查找 <span lang="en">seven-year purchase</span></div>
+<a class="meta" href="trades.html?letter=2022">按这封信查看</a> · <a class="meta" href="decisions/2022.html">年份资料</a></div><div class="letter-ref"><a data-letter="2003" href="data/letters/2003.pdf#page=19" target="_blank" rel="noopener">2003 年信 · PDF 第 19 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2003ltr.pdf#page=19" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2004-02-27 · 查找 <span lang="en">Coca-Cola in 1994</span></div>
+<a class="meta" href="trades.html?letter=2003">按这封信查看</a> · <a class="meta" href="decisions/2003.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　把买入当年的意图和多年累计投入分开。后来收到的股息可以回看，不能作为第一笔交易时已经知道的现金流。</div>
+<p class="stock-links"><a href="trades.html#coke">看这家公司的全部记录（2）</a> · <a href="research.html#1988-coca-cola-purchase">研究问题与资料缺口</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="wells" data-name="富国银行 · Wells Fargo WFC">
+<h2>富国银行 · Wells Fargo</h2><p class="stock-question">银行股下跌时，你怎样检验它能扛住多少坏账？</p>
+<article id="wells-1989" class="stock-row" data-years="1989" data-letters="1990" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#wells">富国银行 · Wells Fargo ↑</a>
+<a class="stock-period" href="trades.html#wells-1989">1989 年</a>
+<b>买入</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">1990 年信回看富国银行仓位，约六分之一是 1989 年买入的。</p><p class="stock-limit">六分之一的分母是伯克希尔当时所持股票，不能理解成买下了银行六分之一的股权。</p>
+</div>
+<div><div class="letter-ref"><a href="https://www.berkshirehathaway.com/letters/1990.html#:~:text=one-sixth%20of%20our%20position" target="_blank" rel="noopener">1990 年信 · 官网段落 ↗</a> <span class="meta">本地副本缺此段</span>
+<div class="meta">落款 1991-03-01 · 查找 <span lang="en">one-sixth of our position</span></div>
+<a class="meta" href="trades.html?letter=1990">按这封信查看</a> · <a class="meta" href="decisions/1990.html">年份资料</a></div></div></article><article id="wells-1990" class="stock-row" data-years="1990" data-letters="1990" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#wells">富国银行 · Wells Fargo ↑</a>
+<a class="stock-period" href="trades.html#wells-1990">1990 年</a>
+<b>增持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">银行股承压，市场担心西海岸房地产贷款损失。伯克希尔在这一年买入当时仓位的其余部分，持股接近 10%。巴菲特在信中估算严重坏账情景对盈利的冲击。</p><p class="stock-limit">这是他当时对银行承压能力的评估。把房地产损失假设换掉，结论也要重算。</p>
+</div>
+<div><div class="letter-ref"><a href="https://www.berkshirehathaway.com/letters/1990.html#:~:text=Our%20purchases%20of%20Wells%20Fargo" target="_blank" rel="noopener">1990 年信 · 官网段落 ↗</a> <span class="meta">本地副本缺此段</span>
+<div class="meta">落款 1991-03-01 · 查找 <span lang="en">Our purchases of Wells Fargo</span></div>
+<a class="meta" href="trades.html?letter=1990">按这封信查看</a> · <a class="meta" href="decisions/1990.html">年份资料</a></div></div></article><article id="wells-2003" class="stock-row" data-years="2003" data-letters="2003" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#wells">富国银行 · Wells Fargo ↑</a>
+<a class="stock-period" href="trades.html#wells-2003">2003 年</a>
+<b>增持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">信中报告年内又买入一些富国银行股票，同段还回顾其他大额持仓上一次调整的年份。</p><p class="stock-limit">这里没有列出该年新增股数，也没有说沿用了 1990 年的估值假设。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2003" href="data/letters/2003.pdf#page=19" target="_blank" rel="noopener">2003 年信 · PDF 第 19 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2003ltr.pdf#page=19" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2004-02-27 · 查找 <span lang="en">We bought some Wells Fargo shares</span></div>
+<a class="meta" href="trades.html?letter=2003">按这封信查看</a> · <a class="meta" href="decisions/2003.html">年份资料</a></div></div></article><article id="wells-2011" class="stock-row" data-years="2011" data-letters="2011" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#wells">富国银行 · Wells Fargo ↑</a>
+<a class="stock-period" href="trades.html#wells-2011">2011 年</a>
+<b>增持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">年内向富国银行增投 10 亿美元。巴菲特在信中强调银行盈利、资产和资本水平。</p><p class="stock-limit">这是增投金额。要判断银行的风险，还需要独立核查贷款组合。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2011" href="data/letters/2011.pdf#page=15" target="_blank" rel="noopener">2011 年信 · PDF 第 15 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2011ltr.pdf#page=15" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2012-02-25 · 查找 <span lang="en">addition we made to our Wells Fargo</span></div>
+<a class="meta" href="trades.html?letter=2011">按这封信查看</a> · <a class="meta" href="decisions/2011.html">年份资料</a></div></div></article><article id="wells-2012" class="stock-row" data-years="2012" data-letters="2012" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#wells">富国银行 · Wells Fargo ↑</a>
+<a class="stock-period" href="trades.html#wells-2012">2012 年</a>
+<b>增持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">明确披露买入更多富国银行股份，持股比例由 7.6% 升至 8.7%。</p><p class="stock-limit">信里另列由回购推高持股比例的例子。判断交易动作先找明确的买入表述。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2012" href="data/letters/2012.pdf#page=4" target="_blank" rel="noopener">2012 年信 · PDF 第 4 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2012ltr.pdf#page=4" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2013-03-01 · 查找 <span lang="en">additional shares of Wells Fargo</span></div>
+<a class="meta" href="trades.html?letter=2012">按这封信查看</a> · <a class="meta" href="decisions/2012.html">年份资料</a></div></div></article><article id="wells-2013" class="stock-row" data-years="2013" data-letters="2013" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#wells">富国银行 · Wells Fargo ↑</a>
+<a class="stock-period" href="trades.html#wells-2013">2013 年</a>
+<b>增持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">再次增持，持股比例从 8.7% 升至 9.2%。对照下一封信，2014 年的比例上升则被归于富国银行回购。</p><p class="stock-limit">只把有明确购买记载的 2013 年计为这次增持。2014 年回购是对照资料。</p>
+<p class="stock-related"><a href="https://www.berkshirehathaway.com/letters/2014ltr.pdf#page=5" target="_blank" rel="noopener">对照 2014 年信第 5 页 · 富国银行回购 ↗</a></p></div>
+<div><div class="letter-ref"><a data-letter="2013" href="data/letters/2013.pdf#page=4" target="_blank" rel="noopener">2013 年信 · PDF 第 4 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2013ltr.pdf#page=4" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2014-02-28 · 查找 <span lang="en">additional shares of Wells Fargo</span></div>
+<a class="meta" href="trades.html?letter=2013">按这封信查看</a> · <a class="meta" href="decisions/2013.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　把贷款损失与拨备前的盈利能力对照，分别估计暂时冲击和资本永久受损。管理层评价与市场恐慌都不能代替这笔计算。</div>
+<p class="stock-links"><a href="trades.html#wells">看这家公司的全部记录（6）</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="ibm" data-name="IBM · 国际商业机器 ">
+<h2>IBM · 国际商业机器</h2><p class="stock-question">连续加仓时，回购能抵消业务恶化吗？</p>
+<article id="ibm-buy" class="stock-row" data-years="2011" data-letters="2011" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#ibm">IBM · 国际商业机器 ↑</a>
+<a class="stock-period" href="trades.html#ibm-buy">2011 年</a>
+<b>买入</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">以约 109 亿美元购入 6,390 万股 IBM。巴菲特赞赏其财务管理，专门推演了持续回购时股价对长期股东的影响。</p><p class="stock-limit">回购是分析的一部分。同一段也承认未来盈利至关重要，回购规模只是当时设想。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2011" href="data/letters/2011.pdf#page=3" target="_blank" rel="noopener">2011 年信 · PDF 第 3 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2011ltr.pdf#page=3" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2012-02-25 · 查找 <span lang="en">63.9 million shares of IBM</span></div>
+<a class="meta" href="trades.html?letter=2011">按这封信查看</a> · <a class="meta" href="decisions/2011.html">年份资料</a></div><div class="letter-ref"><a data-letter="2011" href="data/letters/2011.pdf#page=6" target="_blank" rel="noopener">2011 年信 · PDF 第 6 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2011ltr.pdf#page=6" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2012-02-25 · 查找 <span lang="en">Let’s use IBM</span></div>
+<a class="meta" href="trades.html?letter=2011">按这封信查看</a> · <a class="meta" href="decisions/2011.html">年份资料</a></div></div></article><article id="ibm-2012" class="stock-row" data-years="2012" data-letters="2012" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#ibm">IBM · 国际商业机器 ↑</a>
+<a class="stock-period" href="trades.html#ibm-2012">2012 年</a>
+<b>增持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">年内增持 IBM，持股比例由 5.5% 升至 6.0%。同段对可口可乐和美国运通则明确提到了回购。</p><p class="stock-limit">持股比例的变化不能直接折算为伯克希尔当年的买入股数。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2012" href="data/letters/2012.pdf#page=4" target="_blank" rel="noopener">2012 年信 · PDF 第 4 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2012ltr.pdf#page=4" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2013-03-01 · 查找 <span lang="en">IBM (6.0% versus 5.5%)</span></div>
+<a class="meta" href="trades.html?letter=2012">按这封信查看</a> · <a class="meta" href="decisions/2012.html">年份资料</a></div></div></article><article id="ibm-2013" class="stock-row" data-years="2013" data-letters="2013" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#ibm">IBM · 国际商业机器 ↑</a>
+<a class="stock-period" href="trades.html#ibm-2013">2013 年</a>
+<b>增持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">再次买入 IBM，持股比例由 6.0% 升至 6.3%。</p><p class="stock-limit">确认了动作，但未在这里逐笔解释买入理由。旧仓的盈利预期需要重新检验。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2013" href="data/letters/2013.pdf#page=4" target="_blank" rel="noopener">2013 年信 · PDF 第 4 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2013ltr.pdf#page=4" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2014-02-28 · 查找 <span lang="en">IBM (6.3% versus 6.0%)</span></div>
+<a class="meta" href="trades.html?letter=2013">按这封信查看</a> · <a class="meta" href="decisions/2013.html">年份资料</a></div></div></article><article id="ibm-2014" class="stock-row" data-years="2014" data-letters="2014" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#ibm">IBM · 国际商业机器 ↑</a>
+<a class="stock-period" href="trades.html#ibm-2014">2014 年</a>
+<b>增持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">继续买入，持股比例由 6.3% 升至 7.8%。同年富国银行等三家公司的比例上升则由各自回购推动。</p><p class="stock-limit">连续增持并不能验证最初的盈利假设。仅凭比例也无法还原平均买价。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2014" href="data/primary/2014.pdf#page=5" target="_blank" rel="noopener">2014 年信 · PDF 第 5 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2014ltr.pdf#page=5" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2015-02-27 · 查找 <span lang="en">purchased additional shares of IBM</span></div>
+<a class="meta" href="trades.html?letter=2014">按这封信查看</a> · <a class="meta" href="decisions/2014.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　分开估计未来盈利和股份数量。回购减少分母，盈利若下降得更快，每股价值仍可能受损。</div>
+<p class="stock-links"><a href="trades.html#ibm">看这家公司的全部记录（4）</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="amex" data-name="美国运通 · American Express Amex AXP">
+<h2>美国运通 · American Express</h2><p class="stock-question">“基本买完”是不是从此一股没买？</p>
+<article id="amex-buy" class="stock-row" data-years="1995" data-letters="2022" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#amex">美国运通 · American Express ↑</a>
+<a class="stock-period" href="trades.html#amex-buy">至 1995 年</a>
+<b>买入</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">2022 年信回顾，美国运通这轮买入到 1995 年基本完成，累计成本约 13 亿美元。</p><p class="stock-limit">基本完成仍给后续调整留有余地。这个数也不能算作当年一次买入。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2022" href="data/letters/2022.pdf#page=4" target="_blank" rel="noopener">2022 年信 · PDF 第 4 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2022ltr.pdf#page=4" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2023-02-25 · 查找 <span lang="en">essentially completed in 1995</span></div>
+<a class="meta" href="trades.html?letter=2022">按这封信查看</a> · <a class="meta" href="decisions/2022.html">年份资料</a></div></div></article><article id="amex-add" class="stock-row" data-years="1998" data-letters="1998 2003" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#amex">美国运通 · American Express ↑</a>
+<a class="stock-period" href="trades.html#amex-add">1998 年</a>
+<b>增持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">1998 年信明确记载，小幅增加美国运通持仓。2003 年信回看时也将 1998 年列为上次调整年份。</p><p class="stock-limit">这两封信能核对动作与年份，不能重建逐笔成交价。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="1998" href="data/letters/1998.pdf#page=10" target="_blank" rel="noopener">1998 年信 · PDF 第 10 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/1998pdf.pdf#page=10" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 1999-03-01 · 查找 <span lang="en">slightly increased our holdings in American Express</span></div>
+<a class="meta" href="trades.html?letter=1998">按这封信查看</a> · <a class="meta" href="decisions/1998.html">年份资料</a></div><div class="letter-ref"><a data-letter="2003" href="data/letters/2003.pdf#page=19" target="_blank" rel="noopener">2003 年信 · PDF 第 19 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2003ltr.pdf#page=19" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2004-02-27 · 查找 <span lang="en">American Express in 1998</span></div>
+<a class="meta" href="trades.html?letter=2003">按这封信查看</a> · <a class="meta" href="decisions/2003.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　用相邻年份的披露检查多年后的概述。概述能说明投资的大致阶段，却会省略后来幅度较小的动作。</div>
+<p class="stock-links"><a href="trades.html#amex">看这家公司的全部记录（2）</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="mcd" data-name="麦当劳 · McDonald’s ">
+<h2>麦当劳 · McDonald’s</h2><p class="stock-question">自认卖错了，足以证明当初卖出的逻辑有问题吗？</p>
+<article id="mcd-sale" class="stock-row" data-years="1998" data-letters="1998" data-side="out" data-who="buffett">
+<div class="stock-date"><a class="stock-context" href="trades.html#mcd">麦当劳 · McDonald’s ↑</a>
+<a class="stock-period" href="trades.html#mcd-sale">1998 年</a>
+<b>卖出</b><span>伯克希尔 · 巴菲特自述</span></div>
+<div><p class="stock-fact">巴菲特说自己当年的组合操作拖累了收益，尤其把卖出麦当劳称为一个大错误。</p><p class="stock-limit">这段没有给出卖出数量或是否清仓，也未说明卖出的原始理由。两者都保留未知。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="1998" href="data/letters/1998.pdf#page=10" target="_blank" rel="noopener">1998 年信 · PDF 第 10 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/1998pdf.pdf#page=10" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 1999-03-01 · 查找 <span lang="en">my decision to sell McDonald</span></div>
+<a class="meta" href="trades.html?letter=1998">按这封信查看</a> · <a class="meta" href="decisions/1998.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　先追查卖出当时的理由和可替代机会。年末自评只说明他如何回看这一年，不能提供一个放之四海皆准的卖出规则。</div>
+<p class="stock-links"><a href="trades.html#mcd">看这家公司的全部记录（1）</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="rjr" data-name="RJR Nabisco · 纳贝斯克 ">
+<h2>RJR Nabisco · 纳贝斯克</h2><p class="stock-question">收购要约只接受部分股份，余下的怎么办？</p>
+<article id="rjr-add" class="stock-row" data-years="1989" data-letters="1988" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#rjr">RJR Nabisco · 纳贝斯克 ↑</a>
+<a class="stock-period" href="trades.html#rjr-add">1989 年 1 月</a>
+<b>增持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">1988 年末持有 334.2 万股并列作套利头寸。写信时已经过了次年 1 月，信中补述持仓增至约 400 万股。</p><p class="stock-limit">1 月在 1988 年末之后。这里讨论公开收购中的套利头寸，不能据此推断长期经营判断。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="1988" href="data/discovery-primary/1988.pdf#page=16" target="_blank" rel="noopener">1988 年信 · PDF 第 16 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/1988.html#:~:text=In%20January%20we%20increased%20our%20holdings" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 1989-02-28 · 查找 <span lang="en">In January we increased our holdings</span></div>
+<a class="meta" href="trades.html?letter=1988">按这封信查看</a> · <a class="meta" href="decisions/1988.html">年份资料</a></div></div></article><article id="rjr-exit" class="stock-row" data-years="1989" data-letters="1988" data-side="out" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#rjr">RJR Nabisco · 纳贝斯克 ↑</a>
+<a class="stock-period" href="trades.html#rjr-exit">1989 年 2 月</a>
+<b>退出</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">约 300 万股被 KKR 要约接纳，退回的股份随即在市场卖出，套利仓位全部退出。</p><p class="stock-limit">要约与市场卖出是两条成交路径。这里按同一次退出处理。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="1988" href="data/discovery-primary/1988.pdf#page=16" target="_blank" rel="noopener">1988 年信 · PDF 第 16 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/1988.html#:~:text=in%20February%20we%20eliminated%20our%20position" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 1989-02-28 · 查找 <span lang="en">in February we eliminated our position</span></div>
+<a class="meta" href="trades.html?letter=1988">按这封信查看</a> · <a class="meta" href="decisions/1988.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　分别估计要约失败和只接受部分股份的代价。已公布交易仍有不确定性，不能把报价减买价直接当成可得利润。</div>
+<p class="stock-links"><a href="trades.html#rjr">看这家公司的全部记录（2）</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="freddie" data-name="房地美 · Freddie Mac Federal Home Loan Mortgage">
+<h2>房地美 · Freddie Mac</h2><p class="stock-question">长期持有的意愿，后来为什么没能约束卖出？</p>
+<article id="freddie-buy" class="stock-row" data-years="1988" data-letters="1988" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#freddie">房地美 · Freddie Mac ↑</a>
+<a class="stock-period" href="trades.html#freddie-buy">1988 年</a>
+<b>买入</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">房地美优先股与可口可乐一同被列为年度重要买入，信中表达了长期持有意愿。</p><p class="stock-limit">信中明确指优先股。要比较多年后的持仓，须另核证券类别和期间转换。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="1988" href="data/discovery-primary/1988.pdf#page=12" target="_blank" rel="noopener">1988 年信 · PDF 第 12 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/1988.html#:~:text=Federal%20Home%20Loan%20Mortgage%20Pfd." target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 1989-02-28 · 查找 <span lang="en">Federal Home Loan Mortgage Pfd.</span></div>
+<a class="meta" href="trades.html?letter=1988">按这封信查看</a> · <a class="meta" href="decisions/1988.html">年份资料</a></div></div></article><article id="freddie-sale" class="stock-row" data-years="2000" data-letters="2000" data-side="out" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#freddie">房地美 · Freddie Mac ↑</a>
+<a class="stock-period" href="trades.html#freddie-sale">2000 年</a>
+<b>减持</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">这一年卖掉了所持房地美和房利美股份中的几乎全部。</p><p class="stock-limit">原信未说明剩余股数或逐项原因。不能把“几乎全部”写成清仓，也不能断言都是 1988 年的原股。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2000" href="data/letters/2000.pdf#page=11" target="_blank" rel="noopener">2000 年信 · PDF 第 11 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2000pdf.pdf#page=11" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2001-02-28 · 查找 <span lang="en">sold nearly all of our Freddie Mac</span></div>
+<a class="meta" href="trades.html?letter=2000">按这封信查看</a> · <a class="meta" href="decisions/2000.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　找到明确的出售记录后，仍要核对证券类别和期间变化。即使知道后来发生了危机，也不能倒推当年卖出的具体原因。</div>
+<p class="stock-links"><a href="trades.html#freddie">看这家公司的全部记录（2）</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="bofa" data-name="美国银行 · Bank of America BAC">
+<h2>美国银行 · Bank of America</h2><p class="stock-question">对一家银行的信任，值多少合同保护？</p>
+<article id="bofa-buy" class="stock-row" data-years="2011" data-letters="2011" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#bofa">美国银行 · Bank of America ↑</a>
+<a class="stock-period" href="trades.html#bofa-buy">2011 年</a>
+<b>买入</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">投资 50 亿美元取得美国银行 6% 优先股，并获可按每股 7.14 美元买入 7 亿股普通股的认股权证。信中也谈到新管理层仍需时间解决旧问题。</p><p class="stock-limit">优先股投资与行权购买普通股要分开记。6% 是优先股股息率。</p>
+<p class="stock-related"><a href="trades.html#goldman-buy">关联交易 · 高盛 · Goldman Sachs 买入 →</a></p></div>
+<div><div class="letter-ref"><a data-letter="2011" href="data/letters/2011.pdf#page=3" target="_blank" rel="noopener">2011 年信 · PDF 第 3 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2011ltr.pdf#page=3" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2012-02-25 · 查找 <span lang="en">preferred stock of Bank of America</span></div>
+<a class="meta" href="trades.html?letter=2011">按这封信查看</a> · <a class="meta" href="decisions/2011.html">年份资料</a></div><div class="letter-ref"><a data-letter="2011" href="data/letters/2011.pdf#page=15" target="_blank" rel="noopener">2011 年信 · PDF 第 15 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2011ltr.pdf#page=15" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2012-02-25 · 查找 <span lang="en">At Bank of America</span></div>
+<a class="meta" href="trades.html?letter=2011">按这封信查看</a> · <a class="meta" href="decisions/2011.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　先算优先股本身承担的风险，再判断额外认股权的价值。不能把将来行权可以买到的股数记成当日已经持有的普通股。</div>
+<p class="stock-links"><a href="trades.html#bofa">看这家公司的全部记录（1）</a> · <a href="#stock-search">回到筛选 ↑</a></p></section><section class="stock-company" id="japan" data-name="日本五大商社 伊藤忠 丸红 三菱商事 三井物产 住友商事 Itochu Marubeni Mitsubishi Mitsui Sumitomo">
+<h2>日本五大商社</h2><p class="stock-question">同样买入日股，汇率风险也会一样吗？</p>
+<article id="japan-buy" class="stock-row" data-years="2019" data-letters="2024" data-side="in" data-who="company">
+<div class="stock-date"><a class="stock-context" href="trades.html#japan">日本五大商社 ↑</a>
+<a class="stock-period" href="trades.html#japan-buy">2019 年 7 月开始</a>
+<b>买入</b><span>伯克希尔</span></div>
+<div><p class="stock-fact">2024 年信将伊藤忠、丸红、三菱商事、三井物产和住友商事列为一组，回顾首次购买始于 2019 年 7 月。最初吸引他们的是对照财务记录后看到的低价。</p><p class="stock-limit">作为一组投资记录。信中没有给出五家各自首笔成交日，也没有说当时已经完全对冲汇率风险。</p>
+</div>
+<div><div class="letter-ref"><a data-letter="2024" href="data/letters/2024.pdf#page=11" target="_blank" rel="noopener">2024 年信 · PDF 第 11 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2024ltr.pdf#page=11" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2025-02-22 · 查找 <span lang="en">first purchases involving the five</span></div>
+<a class="meta" href="trades.html?letter=2024">按这封信查看</a> · <a class="meta" href="decisions/2024.html">年份资料</a></div><div class="letter-ref"><a data-letter="2024" href="data/letters/2024.pdf#page=10" target="_blank" rel="noopener">2024 年信 · PDF 第 10 页 ↗</a> <a class="meta" href="https://www.berkshirehathaway.com/letters/2024ltr.pdf#page=10" target="_blank" rel="noopener">官网原文 ↗</a>
+<div class="meta">落款 2025-02-22 · 查找 <span lang="en">ITOCHU, Marubeni</span></div>
+<a class="meta" href="trades.html?letter=2024">按这封信查看</a> · <a class="meta" href="decisions/2024.html">年份资料</a></div></div></article><div class="stock-take"><b>复盘时想一想</b>　把企业回报、日元融资成本和汇率影响分开检验。伯克希尔后来逐步增加日元借款，个人投资者的资金条件可能完全不同。</div>
+<p class="stock-links"><a href="trades.html#japan">看这家公司的全部记录（1）</a> · <a href="#stock-search">回到筛选 ↑</a></p></section></div>
+<dialog id="stock-reader" aria-labelledby="reader-title">
+<header><h2 id="reader-title">对照原信</h2><form method="dialog"><button class="secondary">关闭</button></form></header>
+<div class="reader-body"><div class="reader-notes">
+<label>这封信关联的记录<select id="reader-choice"></select></label>
+<p id="reader-actor" class="meta"></p><p id="reader-fact"></p><p id="reader-limit" class="stock-limit"></p>
+<p>原文查找　<strong id="reader-phrase" lang="en"></strong></p>
+<a id="reader-pdf" target="_blank" rel="noopener"></a></div>
+<iframe title="股东信 PDF 原页"></iframe></div></dialog>
+<p class="footnote">截至 2026-12-15，仅核读所引段落和表格，独立人工审阅待完成。原信中的“我们”按伯克希尔记载，明确第一人称的个人行动另标。1951、1952 年的个人交易来自后来的回忆。落款不代表首次公开日期。<a href="data/stock-decisions.json">下载记录</a> · <a href="method.html">研究方法</a></p>
+<script src="assets/trades.js" defer></script></main>
+<footer>以股东信提出问题，以历史材料检验判断。资料范围：1957—2024。<br>
+<a href="method.html">研究方法与边界</a> · <a href="performance.html">历史收益的口径</a> · <a href="https://github.com/zihaomu/dont-learn-buffett">项目源码</a></footer>
+
+</body></html>

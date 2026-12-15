@@ -5,6 +5,75 @@
 .topbar nav{flex-wrap:wrap}.discovery-entry .queue{margin-top:0}.discovery-entry article{border-style:solid;background:var(--card);color:var(--ink);padding:27px}.discovery-entry h2{font-family:Georgia,"Songti SC",serif;font-size:25px;font-weight:500;line-height:1.5;margin:8px 0 14px}.discovery-entry .button{margin-top:8px}.research-counts{display:flex;gap:28px;flex-wrap:wrap;padding:16px 0;color:var(--muted);font-size:14px}.research-counts strong{font:32px Georgia,serif;color:var(--green);margin-right:8px}.reading-feature{border:1px solid var(--line);background:var(--card);padding:28px;margin:28px 0}.reading-feature h2{font-family:Georgia,"Songti SC",serif;font-weight:500;line-height:1.4}.discovery-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:20px 0 40px}.discovery-card{background:var(--card);border:1px solid var(--line);padding:26px;scroll-margin-top:24px;min-width:0}.discovery-card h3{font-family:Georgia,"Songti SC",serif;font-weight:500;font-size:24px;line-height:1.5;margin:10px 0}.discovery-card p,.discovery-card li{font-size:14px}.discovery-card b{font-weight:550;color:var(--green)}.discovery-card summary{cursor:pointer;border-top:1px solid var(--line);padding-top:13px;color:var(--green);font-size:14px}.discovery-card ol,.source-locators{padding-left:22px}.source-locators{overflow-wrap:anywhere}.prose table{table-layout:fixed}.prose td,.prose th{overflow-wrap:anywhere;vertical-align:top}
 @media(max-width:700px){.discovery-grid{grid-template-columns:1fr}.discovery-card,.discovery-entry article,.reading-feature{padding:21px}.research-counts{gap:18px}.research-counts strong{font-size:27px}.prose td,.prose th{padding:9px 7px;font-size:13px}}
 .case-heading h1{text-wrap:balance}.reading-feature .actions .button{flex:0 0 auto}
+.stock-head{max-width:780px}
+.stock-head h1{font:500 clamp(30px,4vw,48px)/1.35 Georgia,"Songti SC",serif;margin:8px 0 16px;text-wrap:balance}
+.stock-head>p:not([class]){font-size:18px}
+#stock-filter{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr auto;gap:14px;align-items:end}
+#stock-search{margin:32px 0;padding:22px 0 16px;border-block:1px solid var(--line)}
+#stock-filter label{font-size:13px;color:var(--muted);min-width:0}
+#stock-filter input[type=search],#stock-filter select,#stock-filter button,#reader-choice{font:inherit;font-size:16px;display:block;width:100%;margin-top:5px;background:var(--card);border:1px solid #aab4ab;padding:8px 10px;color:var(--ink);height:46px;border-radius:3px}
+#stock-filter button{background:var(--green);color:var(--card);padding:8px 18px}
+#stock-filter .stock-who{grid-column:1/-1;display:flex;align-items:center;gap:8px;cursor:pointer;color:var(--ink);font-size:15px}
+.stock-who input{accent-color:var(--green);margin:0;width:17px;height:17px}
+.stock-note{max-width:720px;font-size:14px}.stock-note summary{cursor:pointer;color:var(--green)}
+.stock-bar{display:flex;gap:16px;align-items:baseline;justify-content:space-between;margin-top:14px;font-size:14px}
+.stock-bar summary{cursor:pointer;list-style-position:inside;text-align:right;color:var(--green)}
+.stock-directory{display:flex;flex-wrap:wrap;gap:8px 22px;padding:16px 0}
+.stock-examples{font-size:14px;margin:12px 0 0}
+.stock-company{padding:8px 0 26px;margin-bottom:30px}
+.stock-company h2{font:550 clamp(26px,3vw,36px)/1.4 Georgia,"Songti SC",serif;margin:0}
+.stock-question{font-size:18px;margin:5px 0 20px;color:var(--green)}
+.stock-row{display:grid;grid-template-columns:1fr 2.45fr 1.5fr;gap:30px;border-top:1px solid var(--line);padding:24px 0}
+.stock-row:target,.stock-company:target h2{background:#f6e9d5;box-shadow:0 0 0 6px #f6e9d5}
+.stock-date a{display:block;font:500 18px/1.5 Georgia,serif;text-decoration:none;color:var(--ink);margin-bottom:6px}
+.stock-row:not(:target) .stock-context{display:none}
+.stock-row:target .stock-context{display:block;font:inherit;font-weight:600;color:var(--green);text-decoration:underline}
+.stock-date b{color:var(--green);margin-right:10px}
+[data-side=out] .stock-date b{color:var(--accent)}
+.stock-date span,.stock-limit,.stock-related,.stock-links,.stock-return{font-size:14px}
+.stock-date span,.stock-limit{color:#53615c}
+.stock-row p{margin:0 0 10px}
+.stock-row>div{min-width:0;overflow-wrap:anywhere}
+.letter-ref{font-size:15px;border-left:2px solid var(--line);padding-left:15px}
+.letter-ref+.letter-ref{margin-top:16px}
+.letter-ref>a:first-child{font-weight:600;margin-right:10px}
+.compare-letter{display:block;padding:4px 12px;margin:9px 0 0;background:var(--wash);color:var(--green);border:1px solid #b8c8bd;border-radius:3px;font-size:14px}
+.compare-letter:hover{background:var(--green);color:white}
+#stock-reader{background:var(--paper);color:var(--ink);border:0;width:min(1340px,96vw);max-width:96vw;padding:0}
+#stock-reader::backdrop{background:#162320ad}
+#stock-reader header{display:flex;align-items:center;justify-content:space-between;padding:10px 20px;border-bottom:1px solid var(--line)}
+#stock-reader h2{font:500 22px Georgia,"Songti SC",serif;margin:0}
+#stock-reader button{padding:4px 14px}
+.reader-body{display:grid;grid-template-columns:minmax(310px,32%) 1fr;height:calc(90dvh - 64px)}
+.reader-notes{min-width:0;overflow:auto;overflow-wrap:anywhere;padding:22px}
+.reader-notes label{font-size:14px;color:var(--green)}
+.reader-body iframe{width:100%;height:100%;border:none;background:var(--wash)}
+body:has(#stock-reader[open]){overflow:hidden}
+.stock-take,.year-trades{background:var(--wash);padding:16px 20px;border-left:3px solid var(--green)}
+.year-trades{margin:22px 0}
+.year-trades summary{cursor:pointer;color:var(--green);font-weight:600}
+.stock-links{line-height:2.1}
+.trade-entry{display:flex;align-items:center;justify-content:space-between;gap:16px 30px;padding:18px 22px;background:var(--wash);border-left:3px solid var(--green);margin:0 0 32px}
+.trade-entry p{font-size:14px;margin:2px 0}
+.trade-entry>a{flex-shrink:0}
+@media(max-width:850px){
+  .reader-body{grid-template-columns:1fr;grid-template-rows:42% 58%}
+  .reader-notes{padding:12px 16px}
+  .stock-row{grid-template-columns:1fr;gap:8px}
+  .stock-date a{display:inline;margin-right:15px}
+  #stock-filter{grid-template-columns:1fr 1fr}
+  #stock-filter label:first-child{grid-column:1/-1}
+  .trade-entry{display:block}.trade-entry>a{display:inline-block;margin-top:10px}
+}
+@media(max-width:560px){
+  .topbar nav{gap:10px 16px}
+  #stock-filter{gap:8px}
+  #stock-filter select{padding:6px 3px}
+  .stock-bar{display:block}.stock-bar summary{text-align:left}
+  .stock-examples a{display:inline-block}.stock-examples{font-size:13px}
+  .stock-row{padding:18px 0}.stock-date a{font-size:16px}
+  .letter-ref{padding-left:10px}.stock-take,.year-trades{padding:13px 15px}
+}
 .hero{grid-template-columns:1fr 1.1fr;gap:clamp(28px,5vw,70px);align-items:center}
 .hero .lede{max-width:23em;font-size:18px}
 .hero-links,.dispatch-links{display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap;font-size:14px}
