@@ -603,6 +603,26 @@
     ],
     "reviewed_at": "2026-10-07"
   },
+  "1990": {
+    "original_url": "https://www.berkshirehathaway.com/letters/1990.html",
+    "review_status": "incomplete_copy",
+    "completeness_status": "truncated",
+    "completeness_note": "已目检第 3 页，收益表在 See 处截断。富国银行买入和房地产贷款风险讨论只在官方完整网页核读。",
+    "document_date": "1991-03-01",
+    "date_locator": "官方网页信末 March 1, 1991",
+    "tasks": ["核对其余章节和首次公开日期", "保留原副本及哈希"],
+    "reviewed_at": "2026-12-15"
+  },
+  "1995": {
+    "original_url": "https://www.berkshirehathaway.com/letters/1995.html",
+    "review_status": "incomplete_copy",
+    "completeness_status": "truncated",
+    "completeness_note": "已目检第 5 页，正文在 Nebraska Furnitur 处截断。GEICO 章节中个人账户与伯克希尔的不同交易请查官方网页。",
+    "document_date": "1996-03-01",
+    "date_locator": "官方网页信末 March 1, 1996",
+    "tasks": ["核对其余章节和首次公开日期", "保留原副本及哈希"],
+    "reviewed_at": "2026-12-15"
+  },
   "1993": {
     "original_url": "https://www.berkshirehathaway.com/letters/1993.html",
     "author": "Warren E. Buffett",

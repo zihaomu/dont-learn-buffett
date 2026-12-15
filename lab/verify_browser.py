@@ -47,6 +47,66 @@ def check_tesco_replay(page, base):
     expect(page.locator('nav [aria-current]')).to_have_text('01 判断')
 
 
+def check_stock_links(page, base):
+    page.goto(base + '/index.html')
+    page.locator('.trade-entry a').click()
+    data = page.request.get(base + '/data/stock-decisions.json').json()
+    visible = page.locator('.stock-row:visible')
+    expect(visible).to_have_count(len(data['trades']))
+    page.locator('[name="letter"]').select_option('2008')
+    expect(page.locator('#conoco-buy')).to_be_visible()
+    expect(page.locator('#conoco-funding')).to_be_visible()
+    if page.evaluate('navigator.pdfViewerEnabled !== false'):
+        page.locator('#conoco-buy .compare-letter').click()
+        expect(page.locator('#reader-fact')).to_contain_text('大量买入')
+        expect(page.locator('#stock-reader iframe')).to_have_attribute('src', re.compile(r'2008.pdf#page=15'))
+        page.locator('#reader-choice').select_option(label='高盛 · Goldman Sachs · 2008 年 9 月公布 买入 · 第 15 页')
+        expect(page.locator('#reader-fact')).to_contain_text('优先股')
+        page.locator('#stock-reader button').click()
+        expect(page.locator('#stock-reader')).to_be_hidden()
+    page.locator('[name="who"]').check()
+    page.locator('[name="side"]').select_option('out')
+    page.reload()
+    expect(page.locator('#conoco-buy')).to_be_hidden()
+    expect(page.locator('#conoco-funding')).to_be_visible()
+    expect(page.locator('#goldman-buy')).to_be_hidden()
+    page.locator('#conoco-funding a[href="trades.html#goldman-buy"]').click()
+    expect(page.locator('#goldman-buy .stock-context')).to_contain_text('高盛')
+    expect(visible).to_have_count(len(data['trades']))
+    page.locator('[name="q"]').fill('中石油')
+    page.locator('[name="year"]').select_option('2003')
+    expect(visible).to_have_count(1)
+    expect(page.locator('#petrochina-buy')).to_be_visible()
+    page.locator('[name="letter"]').select_option('2008')
+    expect(page.locator('#stock-count')).to_contain_text('没有')
+    page.locator('#stock-filter [type=reset]').click()
+    expect(visible).to_have_count(len(data['trades']))
+    page.goto(base + '/decisions/1988.html')
+    page.locator('.year-trades summary').click()
+    page.locator('.year-trades a[href="../trades.html?letter=1988"]').click()
+    expect(page.locator('#rjr-exit')).to_contain_text('1989 年 2 月')
+    page.locator('[name="year"]').select_option('1988')
+    expect(page.locator('#rjr-exit')).to_be_hidden()
+    page.locator('.stock-bar summary').click()
+    page.locator('.stock-directory a[href="trades.html#geico"]').click()
+    expect(page.locator('#geico-1951')).to_contain_text('巴菲特个人账户')
+    expect(page.locator('#geico-1951 .letter-ref a').first).to_have_attribute('href', re.compile(r'1995.html#:~:text='))
+    page.goto(base + '/cases/2014-tesco-reassessment.html')
+    expect(page.locator('.stock-return')).to_be_hidden()
+    page.goto(base + '/cases/2014-tesco-reassessment-review.html')
+    page.locator('.stock-return a').click()
+    expect(page.locator('#tesco .stock-row')).to_have_count(3)
+    expect(page.locator('#tesco-2013 .letter-ref')).to_have_count(2)
+    if page.evaluate('navigator.pdfViewerEnabled !== false'):
+        page.locator('#tesco-2014 .compare-letter').click()
+        old_frame = page.locator('#stock-reader iframe').element_handle()
+        expect(page.locator('#stock-reader iframe')).to_have_attribute('src', re.compile('2014.pdf#page=17&'))
+        page.locator('#reader-choice').select_option(label='IBM · 国际商业机器 · 2014 年 增持 · 第 5 页')
+        expect(page.locator('#stock-reader iframe')).to_have_attribute('src', re.compile('2014.pdf#page=5&'))
+        assert not old_frame.evaluate('node => node.isConnected'), 'PDF viewer could remain on the previous page'
+        page.locator('#stock-reader button').click()
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--url", default="http://127.0.0.1:8765")
@@ -92,6 +152,7 @@ def main() -> None:
             args.screenshots.mkdir(parents=True, exist_ok=True)
             page.screenshot(path=str(args.screenshots / "home-desktop.png"), full_page=True)
         check_tesco_replay(page, base)
+        check_stock_links(page, base)
         page.goto(base + "/index.html")
         page.get_by_role("navigation", name="主导航").get_by_role("link", name="决策地图").click()
         discovery_response = page.request.get(base + "/data/discovery.json")
@@ -459,7 +520,7 @@ def main() -> None:
         for width in (390, 768):
             page.set_viewport_size({"width": width, "height": 844})
             routes = ["index.html", "performance.html", "years.html", "sources.html", "research.html", "readings/patience-or-delay.html", "decisions/2013.html", "decisions/1958.html", "decisions/1961.html", "decisions/1962.html", "decisions/1963.html", "decisions/1964.html", "decisions/1965.html", "decisions/1966.html", "decisions/1967.html", "decisions/1989.html", "decisions/1993.html"]
-            routes += ['decisions/1968.html', 'cases/tesco-replay.html']
+            routes += ['decisions/1968.html', 'cases/tesco-replay.html', 'trades.html', 'trades.html#geico-1951']
             routes += [f'decisions/{year}.html' for year in (1987, 1991, 1992)]
             routes += [f'decisions/{year}.html' for year in range(1970, 1981)]
             routes += [f'decisions/{year}.html' for year in (2009, 2010)]
@@ -552,6 +613,10 @@ def main() -> None:
         expect(fallback.locator("#review")).to_be_visible()
         nojs = browser.new_context(java_script_enabled=False)
         static = nojs.new_page()
+        static.goto(base + '/trades.html#tesco')
+        expect(static.locator('#stock-filter')).to_be_hidden()
+        expect(static.locator('#tesco-2014 .letter-ref a').first).to_have_attribute('href', re.compile('2014.pdf#page=17'))
+        expect(static.locator('#geico-1952')).to_be_visible()
         static.goto(base + '/cases/tesco-replay.html')
         expect(static.locator('noscript a')).to_be_visible()
         expect(static.locator('form').first).to_be_hidden()

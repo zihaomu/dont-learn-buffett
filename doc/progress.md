@@ -1,8 +1,10 @@
 # 按项目方向落地：进度与证据
 
-更新于 2026-12-14。[公开试读版](https://zihaomu.github.io/dont-learn-buffett/)已上线。源码在 `zihaomu/geoduck`，补证与站点改造分别为 `8441f6c`、`fb98d51`。仅将默认构建产物发布到 `gh-pages`，未改动 `main`。独立人工审阅与真实试读待完成。
+更新于 2026-12-15。[公开试读版](https://zihaomu.github.io/dont-learn-buffett/)已上线。源码在 `zihaomu/geoduck`，仅将默认构建产物发布到 `gh-pages`，未改动 `main`。独立人工审阅与真实试读待完成。
 
 ## 已落地
+
+- [股东信与买卖](https://zihaomu.github.io/dont-learn-buffett/trades.html)把 19 封信、20 组投资和 47 条买卖记录连起来。可沿同一封信查多笔交易，也可沿同一家公司追踪前后决策。按股东信年度检索会包含持仓表与回顾，按交易发生年检索会包含跨年区间。9 条巴菲特明确自述的交易中，2 条属于早年个人账户。1990、1995 年转载副本缺段，所需段落改用伯克希尔官网。这里只核读相关段落，不增加全年完审或正式案例数。[记录](../content/research/stock-decisions.json)与[口径](research-method.md)可查。
 
 - [Tesco 分步练习](https://zihaomu.github.io/dont-learn-buffett/cases/tesco-replay.html)在首页首屏可进入。先写初判和改变条件，回应反方问题，再对照 10 月新材料，最后换资金条件、读信并回看记录。六个完整案例默认折叠选项理由，支持保存、恢复和删除换条件后的回答。检查范围见[试读版验收记录](release-readiness.md)。
 

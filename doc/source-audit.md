@@ -50,12 +50,12 @@
 | [1987](../raw_data/primary/warren_buffett_letters/1987.pdf) | 23 | 待核 | needs_identity_review | unchecked | lab/organize_primary_pdfs.py：fenwii 英文档案转载副本，待与原始发布核对；公开时间待核 |
 | [1988](../raw_data/primary/warren_buffett_letters/1988.pdf) | 22 | 待核 | needs_identity_review | unchecked | lab/organize_primary_pdfs.py：fenwii 英文档案转载副本，待与原始发布核对；公开时间待核 |
 | [1989](../raw_data/primary/warren_buffett_letters/1989.pdf) | 9 | 待核 | needs_identity_review | unchecked | lab/organize_primary_pdfs.py：fenwii 英文档案转载副本，待与原始发布核对；公开时间待核 |
-| [1990](../raw_data/primary/warren_buffett_letters/1990.pdf) | 3 | 待核 | needs_identity_review | unchecked | lab/organize_primary_pdfs.py：fenwii 英文档案转载副本，待与原始发布核对；公开时间待核 |
+| [1990](../raw_data/primary/warren_buffett_letters/1990.pdf) | 3 | 1991-03-01 | incomplete_copy | 已目检第 3 页，收益表在 See 处截断。富国银行买入和房地产贷款风险讨论只在官方完整网页核读。 | lab/organize_primary_pdfs.py：fenwii 英文档案转载副本，待与原始发布核对；公开时间待核 |
 | [1991](../raw_data/primary/warren_buffett_letters/1991.pdf) | 15 | 1992-02-28 | identity_checked | 本地 15 页副本在 USAir 的 cost 处截断，缺余文及落款；完整正文请查官方 HTML。 | lab/organize_primary_pdfs.py：fenwii 英文档案转载副本，待与原始发布核对；公开时间待核 |
 | [1992](../raw_data/primary/warren_buffett_letters/1992.pdf) | 20 | 待核 | needs_identity_review | unchecked | lab/organize_primary_pdfs.py：fenwii 英文档案转载副本，待与原始发布核对；公开时间待核 |
 | [1993](../raw_data/primary/warren_buffett_letters/1993.pdf) | 5 | 1994-03-01 | incomplete_copy | 五页副本在第 5 页收益表的 Kirby 行截断，目检确认，后续表格、脚注与正文缺失。Dexter 段可读；完整信及 1994-03-01 落款须查官方 HTML。 | lab/organize_primary_pdfs.py：fenwii 英文档案转载副本，待与原始发布核对；公开时间待核 |
 | [1994](../raw_data/primary/warren_buffett_letters/1994.pdf) | 5 | 待核 | needs_identity_review | unchecked | lab/organize_primary_pdfs.py：fenwii 英文档案转载副本，待与原始发布核对；公开时间待核 |
-| [1995](../raw_data/primary/warren_buffett_letters/1995.pdf) | 5 | 待核 | needs_identity_review | unchecked | lab/organize_primary_pdfs.py：fenwii 英文档案转载副本，待与原始发布核对；公开时间待核 |
+| [1995](../raw_data/primary/warren_buffett_letters/1995.pdf) | 5 | 1996-03-01 | incomplete_copy | 已目检第 5 页，正文在 Nebraska Furnitur 处截断。GEICO 章节中个人账户与伯克希尔的不同交易请查官方网页。 | lab/organize_primary_pdfs.py：fenwii 英文档案转载副本，待与原始发布核对；公开时间待核 |
 | [1996](../raw_data/primary/warren_buffett_letters/1996.pdf) | 10 | 待核 | needs_identity_review | unchecked | lab/organize_primary_pdfs.py：fenwii 英文档案转载副本，待与原始发布核对；公开时间待核 |
 | [1997](../raw_data/primary/warren_buffett_letters/1997.pdf) | 20 | 待核 | needs_identity_review | unchecked | lab/organize_primary_pdfs.py：fenwii 英文档案转载副本，待与原始发布核对；公开时间待核 |
 | [1998](../raw_data/primary/warren_buffett_letters/1998.pdf) | 17 | 待核 | needs_identity_review | unchecked | lab/organize_primary_pdfs.py：fenwii 英文档案转载副本，待与原始发布核对；公开时间待核 |

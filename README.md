@@ -1,6 +1,6 @@
 # Don't Learn Buffett
 
-[打开 GitHub Pages 公开试读版](https://zihaomu.github.io/dont-learn-buffett/) · [开始 Tesco 分步练习](https://zihaomu.github.io/dont-learn-buffett/cases/tesco-replay.html)
+[打开 GitHub Pages 公开试读版](https://zihaomu.github.io/dont-learn-buffett/) · [按股东信查买卖](https://zihaomu.github.io/dont-learn-buffett/trades.html) · [开始 Tesco 分步练习](https://zihaomu.github.io/dont-learn-buffett/cases/tesco-replay.html)
 
 先回到历史现场，再决定学什么。
 
@@ -9,6 +9,8 @@
 “Don't Learn Buffett”不是预先否定 Buffett，而是提醒我们不要把动作当成方法。研究应允许发现值得学习的判断、依赖特殊条件的机会，以及不该重复的错误；结论可以被新证据修正。
 
 ## 当前状态
+
+**[股东信与买卖](html/invest/trades.html)** 将 19 封信与 20 组投资的 47 条记录关联起来。可按公司、交易年份、股东信年度和方向筛选，也可以只看巴菲特明确自述的行动。试试[在 2008 年信中对照资金来源和去向](https://zihaomu.github.io/dont-learn-buffett/trades.html?letter=2008)，或[沿 Tesco 的买卖回看三封信](https://zihaomu.github.io/dont-learn-buffett/trades.html#tesco)。记录包含后续结果，尚非完整交易史。见[原始记录](content/research/stock-decisions.json)及[研究方法](doc/research-method.md)。
 
 **六个案例已在 GitHub Pages 开放试读。** 独立人工史料审阅和 3–5 位读者试读仍待完成。研究方向见 [项目方向](doc/project-direction.md) 和 [产品复评](doc/project-reassessment.md)，进度见 [落地进度](doc/progress.md) 和 [验收记录](doc/release-readiness.md)。
 
@@ -43,7 +45,7 @@
 | [1973 · Washington Post](content/cases/1973-washington-post/research.md) | 报价与估值、牌照争议、股东权利、下跌后的判断 | 本轮所列原文已核，缺口明确；独立人工审阅与试读待完成 |
 | [2014 · Tesco](content/cases/2014-tesco-reassessment/research.md) | 经营压力、披露可靠性、等待期限与持仓风险；三个选项及资金约束迁移 | 本轮所列原文已核，2013 年未另算完成案例；独立人工审阅与试读待完成 |
 
-77 份信件 PDF 是档案库存，不等于 77 份完整、已核资料；1983—1985、1991 及 1993 年转载副本有截断，1972 有数字转录差异，1973 有漏句，1974、1975 有大段遗漏。1975 年报扫描还存在错序和重复页，信件落款日期仍未知。原文件保留，来源页及相关年份页提示问题并给出对照入口。另存研究资料均按实际核读范围登记。68 个年度入口和 16 个旧事件入口保留，但不从年代模板自动制造每年的决策故事。详情见 [资料审计](doc/source-audit.md)。
+档案中有 77 份信件 PDF。1980、1983—1985、1990、1991、1993 及 1995 年转载副本有截断，1972 有数字转录差异，1973 有漏句，1974、1975 有大段遗漏。1975 年报扫描还存在错序和重复页，信件落款日期仍未知。原文件保留，来源页及相关年份页提示问题并给出对照入口。另存研究资料均按实际核读范围登记。68 个年度入口和 16 个旧事件入口保留，但不从年代模板自动制造每年的决策故事。详情见 [资料审计](doc/source-audit.md)。
 
 ## 本地运行
 

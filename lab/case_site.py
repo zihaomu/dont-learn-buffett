@@ -15,6 +15,7 @@ from markdown_it import MarkdownIt
 from case_data import READY, ROOT, load_content
 from discovery_data import load_discovery, local_source_path
 from research_data import load_research, YEAR_STATUSES
+import stock_decisions as stocks
 
 MD = MarkdownIt("commonmark", {"html": False}).enable("table")
 E = html.escape
@@ -31,7 +32,7 @@ def shell(title: str, body: str, prefix: str = "", script: bool = False) -> str:
 <link rel="stylesheet" href="{prefix}assets/site.css"></head><body>
 <a class="skip" href="#main">跳到正文</a>
 <header class="topbar"><a class="brand" href="{prefix}index.html"><i>DLB</i>Don't Learn Buffett</a>
-<nav aria-label="主导航"><a href="{prefix}index.html#cases">案例</a><a href="{prefix}research.html">决策地图</a><a href="{prefix}years.html">年份</a><a href="{prefix}sources.html">资料</a><a href="{prefix}method.html">方法</a></nav></header>
+<nav aria-label="主导航"><a href="{prefix}index.html#cases">案例</a><a href="{prefix}trades.html">股东信与买卖</a><a href="{prefix}research.html">决策地图</a><a href="{prefix}years.html">年份</a><a href="{prefix}sources.html">资料</a><a href="{prefix}method.html">方法</a></nav></header>
 <main id="main">{body}</main>
 <footer>以股东信提出问题，以历史材料检验判断。资料范围：1957—2024。<br>
 <a href="{prefix}method.html">研究方法与边界</a> · <a href="{prefix}performance.html">历史收益的口径</a> · <a href="{REPO}">项目源码</a></footer>
@@ -51,10 +52,13 @@ def case_cards(cases: list[dict], prefix: str = "") -> str:
 <a class="button secondary" href="{prefix}cases/{c['case_id']}-review.html">直接阅读复盘</a></div></article>''' for c in cases)
 
 
-def index_page(cases: list[dict], discovery: dict | None = None) -> str:
+def index_page(cases: list[dict], discovery: dict | None = None, stock_data=None) -> str:
     count = len(cases)
     discovery = discovery if discovery is not None else load_discovery({c["case_id"] for c in cases})
     reading = discovery["reading"]
+    stock_entry = f'''<section class="trade-entry"><div><strong>股东信里的买入与卖出</strong>
+<p>从 {len(stock_data["letters"])} 封信追踪 {len(stock_data["trades"])} 条记录。按公司、交易年或信件年度查找，含后续结果。</p></div>
+<a href="trades.html">查看买卖记录 →</a></section>''' if stock_data else ""
     expansion = f'''<section class="discovery-entry" aria-label="更多决策与深读"><div class="queue">
 <article><p class="eyebrow">决策地图 · {len(discovery['topics'])} 项待深入选题</p><h2>还有哪些决定值得研究？</h2><p>Dexter 的换股代价、GEICO 的危机投资、USAir 的优先股……每项列出原信位置、当时的取舍和仍缺的史料。</p><a class="button" href="research.html">查看全部决策点 →</a></article>
 <article><p class="eyebrow">跨案例深读 · 现可阅读</p><h2>{E(reading['title'])}</h2><p>{E(reading['summary'])}</p><a class="button secondary" href="readings/{reading['id']}.html">阅读对照文章 →</a><p class="meta">含后续结果，非事前练习。</p></article>
@@ -71,6 +75,7 @@ def index_page(cases: list[dict], discovery: dict | None = None) -> str:
 <div class="dispatch-links"><a class="button" href="{REPLAY}">开始 Tesco 分步练习 →</a>
 <a href="cases/{TESCO}-review.html">直接读复盘，含结局</a></div>
 </article></section>
+{stock_entry}
 <section id="cases"><div class="section-head"><h2>完整案例</h2><span class="meta">不以猜中 Buffett 的选择评分</span></div>{case_cards(cases)}</section>
 <p class="meta">Tesco 分步练习和完整案例共用同一段历史。原文已按标注范围核对，独立人工审阅和目标读者试读仍待完成。</p>
 {expansion}
@@ -89,7 +94,7 @@ def discovery_source_links(sources: list[dict]) -> str:
     return '<ul class="source-locators">' + ''.join(links) + '</ul>'
 
 
-def research_page(cases: list[dict], discovery: dict) -> str:
+def research_page(cases: list[dict], discovery: dict, stock_data=None) -> str:
     topics = discovery["topics"]
     reading = discovery["reading"]
     promoted = ''.join(f'''<article class="reading-feature" id="{item['id']}" data-promoted-case="{item['case_id']}"><p class="eyebrow">从选题进入完整练习</p><h2>{E(item['title'])}</h2><p>{E(item['boundary'])}</p><div class="actions"><a class="button" href="cases/{item['case_id']}.html">进入决策练习 →</a><a href="cases/{item['case_id']}-review.html">直接阅读复盘（含结果）</a></div></article>''' for item in discovery.get("promoted", []))
@@ -104,6 +109,7 @@ def research_page(cases: list[dict], discovery: dict) -> str:
 <p class="meta">原信已定位 · 待补历史材料 · 不是完整练习</p>
 <p><b>已定位的记录：</b>{E(t['record'])}</p><p><b>真正的取舍：</b>{E(t['tension'])}</p>
 <p><b>值得研究的学习问题：</b>{E(t['learn'])}</p>
+{stocks.backlinks(stock_data, 'topic', t['id'])}
 <details><summary>查看来源与研究缺口</summary>{discovery_source_links(t['sources'])}<p><b>还缺什么：</b>{E(t['gaps'])}</p></details></article>''')
         groups.append(f'<section id="priority-{priority}"><div class="section-head"><h2>{E(label)}</h2><span class="meta">{len(selected)} 项候选</span></div><div class="discovery-grid">{"".join(cards)}</div></section>')
     chains = []
@@ -114,6 +120,7 @@ def research_page(cases: list[dict], discovery: dict) -> str:
     return shell("决策地图：更多问题，更深研究", f'''<header class="case-heading"><p class="eyebrow">Decision research map</p>
 <h1>一笔投资，<br>往往不止一个决定。</h1><p class="lede">把买入之后的持有、追加、退出与责任也纳入研究。既寻找值得学习的判断，也检查失效的假设和不能照搬的条件。</p></header>
 <div class="research-counts"><span><strong>{len(cases)}</strong> 个完整练习</span><span><strong>{len(topics)}</strong> 项待深入选题</span><span><strong>1</strong> 篇对照深读</span></div>
+<p><a href="trades.html">只看股票买卖与对应股东信 →</a></p>
 <aside class="notice">这不是 {len(cases) + len(topics)} 个完成案例。下方新选题仅按标注范围核对了所列材料，尚缺同期背景、反证或事前信息包。此页包含行动与后续结果；若想先练习，请从<a href="index.html#cases">完整案例</a>进入。</aside>
 {promoted}<section class="reading-feature"><p class="eyebrow">现在可以继续读</p><h2>{E(reading['title'])}</h2><p>{E(reading['summary'])}</p><a class="button" href="readings/{reading['id']}.html">打开深读文章 →</a></section>
 <nav class="stepnav" aria-label="地图章节"><a href="#priority-1">优先选题</a><a href="#priority-2">继续扩展</a><a href="#priority-3">后续研究</a><a href="#decision-chains">已有案例，继续深挖</a><a href="years.html#coverage">逐年筛查进度</a></nav>
@@ -155,7 +162,7 @@ def evidence_html(case: dict, sources: dict, prefix: str) -> str:
     return '<div class="evidence-list">' + "".join(chunks) + '</div>'
 
 
-def review_html(case: dict, sources: dict, prefix: str, standalone: bool = False) -> str:
+def review_html(case: dict, sources: dict, prefix: str, standalone: bool = False, stock_data=None) -> str:
     review_note = (f"内容核对：{E(case['review']['date'])} · {E(case['review']['reviewer'])}；独立人工审阅与试读状态见上方边界说明。"
                    if case['status'] in READY else "草稿：尚无内容审核回执；独立审阅与读者试读均未完成。")
     timelines = "".join(f'<article><time>{E(o["date"])}</time><h3>{E(o["title"])}</h3><p>{E(o["text"])} {refs(o["evidence_ids"])}</p></article>' for o in case["outcomes"])
@@ -173,20 +180,21 @@ def review_html(case: dict, sources: dict, prefix: str, standalone: bool = False
     return f'''<section id="review" {'class="reveal-heading" hidden' if not standalone else ''}>
 <p class="eyebrow">After the decision · 现在展开后来</p><h2 id="review-title" tabindex="-1">行动、结果，以及判断的边界</h2>
 <p id="choice-reflection" class="feedback" hidden></p><p>{E(case['actual_action']['text'])} {refs(case['actual_action']['evidence_ids'])}</p>
+{stocks.backlinks(stock_data, 'case', case['case_id'], prefix)}
 <div class="prose">{MD.render(case['article'])}</div><h2>把时间重新展开</h2><div class="timeline">{timelines}</div>
 <h2>可以带走的方法</h2>{lessons}{transfer}<h2>证据与原文</h2><p class="meta">每条引用说明了它能证明什么，以及不能证明什么。点击展开原文出处。</p>
 {evidence_html(case, sources, prefix)}<h2>这个案例还不能回答什么</h2><ul>{limits}</ul>
 <p class="footnote">{review_note}</p></section>'''
 
 
-def case_page(case: dict, sources: dict, standalone: bool = False) -> str:
+def case_page(case: dict, sources: dict, standalone: bool = False, stock_data=None) -> str:
     prefix = "../"
     heading = f'''<header class="case-heading"><p class="eyebrow">Case file / {case['primary_year']} / {E(' · '.join(case['tags']))}</p>
 <h1>{E(case['title'])}</h1><p class="lede">{E(case['subtitle'])}</p><span class="meta">约 {case['reading_minutes']} 分钟 · {len(case['evidence'])} 条可追溯证据</span></header>'''
     if case['status'] not in READY:
         heading = '<aside class="notice" data-draft-notice><b>草稿预览 · 未审核</b><p>仅供本地核对，不计完整练习。独立审阅与读者试读均未完成。</p></aside>' + heading
     if standalone:
-        body = f'''{heading}<div class="reading"><p class="review-direct-note">你正在直接阅读复盘，下面包含实际行动与后续结果。<a href="{case['case_id']}.html">返回决策练习</a></p>{review_html(case, sources, prefix, True)}</div>'''
+        body = f'''{heading}<div class="reading"><p class="review-direct-note">你正在直接阅读复盘，下面包含实际行动与后续结果。<a href="{case['case_id']}.html">返回决策练习</a></p>{review_html(case, sources, prefix, True, stock_data)}</div>'''
         return shell(case["title"] + " · 复盘", body, prefix, True)
     if case["case_id"] == TESCO:
         heading += '<p><a href="tesco-replay.html">试试分步练习 · 等下一次公告到了，重看你的判断 →</a></p>'
@@ -213,11 +221,11 @@ def case_page(case: dict, sources: dict, standalone: bool = False) -> str:
 <p id="save-status" class="save-status" role="status" aria-live="polite">判断只保存在这台设备的浏览器中，不上传。</p><div id="saved-summary" class="saved-summary" hidden></div>
 <div class="actions"><button class="primary" id="reveal-button" type="button" disabled>展开行动与复盘 →</button><button class="secondary" id="direct-review" type="button">跳过练习，直接阅读</button></div>
 <noscript><p class="nojs">练习保存需要 JavaScript。你仍可阅读上方信息，并<a href="{case['case_id']}-review.html">进入完整静态复盘</a>。</p></noscript></section>
-{review_html(case, sources, prefix)}</div><script type="application/json" id="option-feedback">{feedback}</script></div>'''
+{review_html(case, sources, prefix, stock_data=stock_data)}</div><script type="application/json" id="option-feedback">{feedback}</script></div>'''
     return shell(case["title"], body, prefix, True)
 
 
-def year_page(year: int, cases: list[dict], events: list[dict], inventory: dict, discovery: dict | None = None, research: dict | None = None) -> str:
+def year_page(year: int, cases: list[dict], events: list[dict], inventory: dict, discovery: dict | None = None, research: dict | None = None, stock_data=None) -> str:
     current = [c for c in cases if int(c["decision_cutoff"][:4]) == year]
     related = [c for c in cases if year in c["years"] and c not in current]
     topics = [e for e in events if int(e["year"]) == year]
@@ -239,6 +247,7 @@ def year_page(year: int, cases: list[dict], events: list[dict], inventory: dict,
         scan = f'<section class="year-scan" data-scan-status="{row["scan_status"]}"><h2>这一年的研究到哪里了</h2><p>{E(YEAR_STATUSES[row["scan_status"]])}。当年独立截点练习 {len(current)} 篇；其他年份关联 {len(related)} 篇；相关候选 {len(row["topic_ids"])} 项；未定型线索 {len(row["unresolved_ids"])} 项。</p><p>下一步：{E(row["next_step"])}</p>{"<ul>" + reading_items + "</ul>" if readings else "<p class=\"meta\">已有案例和候选沿用其原文定位，不代表本轮已完成全年筛查。</p>"}{"<h3>资料缺口</h3><ul>" + gaps + "</ul>" if gaps else ""}<p><a href="../years.html#coverage">查看全部年份台账</a> · <a href="../data/year-research.json">下载可核对的研究记录</a></p></section>'
     return shell(f"{year} 年资料索引", f'''<p class="eyebrow">Archive / {year}</p><h1>{year} 年资料索引</h1>
 <p>年份帮助定位材料。一年可能有多个决定，一项决定也可能持续多年。</p>
+{stocks.year_links(stock_data, year)}
 <section data-cutoff-cases="{len(current)}"><h2>当年独立截点的练习</h2>{case_cards(current, '../') if current else '<div class="notice">这一年尚无独立截点的完整练习。相关案例和研究线索另列，不用年代概述自动生成答案。</div>'}</section>
 {('<section data-related-cases="' + str(len(related)) + '"><h2>其他年份的相关案例</h2><p class="meta">包含本年的背景或后续阶段，不计为本年新增练习。</p>' + case_cards(related, '../') + '</section>') if related else ''}
 <div class="reading"><h2>原始资料</h2><p><a href="{REPO}/blob/main/raw_data/primary/warren_buffett_letters/{year}.pdf">{year} 年文件副本</a> · <a href="../sources.html">出处与核验状态</a></p>
@@ -249,7 +258,7 @@ def year_page(year: int, cases: list[dict], events: list[dict], inventory: dict,
 {f'<h2>旧版研究选题</h2><ul>{topic_text}</ul>' if topic_text else ''}<p><a href="../years.html">← 返回全部年份</a></p></div>''', "../")
 
 
-def years_page(cases: list[dict], research: dict | None = None) -> str:
+def years_page(cases: list[dict], research: dict | None = None, stock_data=None) -> str:
     covered = {int(c["decision_cutoff"][:4]) for c in cases}
     links = "".join(f'<a class="{"available" if y in covered else "pending"}" href="decisions/{y}.html" aria-label="{y} 年，{"有独立截点练习" if y in covered else "资料索引，独立练习待研究"}">{y}</a>' for y in range(1957, 2025))
     coverage = ""
@@ -258,11 +267,20 @@ def years_page(cases: list[dict], research: dict | None = None) -> str:
         complete = sum(n for status, n in counts['year_statuses'].items() if status.startswith('scanned_'))
         rows = ''.join(f'<tr data-research-year="{r["year"]}"><th scope="row"><a href="decisions/{r["year"]}.html">{r["year"]}</a></th><td>{E(YEAR_STATUSES[r["scan_status"]])}</td><td>{len(r["cutoff_case_ids"])} / {len(r["related_case_ids"])}</td><td>{len(r["topic_ids"])}</td></tr>' for r in research['years'])
         coverage = f'<section id="coverage"><h2>逐年筛查台账</h2><p>{counts["cases"]} 篇完整练习 · {counts["topics"]} 项原文已定位候选 · {counts["unresolved"]} 项未定型线索。已完成约定范围年度筛查 {complete} / 68；局部核读不等于整年扫完。</p><p class="meta">候选可关联多个年份，下表不能相加得到独立候选总数。独立练习按题目截点统计，跨年背景不重复计数。</p><div class="table-scroll"><table><thead><tr><th>年份</th><th>年度筛查</th><th>独立 / 关联练习</th><th>相关候选</th></tr></thead><tbody>{rows}</tbody></table></div><p><a href="data/year-research.json">下载逐年研究记录</a></p></section>'
-    return shell("年份与研究进度", f'<p class="eyebrow">Research archive</p><h1>年份是入口，决策才是主线。</h1><p>深绿色年份有独立截点的练习；其他年份提供关联案例、候选或资料入口。没有证据的年份保持空白。</p><div class="year-grid">{links}</div>{coverage}<p><a href="performance.html">查看历史收益与口径说明 →</a></p>')
+    letter_index = ""
+    if stock_data:
+        letters = "".join(f'<a href="trades.html?letter={y}">{y} 年信</a>' for y in sorted(stock_data["letters"], reverse=True))
+        letter_index = f'<h2>按股东信查买卖</h2><p>以下只列已关联交易的信件，含后续结果。也可<a href="trades.html">按公司或交易年份查找</a>。</p><div class="stock-directory">{letters}</div>'
+    return shell("年份与研究进度", f'<p class="eyebrow">Research archive</p><h1>年份是入口，决策才是主线。</h1><p>深绿色年份有独立截点的练习；其他年份提供关联案例、候选或资料入口。没有证据的年份保持空白。</p><div class="year-grid">{links}</div>{letter_index}{coverage}<p><a href="performance.html">查看历史收益的口径 →</a></p>')
 
 
-def sources_page(cases: list[dict], sources: dict, inventory: list[dict]) -> str:
+def sources_page(cases: list[dict], sources: dict, inventory: list[dict], stock_data=None) -> str:
     used = {e["source_id"] for c in cases for e in c["evidence"]}
+    def trades_for(source):
+        year = Path(source.get("local_path") or "").stem
+        if stock_data and source["type"] == "shareholder_letter" and year in stock_data["letters"]:
+            return f'<p><a href="trades.html?letter={year}">查看 {year} 年信提到的股票买卖 →</a></p>'
+        return ""
     truncated = [r for r in inventory if r.get('completeness_status') == 'truncated']
     truncated_links = '、'.join(
         f'<a data-truncated-source="{E(r["document_id"])}" href="decisions/{int(r["filename_year"])}.html">{E(r["document_id"])}</a>'
@@ -282,9 +300,10 @@ def sources_page(cases: list[dict], sources: dict, inventory: list[dict]) -> str
     items = "".join(f'''<article id="source-{E(s['source_id'])}"><span class="meta">{E(s['type'])} · {E(s['author'])}</span>
 <h3><a href="{E(s['url'])}">{E(s['title'])}</a></h3><p>文档日期：{E(s.get('document_date') or '未确认')} · 公开日期：{E(s.get('public_at') or '未确认')} · 获取：{E(s['accessed_at'])}</p>
 {f'<p>{source_copy_links(s)}</p>' if source_copy_links(s) else ''}
-<p>{E(s['read_scope'])}</p><p class="meta">{E(s['limitations'])}</p></article>''' for sid, s in sources.items() if sid in used)
+{trades_for(s)}<p>{E(s['read_scope'])}</p><p class="meta">{E(s['limitations'])}</p></article>''' for sid, s in sources.items() if sid in used)
     return shell("资料与证据", f'''<div class="reading"><p class="eyebrow">Sources & evidence</p><h1>每个判断，都应当能追到出处。</h1>
 <p>股东信是研究的起点。公司公告用于核对交易，政策文件说明当时规则，同期报道帮助检视不同解释。不同网站转载同一公告，只算一条来源链。</p>
+<p><a href="trades.html">按股东信、公司和交易年份查买卖原文 →</a></p>
 <aside class="notice">当前档案有 {len(inventory)} 份信件 PDF。文件存在不代表已经逐条核验；作者、落款、公开日期和原始版本仍在逐份审计。</aside>
 {completeness_notice}
 <p><a href="data/letter_inventory.json">下载逐份档案元数据与核验状态</a> · <a href="{REPO}/tree/main/raw_data/primary/warren_buffett_letters">原始 PDF 档案</a></p>
@@ -365,25 +384,26 @@ def build_site(destination: Path, draft_case_id: str | None = None) -> dict:
     if TESCO not in {case["case_id"] for case in ready}:
         raise ValueError("The featured replay requires the reviewed Tesco case")
     write(REPLAY, (ROOT / "content/tesco-replay.html").read_text())
-    index = index_page(ready, discovery)
+    stock_data = stocks.read(inventory, ready, discovery)
+    index = index_page(ready, discovery, stock_data)
     if drafts:
         notice = f'<aside class="notice" data-draft-entry><b>本地草稿审阅区，不计入下方完整练习</b><p><a href="cases/{drafts[0]["case_id"]}.html">打开草稿练习：{E(drafts[0]["title"])}</a> · <a href="cases/{drafts[0]["case_id"]}-review.html">直接读草稿复盘（含结果）</a></p></aside>'
         index = index.replace('<main id="main">', '<main id="main">' + notice, 1)
     write("index.html", index)
-    write("research.html", research_page(ready, discovery))
+    write("research.html", research_page(ready, discovery, stock_data))
     write(f"readings/{discovery['reading']['id']}.html", reading_page(discovery))
-    write("years.html", years_page(ready, research))
-    write("sources.html", sources_page(ready, sources, list(inventory.values())))
+    write("years.html", years_page(ready, research, stock_data))
+    write("sources.html", sources_page(ready, sources, list(inventory.values()), stock_data))
     write("performance.html", performance_page(rows, early_report))
     method = (ROOT / "doc/research-method.md").read_text()
     write("method.html", shell("研究方法", '<div class="reading prose">' + MD.render(method) + '</div>'))
     for case in [*ready, *drafts]:
-        write(f"cases/{case['case_id']}.html", case_page(case, sources))
-        write(f"cases/{case['case_id']}-review.html", case_page(case, sources, True))
+        write(f"cases/{case['case_id']}.html", case_page(case, sources, stock_data=stock_data))
+        write(f"cases/{case['case_id']}-review.html", case_page(case, sources, True, stock_data))
     for year in range(1957, 2025):
-        write(f"decisions/{year}.html", year_page(year, ready, events, inventory, discovery, research))
+        write(f"decisions/{year}.html", year_page(year, ready, events, inventory, discovery, research, stock_data))
     for event in events:
-        write(f"events/{event['slug']}.html", year_page(int(event["year"]), ready, events, inventory, discovery, research))
+        write(f"events/{event['slug']}.html", year_page(int(event["year"]), ready, events, inventory, discovery, research, stock_data))
     (destination / "data/primary").mkdir(parents=True, exist_ok=True)
     for relative in ("returns.csv", "letter_inventory.json"):
         shutil.copy2(ROOT / "raw_data/processed" / relative, destination / "data" / relative)
@@ -402,6 +422,22 @@ def build_site(destination: Path, draft_case_id: str | None = None) -> dict:
         path = local_source_path(reading['local_path'])
         shutil.copy2(path, destination / 'data/discovery-primary' / path.name)
     write("data/year-research.json", json.dumps(research, ensure_ascii=False, indent=2) + "\n")
+    files = {}
+    for year in {r[0] for t in stock_data["trades"] for r in t["refs"] if r[1]}:
+        src = ROOT / inventory[str(year)]["local_path"]
+        target = next((destination / "data" / folder / src.name for folder in ("primary", "discovery-primary")
+                       if (destination / "data" / folder / src.name).exists()), None)
+        if not target:
+            target = destination / "data/letters" / src.name
+            target.parent.mkdir(exist_ok=True)
+            shutil.copy2(src, target)
+        if hashlib.sha256(target.read_bytes()).hexdigest() != inventory[str(year)]["sha256"]:
+            raise ValueError(f"{year}: wrong stock letter copy")
+        files[year] = (target.relative_to(destination).as_posix(),
+                       inventory[str(year)]["completeness_status"] == "truncated")
+    write("trades.html", shell("股东信与股票买卖", stocks.page_body(stock_data, files)))
+    write("assets/trades.js", (ROOT / "content/trades.js").read_text())
+    write("data/stock-decisions.json", stocks.DATA.read_text())
     write("data/partnership-returns.json", json.dumps(early_report, ensure_ascii=False, indent=2) + "\n")
     # Full case data is an auditable export, not a confidentiality boundary for the exercise.
     write("data/cases.json", json.dumps(ready, ensure_ascii=False, indent=2) + "\n")

@@ -1388,22 +1388,22 @@
     "pdf_pages": 3,
     "extraction_status": "extractable",
     "reported_provenance": "lab/organize_primary_pdfs.py：fenwii 英文档案转载副本，待与原始发布核对",
-    "original_url": null,
+    "original_url": "https://www.berkshirehathaway.com/letters/1990.html",
     "author": null,
     "issuer": null,
     "document_kind": "unverified",
-    "document_date": null,
+    "document_date": "1991-03-01",
     "public_at": null,
     "public_at_status": "unknown",
-    "review_status": "needs_identity_review",
-    "completeness_status": "unchecked",
+    "review_status": "incomplete_copy",
+    "completeness_status": "truncated",
     "tasks": [
-      "确认作者与机构",
-      "确认文档类型及是否多信组合",
-      "检查首尾、缺页与截断",
-      "记录落款、覆盖期与实际公开时间",
-      "核对上游版本及 PDF/印刷页码"
-    ]
+      "核对其余章节和首次公开日期",
+      "保留原副本及哈希"
+    ],
+    "completeness_note": "已目检第 3 页，收益表在 See 处截断。富国银行买入和房地产贷款风险讨论只在官方完整网页核读。",
+    "date_locator": "官方网页信末 March 1, 1991",
+    "reviewed_at": "2026-12-15"
   },
   {
     "document_id": "1991",
@@ -1525,22 +1525,22 @@
     "pdf_pages": 5,
     "extraction_status": "extractable",
     "reported_provenance": "lab/organize_primary_pdfs.py：fenwii 英文档案转载副本，待与原始发布核对",
-    "original_url": null,
+    "original_url": "https://www.berkshirehathaway.com/letters/1995.html",
     "author": null,
     "issuer": null,
     "document_kind": "unverified",
-    "document_date": null,
+    "document_date": "1996-03-01",
     "public_at": null,
     "public_at_status": "unknown",
-    "review_status": "needs_identity_review",
-    "completeness_status": "unchecked",
+    "review_status": "incomplete_copy",
+    "completeness_status": "truncated",
     "tasks": [
-      "确认作者与机构",
-      "确认文档类型及是否多信组合",
-      "检查首尾、缺页与截断",
-      "记录落款、覆盖期与实际公开时间",
-      "核对上游版本及 PDF/印刷页码"
-    ]
+      "核对其余章节和首次公开日期",
+      "保留原副本及哈希"
+    ],
+    "completeness_note": "已目检第 5 页，正文在 Nebraska Furnitur 处截断。GEICO 章节中个人账户与伯克希尔的不同交易请查官方网页。",
+    "date_locator": "官方网页信末 March 1, 1996",
+    "reviewed_at": "2026-12-15"
   },
   {
     "document_id": "1996",
